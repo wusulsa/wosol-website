@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "sha256": "2b8a4e2f8ef2c03cf7f18d4776fd08edb556f09953c4ace643e08b91b703b61f",
+    "robots": "index,follow",
+    "canonical": "https://www.wosol.net/",
+    "responsive": true,
+    "previewGuard": false
+  },
+  {
+    "url": "https://www.wosol.net/?verify=image-20261128",
+    "status": 200,
+    "sha256": "2b8a4e2f8ef2c03cf7f18d4776fd08edb556f09953c4ace643e08b91b703b61f",
+    "robots": "index,follow",
+    "canonical": "https://www.wosol.net/",
+    "responsive": true,
+    "previewGuard": false
+  },
+  {
+    "url": "https://www.wosol.net/en/",
+    "status": 200,
+    "sha256": "b11c9967f5dc9997a63acb93bed6900ba08458421cd45ed522c838acf53490bd",
+    "robots": "index,follow",
+    "canonical": "https://www.wosol.net/en/",
+    "responsive": true,
+    "previewGuard": false
+  },
+  {
+    "url": "https://www.wosol.net/en/?verify=image-20261128",
+    "status": 200,
+    "sha256": "b11c9967f5dc9997a63acb93bed6900ba08458421cd45ed522c838acf53490bd",
+    "robots": "index,follow",
+    "canonical": "https://www.wosol.net/en/",
+    "responsive": true,
+    "previewGuard": false
+  }
+]
