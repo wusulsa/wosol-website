@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-28",
+  "scope": "wosol.net only",
+  "sitemaps": {
+    "google": {
+      "status": "success",
+      "lastRead": "2026-11-28",
+      "discovered": 62
+    },
+    "bing": {
+      "status": "success",
+      "lastCrawl": "2026-11-28",
+      "discovered": 62
+    }
+  },
+  "bingAccepted": [
+    "https://www.wosol.net/employee-transport-neom",
+    "https://www.wosol.net/en/employee-transport-neom/",
+    "https://www.wosol.net/employee-transport-amaala",
+    "https://www.wosol.net/en/employee-transport-amaala/",
+    "https://www.wosol.net/employee-transport-tabuk",
+    "https://www.wosol.net/en/employee-transport-tabuk/",
+    "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+    "https://www.wosol.net/employee-transport-al-baha",
+    "https://www.wosol.net/en/employee-transport-al-baha/",
+    "https://www.wosol.net/employee-transport-alula",
+    "https://www.wosol.net/en/employee-transport-alula/",
+    "https://www.wosol.net/employee-transport-al-khobar",
+    "https://www.wosol.net/en/employee-transport-al-khobar/",
+    "https://www.wosol.net/employee-transport-buraydah",
+    "https://www.wosol.net/en/employee-transport-buraydah/",
+    "https://www.wosol.net/employee-transport-rabigh",
+    "https://www.wosol.net/en/employee-transport-rabigh/",
+    "https://www.wosol.net/employee-transport-al-qassim",
+    "https://www.wosol.net/en/employee-transport-al-qassim/",
+    "https://www.wosol.net/employee-transport-bisha",
+    "https://www.wosol.net/en/employee-transport-bisha/",
+    "https://www.wosol.net/employee-transport-umluj",
+    "https://www.wosol.net/en/employee-transport-umluj/"
+  ],
+  "googleAccepted": [
+    "https://www.wosol.net/employee-transport-neom",
+    "https://www.wosol.net/en/employee-transport-neom/",
+    "https://www.wosol.net/employee-transport-amaala",
+    "https://www.wosol.net/en/employee-transport-amaala/",
+    "https://www.wosol.net/employee-transport-tabuk",
+    "https://www.wosol.net/en/employee-transport-tabuk/",
+    "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+    "https://www.wosol.net/employee-transport-alula",
+    "https://www.wosol.net/en/employee-transport-alula/",
+    "https://www.wosol.net/employee-transport-al-khobar"
+  ],
+  "googleInProgress": null,
+  "note": "Acceptance is not indexing. Existing 10 indexed city URLs not resubmitted. No campaigns or forms changed.",
+  "googleQuotaExceededAt": "https://www.wosol.net/en/employee-transport-al-khobar/",
+  "googlePending": [
+    "https://www.wosol.net/employee-transport-al-baha",
+    "https://www.wosol.net/en/employee-transport-al-baha/",
+    "https://www.wosol.net/en/employee-transport-al-khobar/",
+    "https://www.wosol.net/employee-transport-buraydah",
+    "https://www.wosol.net/en/employee-transport-buraydah/",
+    "https://www.wosol.net/employee-transport-rabigh",
+    "https://www.wosol.net/en/employee-transport-rabigh/",
+    "https://www.wosol.net/employee-transport-al-qassim",
+    "https://www.wosol.net/en/employee-transport-al-qassim/",
+    "https://www.wosol.net/employee-transport-bisha",
+    "https://www.wosol.net/en/employee-transport-bisha/",
+    "https://www.wosol.net/employee-transport-umluj",
+    "https://www.wosol.net/en/employee-transport-umluj/"
+  ],
+  "googleStopReason": "Daily quota exceeded; UI requested retry tomorrow. No further attempts made."
+}
