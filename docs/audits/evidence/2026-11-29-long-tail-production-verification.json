@@ -1,0 +1,188 @@
+{
+  "checked_at": "2026-11-28T21:30:07.425714+00:00",
+  "results": [
+    {
+      "url": "https://www.wosol.net/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/king-abdulaziz-university-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/king-abdulaziz-university-transport?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/king-abdulaziz-university-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/intercity-group-transport",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/intercity-group-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/intercity-group-transport?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/intercity-group-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/intercity-group-transport/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/intercity-group-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/intercity-group-transport/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/intercity-group-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/umrah-visitor-transport",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/umrah-visitor-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/umrah-visitor-transport?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/umrah-visitor-transport",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/umrah-visitor-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/umrah-visitor-transport/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/umrah-visitor-transport/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/private-day-trips",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/private-day-trips",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/private-day-trips?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/private-day-trips",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/private-day-trips/",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/private-day-trips/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://www.wosol.net/en/private-day-trips/?verify=longtail20261129",
+      "status": 200,
+      "sha_match": true,
+      "canonical": "https://www.wosol.net/en/private-day-trips/",
+      "robots": "index,follow",
+      "x_robots": null,
+      "last_modified": null
+    }
+  ],
+  "sitemap_urls": 62,
+  "all_changed_in_sitemap": true,
+  "robots_txt": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+}
