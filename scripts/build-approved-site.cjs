@@ -7,7 +7,8 @@ const manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8')
 const urls=new Set(['https://www.wosol.net/register','https://www.wosol.net/en/register/']);
 for(const file of manifest.pages){
  const html=fs.readFileSync(path.join(dir,file),'utf8');
- if(!html.includes('name="robots" content="index,follow"')||/Preview only|نسخة معاينة|ui-state-demo|stopImmediatePropagation/.test(html))throw Error('Unsafe production source: '+file);
+ const robots=html.match(/<meta\s+name="robots"\s+content="([^"]+)"/i)?.[1].split(',').map(s=>s.trim());
+ if(!robots?.includes('index')||!robots.includes('follow')||robots.includes('noindex')||/Preview only|نسخة معاينة|class="[^"]*ui-state-demo|stopImmediatePropagation/.test(html))throw Error('Unsafe production source: '+file);
  const dest=path.join(root,file);
  fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,html);
  const canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];

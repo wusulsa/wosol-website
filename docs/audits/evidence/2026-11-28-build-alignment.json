@@ -1,0 +1,357 @@
+{
+  "capturedAt": "2026-11-28T15:07:34.569Z",
+  "pages": [
+    {
+      "url": "https://www.wosol.net/airport-hotel-transfers",
+      "file": "airport-hotel-transfers.html",
+      "sha256": "cf9450cbce26ebcc167c78758029ce2a1c8c15ae426780f959716fc15a3d793f"
+    },
+    {
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "file": "corporate-transport-saudi-arabia.html",
+      "sha256": "12d3be432cb95a13f06c13fe425a1c840257f07ddf3e1e42663c897ea72d8cec"
+    },
+    {
+      "url": "https://www.wosol.net/driver-only-services",
+      "file": "driver-only-services.html",
+      "sha256": "69e19f816e003028d9b9a62bde32bc7fad573b9f5edcbe7babab2cb47110fe6d"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-dammam",
+      "file": "employee-transport-dammam.html",
+      "sha256": "cfe8b042221d485bbde41acad0d79400f3217e3d9ae620058846a7a39b906f81"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-jeddah",
+      "file": "employee-transport-jeddah.html",
+      "sha256": "b75c06aea9f867cf868bae56a7870a158f8b85ab305b5a37f861fd21870f5f46"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-madinah",
+      "file": "employee-transport-madinah.html",
+      "sha256": "2090c2c487aa8602d93b19afb3263d542437e6615bc2c6aa3ad70b404185264e"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "file": "employee-transport-makkah.html",
+      "sha256": "662079cfffa9b882b73287225af1e3f6882ddbcb10c5ae700af7d1604d289634"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-riyadh",
+      "file": "employee-transport-riyadh.html",
+      "sha256": "ce1209a0179505428025e268fbf745b5f40b82db3846f913ba324dd2edc05f88"
+    },
+    {
+      "url": "https://www.wosol.net/event-conference-transport",
+      "file": "event-conference-transport.html",
+      "sha256": "a504a8c37ea2cffbca70e4788ddf9ea8c485f2e3ce4ca6b8e7bc8112c9f3b226"
+    },
+    {
+      "url": "https://www.wosol.net/executive-vip-transport",
+      "file": "executive-vip-transport.html",
+      "sha256": "4cc2cff91d8a4cb203d9aee76b178dce2861bda8ca5c5aab86eba0068bc1cbbc"
+    },
+    {
+      "url": "https://www.wosol.net/",
+      "file": "index.html",
+      "sha256": "63e04a10afbb0f9cba8d926ca7b746abcca6832a306a2611285f048bb81e36a5"
+    },
+    {
+      "url": "https://www.wosol.net/intercity-group-transport",
+      "file": "intercity-group-transport.html",
+      "sha256": "3053891a084fb60da6f0317ca70a3b6b7673f3c86655f497a962c8d33e4738d0"
+    },
+    {
+      "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+      "file": "king-abdulaziz-university-transport.html",
+      "sha256": "b3029a5e8465cbd90cf313563c9dee35e2df8338aee6cc6ccb7e0214786107f5"
+    },
+    {
+      "url": "https://www.wosol.net/private-day-trips",
+      "file": "private-day-trips.html",
+      "sha256": "79e0c05c81c7ceadbf326db3e043b2c8d55084d60558be43258042898bfc7c88"
+    },
+    {
+      "url": "https://www.wosol.net/tourism-transport",
+      "file": "tourism-transport.html",
+      "sha256": "3a25d83e72b2e6d5250fe659ab9521baa208fee4a8c9e229848b47ce592c7440"
+    },
+    {
+      "url": "https://www.wosol.net/umrah-visitor-transport",
+      "file": "umrah-visitor-transport.html",
+      "sha256": "aecc7721b6a13f5f2381f60047b6f7ee2096ea3932d885923725f17bdf1989be"
+    },
+    {
+      "url": "https://www.wosol.net/vehicle-rental-without-driver",
+      "file": "vehicle-rental-without-driver.html",
+      "sha256": "380ef455d26a986abcb2d5cdd5fdd3326c29c8fbdc7a875b70214f622e04ba4f"
+    },
+    {
+      "url": "https://www.wosol.net/workforce-project-transport",
+      "file": "workforce-project-transport.html",
+      "sha256": "58e203d953dcca097bd4fb77276b41f493586da8364f0519672a63f52fc06bc8"
+    },
+    {
+      "url": "https://www.wosol.net/en/",
+      "file": "en/index.html",
+      "sha256": "bc989c5453c614e24b463bb21fccf0c8dba8b9aaa6d53eb4d00be035ac0c133f"
+    },
+    {
+      "url": "https://www.wosol.net/en/airport-hotel-transfers/",
+      "file": "en/airport-hotel-transfers/index.html",
+      "sha256": "8e32020161975c0d22e8d06b7563cd102e3f815e8aaa917b80c0ad53cb8946dc"
+    },
+    {
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "file": "en/corporate-transport-saudi-arabia/index.html",
+      "sha256": "00e7cd8376e596a381a37d99556b98e364cb6d0cd96e0487ba3d6ac1511fa48a"
+    },
+    {
+      "url": "https://www.wosol.net/en/driver-only-services/",
+      "file": "en/driver-only-services/index.html",
+      "sha256": "b5ba183a3b4621778f3c20314a74f8adbbde01c9ad8875c122e4e3daf2520033"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "file": "en/employee-transport-dammam/index.html",
+      "sha256": "81516804d4eaaf15b4fec1c3c09bb2d955a974b1bdfef728e7cb5bf2563a8b6d"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "file": "en/employee-transport-jeddah/index.html",
+      "sha256": "eac69b94a25bad1b7097b6f5298842374819692db49492fbf4c61e12f663cf51"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "file": "en/employee-transport-madinah/index.html",
+      "sha256": "e91a932f5d412ceff26e937629d7e7d505ae8fc65c6e52e75bf896dff26df7b7"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "file": "en/employee-transport-makkah/index.html",
+      "sha256": "9460436ea1e6c6755239adbdd3ae737c2b42c0fc5b64940d11e98a3b2ec8b8b3"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "file": "en/employee-transport-riyadh/index.html",
+      "sha256": "ef308df585f2fa2caa561c015595582afc726c3ebe8493e6e46df384fdfa97a6"
+    },
+    {
+      "url": "https://www.wosol.net/en/event-conference-transport/",
+      "file": "en/event-conference-transport/index.html",
+      "sha256": "fe0d34c9a384f1f0682de36ee3767166ac843cd8b03bffb8512061d2269b4405"
+    },
+    {
+      "url": "https://www.wosol.net/en/executive-vip-transport/",
+      "file": "en/executive-vip-transport/index.html",
+      "sha256": "aece1a1ce13eba363d269556f2cb6964a527332d421e6746e230f04eece1aacc"
+    },
+    {
+      "url": "https://www.wosol.net/en/intercity-group-transport/",
+      "file": "en/intercity-group-transport/index.html",
+      "sha256": "3fcd6ad3a4241c3c13b41fd07ae223e0af06e5b3d39d33fa408561d630a12ca1"
+    },
+    {
+      "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+      "file": "en/king-abdulaziz-university-transport/index.html",
+      "sha256": "b05a8e8e1ee1e14299123871f3fc3dd8dc36ec01b1cf77082d0b1eea129439a0"
+    },
+    {
+      "url": "https://www.wosol.net/en/private-day-trips/",
+      "file": "en/private-day-trips/index.html",
+      "sha256": "cbd7f4614fe3a2336a3430105d1ff241d0c71d7e3648636483ce4efba96a83a8"
+    },
+    {
+      "url": "https://www.wosol.net/en/tourism-transport/",
+      "file": "en/tourism-transport/index.html",
+      "sha256": "07c86d0348d8cf28522a83ede7c6e4fca6e9a46689bec6a4cb4c0d225097c8f4"
+    },
+    {
+      "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+      "file": "en/umrah-visitor-transport/index.html",
+      "sha256": "5b874143b2d03ba9574bb97b0498a2d94912c29e6091fffd381df8397b0e83b0"
+    },
+    {
+      "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+      "file": "en/vehicle-rental-without-driver/index.html",
+      "sha256": "05d8d85a50d14f7bbcfbbd9ac6a46a53d9e1323838be2ab55d84bc6ccda7b633"
+    },
+    {
+      "url": "https://www.wosol.net/en/workforce-project-transport/",
+      "file": "en/workforce-project-transport/index.html",
+      "sha256": "15aeba6d030cc7df7476908f804b392b319511b7206e799735a70fc838552aae"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-neom",
+      "file": "employee-transport-neom.html",
+      "sha256": "405da19c23614e5476878a9a44fc4a9c62db22dc051cb054aea62d8a879cb4bc"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-neom/",
+      "file": "en/employee-transport-neom/index.html",
+      "sha256": "8ac3785ee1beb13f0e26183294a75a80d42f013c33142af04f19052082ba6755"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-baha",
+      "file": "employee-transport-al-baha.html",
+      "sha256": "0eb7b97880c661321610e4a90100e779ccf1c8bf2493ae8df96503d65ddae731"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "file": "en/employee-transport-al-baha/index.html",
+      "sha256": "740edbf51b249c7ba2bfda90a805cdb6e6128fd0d4e20f25e03c5ba64820f6c3"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-alula",
+      "file": "employee-transport-alula.html",
+      "sha256": "24d2421479445fb917e8a1885fb233136218774af398179d8b3eed2f14c18f7a"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-alula/",
+      "file": "en/employee-transport-alula/index.html",
+      "sha256": "2099a080b68e6d27a733a17e66cedff4d9895ea85871f148ef0813bb571c4f39"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-khobar",
+      "file": "employee-transport-al-khobar.html",
+      "sha256": "97cd8f0e14713d3e0433b1f5ac42130daa53c2f2e665ffbfd97c952247f69d85"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "file": "en/employee-transport-al-khobar/index.html",
+      "sha256": "488eb1ba746fc4588b119da46531120447eef15a073a58f853e63db39dffd64d"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-buraydah",
+      "file": "employee-transport-buraydah.html",
+      "sha256": "3ce3cccdc43e027e737a78b1e875e8fb09bd19168964b8bd00ee524cd431eae9"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "file": "en/employee-transport-buraydah/index.html",
+      "sha256": "50ea0c6762361305821d2951f301374e20e568ed7a7ae86522379edc3a4b3847"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "file": "employee-transport-rabigh.html",
+      "sha256": "21407930ba6c349187643601a148842d0db70b6095e593f10437984880a40a44"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "file": "en/employee-transport-rabigh/index.html",
+      "sha256": "22c600f05fa3dba020d652e21c31830300dd5c824b3da932628a58694e713cc3"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-qassim",
+      "file": "employee-transport-al-qassim.html",
+      "sha256": "64bfe8978b1889d21dd61a6934a01cf18aeca5d77ed606c3e57a0c007d6af7ea"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "file": "en/employee-transport-al-qassim/index.html",
+      "sha256": "6e45bc23e723cce7e04c0c086dad11ff064bcfc0df886d4370839ce643d7527e"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "file": "employee-transport-bisha.html",
+      "sha256": "f5f33c489d73fdc92ece9415e96f5f982a6600b5dd077343e28aa5d545019bad"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "file": "en/employee-transport-bisha/index.html",
+      "sha256": "57e0d818b1b09b16e35194bcf91052e96608af635ee5d6e904248c6473ba5a98"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-umluj",
+      "file": "employee-transport-umluj.html",
+      "sha256": "a262b25f92bb1c968186217044b12aef7d14c59035c8029da1e4d66472d79b8d"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-umluj/",
+      "file": "en/employee-transport-umluj/index.html",
+      "sha256": "a0f33f021cdf741f8971a1c3407945997e7891e718ad560abe0f2cfc0bd32d85"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-tabuk",
+      "file": "employee-transport-tabuk.html",
+      "sha256": "9152db9441d487d13bb885320dca1104daba33f11a8bf1ba67653f956de39015"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "file": "en/employee-transport-tabuk/index.html",
+      "sha256": "d983a15f95d4e3936e9627c91a437fadb7e0a329c0b3e588c1bf8139ff2e242b"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "file": "employee-transport-king-abdullah-economic-city.html",
+      "sha256": "5765f287f1d602c1db28466914723b3976ff51f7dd167a223ff39edff879c004"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "file": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "sha256": "7983dde951f54d2e53abac6e52de7cb0c0a6028851c75ddc6115129018ff618d"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-amaala",
+      "file": "employee-transport-amaala.html",
+      "sha256": "e2d1e140b8fd9e224bcfa180a6ce0b3d9388c241b2466276fcc0e3b0cd2cfada"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-amaala/",
+      "file": "en/employee-transport-amaala/index.html",
+      "sha256": "314c5cf1b44f32dfc7b602c52eb53c5f2b7ba41c349802c4d8e1ce48077fddac"
+    }
+  ],
+  "assets": [
+    "/css/approved-preview.c74345c59817.css",
+    "/js/ui-refinement.r91d65123ca8e.js",
+    "/assets/profile-2026/logo-brand.svg",
+    "/assets/profile-2026/approved-cartoon-bus.webp",
+    "/assets/fleet/showcase/fleet-3-1040.webp",
+    "/js/i18n.zoho.r776501fa49f3.js",
+    "/js/zoho-submit.re1d05b031c4f.js",
+    "/js/main.zoho.r72a95cfaf89f.js",
+    "/js/experience.r6e701ed4a0ea.js",
+    "/js/brand-route.recfa46735ec0.js",
+    "/js/measurement-config.js",
+    "/js/measurement.js",
+    "/assets/fleet/showcase/fleet-3-640.webp",
+    "/assets/fleet/showcase/fleet-3-1536.webp",
+    "/assets/fleet/showcase/fleet-2-1040.webp",
+    "/assets/fleet/showcase/fleet-2-640.webp",
+    "/assets/fleet/showcase/fleet-2-1536.webp",
+    "/assets/profile-2026/hero-approved-20261125.webp",
+    "/assets/fonts/web-5.woff2",
+    "/assets/fonts/web-1.woff2",
+    "/assets/fonts/web-7.woff2",
+    "/assets/fonts/web-2.woff2",
+    "/assets/fonts/web-6.woff2",
+    "/assets/fonts/web-4.woff2",
+    "/assets/fonts/web-3.woff2",
+    "/assets/fonts/web-9.woff2",
+    "/assets/fonts/web-8.woff2",
+    "/assets/fonts/web-15.woff2",
+    "/assets/fonts/web-14.woff2",
+    "/assets/fonts/web-11.woff2",
+    "/assets/fonts/web-10.woff2",
+    "/assets/fonts/web-13.woff2",
+    "/assets/fonts/web-12.woff2",
+    "/css/contact-live-20261126.css",
+    "/css/coverage-destinations-20261126.css",
+    "/assets/fleet/cars/yaris-branded.webp",
+    "/assets/fleet/cars/rav4-branded.webp",
+    "/assets/fleet/showcase/fleet-1-1040.webp",
+    "/assets/fleet/cars/staria-branded.webp",
+    "/assets/fleet/showcase/fleet-4-1040.webp",
+    "/assets/fleet/showcase/fleet-7-1040.webp",
+    "/js/quote-service-fields.r4d6ec31904b1.js",
+    "/assets/fleet/showcase/fleet-1-640.webp",
+    "/assets/fleet/showcase/fleet-1-1536.webp",
+    "/assets/fleet/showcase/fleet-4-640.webp",
+    "/assets/fleet/showcase/fleet-4-1536.webp",
+    "/assets/fleet/showcase/fleet-7-640.webp",
+    "/assets/fleet/showcase/fleet-7-1536.webp",
+    "/css/service-planning-20261124.css"
+  ],
+  "sitemapUrls": 62
+}
