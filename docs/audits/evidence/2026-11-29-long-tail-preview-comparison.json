@@ -1,0 +1,132 @@
+[
+  {
+    "page": "index.html",
+    "changes": [
+      {
+        "before": "<h3>رحلات اليوم الواحد</h3><p>برنامج يومك، في رحلة جماعية منظمة.</p>",
+        "after": "<h3>تأجير باص مع سائق</h3><p>رحلات يومية منظمة، وتأجير بالمشوار أو اليوم أو بعقود شهرية وسنوية، وفق برنامج مجموعتك.</p>",
+        "occurrences": 1
+      },
+      {
+        "before": "<h3>نقل طالبات جامعة الملك عبدالعزيز</h3>",
+        "after": "<h3>نقل طالبات جامعة الملك عبدالعزيز في جدة</h3>",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "en/index.html",
+    "changes": [
+      {
+        "before": "<h3>Day trips</h3><p>Your day’s programme, with coordinated group travel.</p>",
+        "after": "<h3>Bus hire with a driver</h3><p>Coordinated day trips, single journeys, daily hire or monthly and annual contracts, planned around your group.</p>",
+        "occurrences": 1
+      },
+      {
+        "before": "<h3>King Abdulaziz University transport</h3>",
+        "after": "<h3>King Abdulaziz University student transport in Jeddah</h3>",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "king-abdulaziz-university-transport.html",
+    "changes": [
+      {
+        "before": "<h2>استفسار أم طلب تسجيل؟</h2>",
+        "after": "<h2>للاستفسار عن باصات جامعة الملك عبدالعزيز في جدة</h2>",
+        "occurrences": 1
+      },
+      {
+        "before": ">استفسري عن الخدمة</a>",
+        "after": ">استفسري عن المسار والمواعيد</a>",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "en/king-abdulaziz-university-transport/index.html",
+    "changes": [
+      {
+        "before": "<h2>Enquiry or registration?</h2>",
+        "after": "<h2>Enquire about King Abdulaziz University transport in Jeddah</h2>",
+        "occurrences": 1
+      },
+      {
+        "before": ">Ask a question</a>",
+        "after": ">Ask about routes and schedules</a>",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "intercity-group-transport.html",
+    "changes": [
+      {
+        "before": "حدد مدن الانطلاق والوصول والمحطات المطلوبة ومدة الإقامة في كل وجهة. يتضمن نطاق الطلب اتجاه الرحلة ومواعيد العودة والانتظار إن احتجتم بقاء المركبة مع المجموعة.",
+        "after": "لرحلة مجموعة من جدة إلى الرياض أو بين مدن أخرى، حدد مواقع الانطلاق والوصول والتاريخ وعدد الركاب والأمتعة. وضّح هل تحتاج اتجاهًا واحدًا أو ذهابًا وعودة، والمحطات المطلوبة ومدة الإقامة في كل وجهة، ومواعيد العودة والانتظار إن احتجتم بقاء المركبة مع المجموعة. نراجع البرنامج والتوافر قبل تأكيد الحجز.",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "en/intercity-group-transport/index.html",
+    "changes": [
+      {
+        "before": "Specify origin, destination, intermediate stops and time at each location. Include journey direction, return times and any requirement for the vehicle to remain with the group.",
+        "after": "For a private group journey from Jeddah to Riyadh or between other cities, share the pickup and drop-off locations, date, passenger count and luggage. Specify whether you need a one-way or return trip, intermediate stops, time at each location, return times and whether the vehicle should stay with the group. We review the itinerary and availability before confirming the booking.",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "umrah-visitor-transport.html",
+    "changes": [
+      {
+        "before": "هل يمكن طلب نقل المجموعة بين مكة والمدينة؟",
+        "after": "هل يمكن طلب باص لمجموعة عمرة من المدينة المنورة إلى مكة المكرمة؟",
+        "occurrences": 1
+      },
+      {
+        "before": "نعم، حدد التاريخ ومواقع الإقامة وعدد الركاب وحجم الأمتعة لنخطط للمسار ونوع المركبة.",
+        "after": "نعم، يمكن طلب نقل المجموعة من المدينة المنورة إلى مكة المكرمة أو في الاتجاه العكسي. حدد التاريخ ومواقع الإقامة وعدد الركاب وحجم الأمتعة لنخطط للمسار ونوع المركبة.",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "en/umrah-visitor-transport/index.html",
+    "changes": [
+      {
+        "before": "Can we request group transport between Makkah and Madinah?",
+        "after": "Can we arrange an Umrah group bus from Madinah to Makkah?",
+        "occurrences": 1
+      },
+      {
+        "before": "Yes. Share the date, accommodation locations, passenger numbers and luggage requirements so we can plan the route and vehicle category.",
+        "after": "Yes. You can request group transport from Madinah to Makkah or in the reverse direction. Share the date, accommodation locations, passenger numbers and luggage requirements so we can plan the route and vehicle category.",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "private-day-trips.html",
+    "changes": [
+      {
+        "before": "<h2>نطاق الخدمة</h2>",
+        "after": "<h2>تأجير باص مع سائق في جدة وبقية المملكة</h2>",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "page": "en/private-day-trips/index.html",
+    "changes": [
+      {
+        "before": "<h2>Service areas</h2>",
+        "after": "<h2>Bus hire with a driver in Jeddah and across Saudi Arabia</h2>",
+        "occurrences": 1
+      }
+    ]
+  }
+]
