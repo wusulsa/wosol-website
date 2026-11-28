@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "robots": [
+      "index,follow"
+    ],
+    "canonicalCorrect": true,
+    "inSitemap": true
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "robots": [
+      "index,follow"
+    ],
+    "canonicalCorrect": true,
+    "inSitemap": true
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "robots": [
+      "index,follow"
+    ],
+    "canonicalCorrect": true,
+    "inSitemap": true
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "robots": [
+      "index,follow"
+    ],
+    "canonicalCorrect": true,
+    "inSitemap": true
+  }
+]

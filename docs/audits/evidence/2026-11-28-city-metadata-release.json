@@ -1,0 +1,42 @@
+[
+  {
+    "file": "employee-transport-jeddah.html",
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "status": 200,
+    "latestMatchesRepo": true,
+    "beforeSha": "b75c06aea9f867cf868bae56a7870a158f8b85ab305b5a37f861fd21870f5f46",
+    "afterSha": "6c774732a58e34b28a2c110250c17a2e309b2afce04937b54f1a9a8674421ae5",
+    "title": "نقل موظفين في جدة للشركات | وسل",
+    "description": "نقل موظفي الشركات في جدة بعقود شهرية وسنوية ومسارات تناسب السكن ومواقع العمل والورديات، مع التتبع والتقارير التشغيلية المشمولة. اطلب عرضًا لمنشأتك."
+  },
+  {
+    "file": "en/employee-transport-jeddah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "status": 200,
+    "latestMatchesRepo": true,
+    "beforeSha": "eac69b94a25bad1b7097b6f5298842374819692db49492fbf4c61e12f663cf51",
+    "afterSha": "b14c0ab0350e1064812b63e56d2b94512d762d8c2763c78f154ed69865de9a61",
+    "title": "Employee & Staff Transport in Jeddah | WOSOL",
+    "description": "Staff transport in Jeddah with monthly and annual contracts, routes planned around work sites and shifts, plus tracking and operational reports. Request a quote."
+  },
+  {
+    "file": "employee-transport-riyadh.html",
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "status": 200,
+    "latestMatchesRepo": true,
+    "beforeSha": "ce1209a0179505428025e268fbf745b5f40b82db3846f913ba324dd2edc05f88",
+    "afterSha": "d43884ed98b64b57fd648f852c1b7e0f604c15e513dea3d771caa9ce42530e17",
+    "title": "نقل موظفين في الرياض بعقود للشركات | وسل",
+    "description": "نقل وتوصيل موظفي الشركات في الرياض بعقود شهرية وسنوية، ومسارات بين السكن ومقار العمل تناسب الورديات. تتبع وتقارير تشغيلية مشمولة. اطلب عرضًا لمنشأتك."
+  },
+  {
+    "file": "en/employee-transport-riyadh/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "status": 200,
+    "latestMatchesRepo": true,
+    "beforeSha": "ef308df585f2fa2caa561c015595582afc726c3ebe8493e6e46df384fdfa97a6",
+    "afterSha": "3d73d8de77e65e200a15faf6afe283d573dd797d67e470949ea60ac41e99829a",
+    "title": "Employee & Staff Transport in Riyadh | WOSOL",
+    "description": "Employee transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included."
+  }
+]
