@@ -1,0 +1,868 @@
+[
+  {
+    "url": "https://www.wosol.net/register",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/register"
+    ],
+    "noindex": false,
+    "title": "تسجيل نقل طالبات جامعة الملك عبدالعزيز في جدة | وُسُل",
+    "questions": [],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/register/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/register/"
+    ],
+    "noindex": false,
+    "title": "Student Transport Registration in Jeddah | WOSOL",
+    "questions": [],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/airport-hotel-transfers",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/airport-hotel-transfers"
+    ],
+    "noindex": false,
+    "title": "نقل وتوصيل المطار والفنادق للمجموعات | وسل",
+    "questions": [
+      "  هل تكفي سعة الركاب لتحديد المركبة؟  لا، عدد الحقائب وحجمها مهمان أيضًا. أرسل بيانات الركاب والأمتعة معًا لنراجع الخيار المناسب.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/corporate-transport-saudi-arabia"
+    ],
+    "noindex": false,
+    "title": "نقل الموظفين ومنسوبي الشركات في السعودية | وسل",
+    "questions": [
+      "  ما البيانات المطلوبة لتخطيط النقل خارج جدة والرياض؟  أرسل المدينة ومواقع الانطلاق والوصول وتاريخ البداية وعدد الركاب. وللطلبات متعددة المدن، حدّد مسؤول التنسيق ومواعيد التشغيل لكل موقع.  ",
+      "  كيف أرسل طلباً يشمل عدة مدن؟  حدّد المدن في حقل المنطقة، وأضف العدد والمواقع والورديات وأيام التشغيل لكل مدينة في الملاحظات.  ",
+      "  كيف أجهز طلبًا لورديات موسمية أو موقع جديد؟  أرسل تاريخ البداية والنهاية، وعدد الركاب لكل وردية وروابط مواقع التجمع والوصول. وضّح الأيام التي تتغير فيها الأعداد أو المواعيد لنراعيها في خطة التشغيل.  ",
+      "  هل التتبع والتقارير التشغيلية مشمولة؟  نعم، التتبع والتقارير التشغيلية مشمولة بخدمة نقل الجهات، مع تشغيل ومتابعة على مدار الساعة. تحدد خطة التشغيل جهة استلام التقارير ودوريتها وصلاحيات الوصول. استقبال الاستفسارات في المكتب من الأحد إلى الخميس، من 9 صباحًا إلى 5 عصرًا بتوقيت السعودية.  ",
+      "  أحتاج مركبات فقط أو سائقين فقط؛ ما الخدمة المناسبة؟  اختر تأجير مركبات بدون سائق إذا كان السائقون متوفرين لدى منشأتك، أو توفير سائقين دون مركبات إذا كانت المركبات متوفرة لديكم. أما نقل المنسوبين فيبدأ بتحديد الركاب والمسارات والورديات. لكل خيار صفحة خدمة مستقلة توضح البيانات المطلوبة لطلب العرض.  ",
+      "  هل تنقل وسل الموظفين والعمال من السكن إلى مقر العمل والعودة؟  نعم، تنظم وسل نقل الموظفين والعمال بين مقرات السكن ومواقع العمل، وفق النظام الذي تحدده الجهة المستفيدة. ويمكن ترتيب الخدمة بمواعيد ثابتة أو بحسب الورديات، مع تحديد نقاط التجمع وأوقات الوصول والمغادرة ضمن خطة التشغيل.  ",
+      "  هل يمكن تنظيم النقل لعدة مقرات سكن أو مواقع عمل؟  يمكن إعداد خطة تشمل أكثر من نقطة سكن أو موقع عمل. تُراجع مواقع الركاب وأعدادهم ومواعيد حضورهم وانصرافهم لتحديد المسارات والمركبات المناسبة، مع مراعاة زمن الرحلة وتسلسل نقاط التجمع.  ",
+      "  هل توفرون النقل الترددي للفنادق والمنشآت؟  نعم، يمكن تنظيم رحلات ترددية متكررة بين نقاط محددة، مثل سكن موظفي الفندق ومقر العمل، وفق أوقات التشغيل وحركة الركاب. أما نقل ضيوف الفندق من المطار أو إلى وجهات أخرى، فيُرتب بحسب برنامج تنقلاتهم واحتياجات الأمتعة.  ",
+      "  كيف تُنظم خدمة النقل عند اختلاف ورديات الموظفين؟  تُبنى الخطة على مواعيد بداية كل وردية ونهايتها، وعدد الركاب ومواقع سكنهم. ويُراعى تزامن الرحلات لتحديد عدد المركبات المطلوب، مع الاتفاق على آلية التنسيق عند تغيير أوقات الدوام أو أعداد المستفيدين.  "
+    ],
+    "city_links": 17
+  },
+  {
+    "url": "https://www.wosol.net/driver-only-services",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/driver-only-services"
+    ],
+    "noindex": false,
+    "title": "توفير سائقين بعقود شهرية وسنوية في السعودية | وسل",
+    "questions": [
+      "  هل يمكن طلب سائق بعقد شهري أو سنوي خارج جدة؟  نعم، نستقبل طلبات توفير السائقين بعقود شهرية وسنوية في جميع مدن المملكة، ومنها الرياض ومكة المكرمة والمدينة المنورة والدمام والخبر والعلا. حدد المدينة وموقع العمل ومدة العقد لنراجع احتياجك.  ",
+      "  لدينا مركبات ونحتاج سائقين فقط؛ هل تتوفر هذه الخدمة؟  نعم، توفر وسل سائقين لمركبات العملاء بعقود شهرية وسنوية. تُراجع فئات المركبات ومواقع العمل وساعات التشغيل والورديات لتحديد متطلبات الخدمة ونطاق المسؤوليات قبل بدء التعاقد. لا تشمل هذه الخدمة توفير مركبة؛ ولطلب حل يشمل المركبة والسائق، اختر خدمة النقل المناسبة من خدماتنا.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-dammam",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-dammam"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في الدمام للشركات | وسل",
+    "questions": [
+      "  هل تشمل الخدمة موقعًا خارج الدمام؟  أرسل موقع البداية والوجهة، بما فيها الخبر أو الظهران عند الحاجة، وحدّد أيام العمل والورديات لتخطيط المسار وحساب مدة الرحلة.  ",
+      "  كيف أطلب النقل بين السكن وأكثر من موقع عمل؟  قسّم الطلب حسب الوجهة، مع عدد الموظفين ونقطة الانطلاق والوردية لكل مجموعة. حدّد ما إذا كان الموظفون ينتقلون مباشرة إلى موقع واحد أو بين مواقع خلال اليوم؛ فالنقل إلى مقر العمل يختلف عن التنقل التشغيلي بين المواقع.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-jeddah"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في جدة للشركات | وسل",
+    "questions": [
+      "  هل يمكن جمع موظفين من أحياء مختلفة في جدة؟  نعم، يمكن طلب دراسة عدة نقاط تجمع. يُراجع ترتيبها وزمن الرحلة والسعة قبل اعتماد المسار والسعر.  ",
+      "  هل أختار نقطة تجمع واحدة أم عدة نقاط؟  ابدأ بمواقع سكن الموظفين ووقت وصولهم المطلوب إلى العمل. نقطة تجمع مشتركة تقلل عدد التوقفات، بينما قد تخدم عدة نقاط مجموعات متباعدة. نراجع توزيع الركاب والمسار لاختيار ترتيب مناسب؛ ولا توجد مدة رحلة واحدة تنطبق على جميع الأحياء.  ",
+      "  ما المعلومات التي تساعد على مقارنة عروض نقل الموظفين؟  قارن العروض على المسار نفسه وعدد الرحلات وأيام التشغيل والسعة ومدة العقد. راجع ما يشمله السعر، والانتظار، وآلية تعديل الجدول، وترتيبات البديل. السعر وحده لا يوضح الفرق بين نطاقَي خدمة مختلفين.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-madinah",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-madinah"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في المدينة المنورة للشركات | وسل",
+    "questions": [
+      "  هل يمكن اختلاف عدد الركاب بين الذهاب والعودة؟  نعم، اذكر العدد الفعلي لكل اتجاه وموعد. تُدرس السعة المطلوبة لكل رحلة ويُوضح جدولها في العرض قبل الاعتماد.  ",
+      "  ما الذي أرفقه إذا تغير جدول الموظفين خلال الأسبوع؟  أرسل جدولًا حسب اليوم يوضح عدد الركاب وأوقات الحضور والانصراف ونقاط التجمع. ميّز الأيام الثابتة عن الاستثناءات، مثل تغطية وردية إضافية، لتجنب افتراض جدول موحّد لا يعكس احتياج المنشأة.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-makkah",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-makkah"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في مكة المكرمة للشركات | وسل",
+    "questions": [
+      "  هل يغطي الطلب الورديات الموسمية في مكة؟  حدّد بداية البرنامج ونهايته وأعداد الركاب لكل وردية، مع توضيح قيود الوصول أو التصاريح اللازمة للموقع.  ",
+      "  كيف أوضح متطلبات وصول الموظفين إلى موقع العمل؟  أرفق موقع الوصول الدقيق، واسم البوابة أو نقطة الإنزال، وأي تعليمات دخول معروفة لدى منشأتك. وضّح المواعيد التي لا يمكن تغييرها، وأي قيود على دخول المركبات، ليُدرس المسار على أساس المتطلبات الفعلية للموقع.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-riyadh"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في الرياض للشركات | وسل",
+    "questions": [
+      "  كيف أطلب النقل لأكثر من مقر في الرياض؟  أرفق قائمة مستقلة لكل مقر تشمل موقعه وعدد الموظفين ونقاط التجمع والورديات؛ ويُفصل نطاق كل مسار داخل العرض.  ",
+      "  كيف أنظم نقل الموظفين مع اختلاف بداية الورديات؟  جهّز جدولًا لكل وردية يتضمن وقت الحضور والانصراف وعدد الركاب ونقاط التجمع والمقر المقصود. أظهر أي تداخل بين الورديات؛ فهذه البيانات تساعد على تحديد الرحلات والسعة المطلوبة لكل وقت بدل جمع الاحتياج في عدد إجمالي واحد.  ",
+      "  هل أطلب عرضًا واحدًا للفروع أم عرضًا لكل مقر؟  يمكنك إرسال طلب موحّد مع تفصيل مستقل لكل مقر. أضف مسؤول التنسيق والمواقع والأعداد والمواعيد لكل فرع، حتى يكون نطاق كل مسار قابلًا للمراجعة داخل العرض.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/event-conference-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/event-conference-transport"
+    ],
+    "noindex": false,
+    "title": "نقل الفعاليات والمؤتمرات والمجموعات | وسل",
+    "questions": [
+      "  هل يشمل الطلب عدة أيام؟  نعم، أرسل برنامج كل يوم ومواقعه وأعداد ركابه. يفصل العرض نطاق الرحلات والانتظار لكل يوم.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/executive-vip-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/executive-vip-transport"
+    ],
+    "noindex": false,
+    "title": "نقل الوفود وضيوف الأعمال | وسل",
+    "questions": [
+      "  هل يمكن طلب مركبة مع سائق لعدة ساعات؟  يمكن تقديم الطلب مع المدة والمدن والوجهات المتوقعة؛ يحدد العرض نطاق الاستخدام والانتظار والتكلفة.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/"
+    ],
+    "noindex": false,
+    "title": "وسل للنقل | نقل الموظفين والطالبات وتأجير الحافلات",
+    "questions": [
+      "  التقنية وآلية المتابعة      تشغيل ذكي، رؤية متكاملة  ما وراء الرحلة، منظومة تعمل لأجلك.   التتبع والتقارير التشغيلية مشمولة، مع تشغيل ومتابعة على مدار الساعة. تُحدد تفاصيل الربط مع أنظمة العميل ضمن نطاق الاتفاق.     GPS  تتبع مباشر  متابعة مواقع المركبات والمسارات.    KPI  لوحات مؤشرات  رؤية تشغيلية لمؤشرات الأداء.    API  تكامل الأنظمة  ربط الأنظمة وتبادل البيانات.    OPS  تقارير آلية  تقارير أسبوعية وشهرية حسب الاتفاق.     \n ",
+      "  عن وٌسُل    وُسُل النقل للنقليات  خبرة بدأت في جدة. وطموح يمتد مع المملكة.  منذ تأسيسها عام 2013، تقدم وٌسُل حلول نقل للأفراد والمنشآت والمؤسسات التعليمية. نجمع بين المركبات المتنوعة والسائقين المؤهلين والتقنية الحديثة لتقديم خدمة مرنة، واضحة التفاصيل، ومناسبة لاحتياج كل رحلة.   العناية  السلامة  الاحتراف  الكفاءة     تعرّف على وسل  لمحة عن أسطول وسل  لقطات من مركبات وسل وشعارها، لتتعرف على جانب من أسطولنا عن قرب.       فيديو قصير من أسطول وسل · 14 ثانية     \n ",
+      "  هل الخدمة تشمل جميع فروع الجامعة؟  الفرع المدرج حالياً في نموذج الاشتراك هو السليمانية. تواصلي معنا لتأكيد إمكانية الخدمة لأي فرع آخر قبل تقديم الطلب.  ",
+      "  هل إرسال النموذج يحجز مقعداً؟  إرسال النموذج هو طلب اشتراك، ويؤكد الفريق التغطية والتوافر والتفاصيل قبل اعتماد الخدمة.  ",
+      "  متى أطلب النقل للفصل الدراسي أو فترة الاختبارات؟  تواصلي عند توفر جدولك وحددي الحي وفرع الجامعة وأيام الحضور ووقت الذهاب والعودة. أرسلي أي تغيير في جدول الاختبارات للفريق لمراجعة إمكانية تعديل المسار؛ لا يتأكد المقعد أو التعديل إلا بعد موافقة الفريق.  ",
+      "  ما تكلفة نقل الموظفين في جدة؟  تعتمد التكلفة على المسار وعدد الركاب ونوع المركبة والورديات وأيام التشغيل ومدة التعاقد. أرسل التفاصيل للحصول على عرض مناسب.  ",
+      "  كيف أجهز طلبًا لورديات موسمية أو موقع جديد؟  أرسل تاريخ البداية والنهاية، وعدد الركاب لكل وردية وروابط مواقع التجمع والوصول. تُراجع التغطية والسعة والجدول قبل تأكيد العرض، ولا يُعد تقديم الطلب حجزًا نهائيًا.  ",
+      "   مستندات إضافية  اختياري   \n  السجل التجاري (اختياري)    اختيار ملف  لم يُحدد ملف   \n  الشهادة الضريبية (اختياري)    اختيار ملف  لم يُحدد ملف   \n  العنوان الوطني (اختياري)    اختيار ملف  لم يُحدد ملف   \n PDF أو JPG أو PNG، حتى 3 ميجابايت لكل ملف و9 ميجابايت إجمالاً. المرفقات اختيارية وتُرسل مع الطلب عبر خدمة البريد Zoho Forms.   "
+    ],
+    "city_links": 17
+  },
+  {
+    "url": "https://www.wosol.net/intercity-group-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/intercity-group-transport"
+    ],
+    "noindex": false,
+    "title": "نقل المجموعات بين مدن السعودية | وسل",
+    "questions": [
+      "  هل هذه خدمة تذاكر فردية بمواعيد ثابتة؟  هذه الصفحة لطلبات النقل الخاص للمجموعات وفق برنامج متفق عليه؛ لا تعرض جدول تذاكر فردية أو رحلات عامة ثابتة.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/king-abdulaziz-university-transport"
+    ],
+    "noindex": false,
+    "title": "نقل طالبات جامعة الملك عبدالعزيز بجدة | وسل",
+    "questions": [
+      "  هل الخدمة تشمل جميع فروع الجامعة؟  الفرع المدرج حالياً في نموذج الاشتراك هو السليمانية. تواصلي معنا لتأكيد إمكانية الخدمة لأي فرع آخر قبل تقديم الطلب.  ",
+      "  هل يمكن الاشتراك في الذهاب فقط أو العودة فقط؟  نعم، يمكنك اختيار اتجاه واحد أو الذهاب والعودة في نموذج التسجيل. حددي مواعيد الحضور والانصراف لتوضيح احتياجك.  ",
+      "  هل إرسال النموذج يحجز مقعداً؟  إرسال النموذج هو طلب اشتراك، ويؤكد الفريق التغطية والتوافر والتفاصيل قبل اعتماد الخدمة.  ",
+      "  متى أطلب النقل للفصل الدراسي أو فترة الاختبارات؟  تواصلي عند توفر جدولك وحددي الحي وفرع الجامعة وأيام الحضور ووقت الذهاب والعودة. أرسلي أي تغيير في جدول الاختبارات للفريق لمراجعة إمكانية تعديل المسار؛ لا يتأكد المقعد أو التعديل إلا بعد موافقة الفريق.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/private-day-trips",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/private-day-trips"
+    ],
+    "noindex": false,
+    "title": "تأجير باص مع سائق في السعودية | وسل",
+    "questions": [
+      "  هل توفر وسل تأجير باص مع سائق باليوم أو بعقد شهري وسنوي؟  نعم، نوفر تأجير الحافلات مع سائق بالمشوار واليوم وبعقود شهرية وسنوية في جميع أنحاء المملكة. يُحدد ترتيب الخدمة بحسب عدد الركاب، ومسار الرحلات، وأيام التشغيل وساعاته؛ سواء لتنقلات الموظفين المنتظمة أو الرحلات والفعاليات. ويُوضح عرض السعر نطاق الخدمة المتفق عليه.  ",
+      "  ما المعلومات المطلوبة لتأجير باص مع سائق في جدة؟  حدد يوم الرحلة وعدد الركاب ونقطة الانطلاق والوجهة ووقت العودة، وهل تحتاج انتظار المركبة أو محطات إضافية. بهذه التفاصيل نعدّ عرضًا لنطاق الرحلة المطلوب.  ",
+      "  أحتاج باصًا صغيرًا لمجموعة محدودة؛ كيف أختار المركبة المناسبة؟  نوفر مركبات وحافلات بسعات وأحجام متنوعة تناسب احتياجاتكم، من المجموعات الصغيرة إلى فرق العمل الكبيرة، مع اختيار المركبة المناسبة بحسب عدد الركاب وطبيعة الاستخدام ومتطلبات التشغيل. تضم فئات حافلات وسل سعات 9 أو 11 راكبًا، و21 راكبًا، و51 راكبًا. نراجع أيضًا الأمتعة وطبيعة الطريق؛ فعدد المقاعد وحده لا يحدد مساحة الحقائب. وتُؤكد الفئة والسعة والتوافر عند إعداد عرض السعر.  ",
+      "  كيف يُحدد سعر تأجير باص مع سائق، وما الذي يشمله؟  الخدمة هنا لتأجير حافلة مع سائق. يعتمد عرض السعر على فئة المركبة، وعدد الركاب، ومواقع الانطلاق والوصول، ومدة الاستخدام، وعدد الرحلات ونقاط التوقف. يُوضح الطلب مواعيد الذهاب والعودة وأي فترات انتظار، ثم تُحدد الخدمات المشمولة والتكاليف الإضافية في العرض قبل التعاقد؛ فلا نعتمد سعرًا ثابتًا لجميع الرحلات.  ",
+      "  هل يمكن طلب رحلة باتجاه واحد؟  نعم، يمكن طلب اتجاه واحد أو ذهاب وعودة. حدد الخيار والتاريخ والمواعيد ليتم تسعير نطاق الرحلة المطلوب.  ",
+      "  ما الفرق بين استئجار باص لرحلة ونظام نقل الموظفين بعقد؟  يُحدد استئجار الباص لرحلة بمسار وموعد ومدة استخدام معينة. أما عقد نقل الموظفين فينظم رحلات متكررة بين السكن والعمل، وفق أيام التشغيل والورديات ونقاط التجمع المتفق عليها. ويُختار النظام بحسب انتظام الحاجة ومتطلبات المنشأة.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/tourism-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/tourism-transport"
+    ],
+    "noindex": false,
+    "title": "نقل سياحي ورحلات مجموعات في السعودية | وسل",
+    "questions": [
+      "  هل يمكن تنظيم النقل لعدة وجهات؟  نعم، أرسل الوجهات بترتيب الزيارة مع الأيام والأوقات، لننظم المسار ومدد الانتقال والتوقف.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/umrah-visitor-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/umrah-visitor-transport"
+    ],
+    "noindex": false,
+    "title": "نقل الحجاج والمعتمرين بين جدة ومكة والمدينة | وسل",
+    "questions": [
+      "  كيف نرتّب نقل المعتمرين من مطار جدة إلى فنادق مكة؟  أرسل رقم الرحلة وموعد الوصول واسم الفندق وعدد الركاب والحقائب. ننسّق نقطة الالتقاء ومسار النقل إلى الفندق، ويمكن إدراج العودة إلى المطار أو الانتقال إلى المدينة المنورة في الطلب نفسه.  ",
+      "  هل يمكن حجز باص مع سائق لمجموعة عمرة؟  نعم، يمكن طلب حافلة مع سائق لرحلة بين جدة ومكة أو لبرنامج متعدد الرحلات. نحدد فئة المركبة وفق عدد الركاب والأمتعة، ونوضح المسارات والانتظار والعودة في العرض.  ",
+      "  ما الفرق بين نقل العمرة ونقل الحجاج خلال الموسم؟  نقل العمرة يرتب حسب برنامج الزيارة؛ أما نقل الحجاج فيتطلب مراجعة التصاريح وضوابط الدخول والمسارات المسموح بها للموسم. طلب النقل لا يشمل إصدار التأشيرات أو التصاريح.  ",
+      "  هل يمكن طلب باص لمجموعة عمرة من المدينة المنورة إلى مكة المكرمة؟  نعم، يمكن طلب نقل المجموعة من المدينة المنورة إلى مكة المكرمة أو في الاتجاه العكسي. حدد التاريخ ومواقع الإقامة وعدد الركاب وحجم الأمتعة لنخطط للمسار ونوع المركبة.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/vehicle-rental-without-driver",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/vehicle-rental-without-driver"
+    ],
+    "noindex": false,
+    "title": "تأجير مركبات بدون سائق للجهات والشركات | وسل",
+    "questions": [
+      "  هل يمكن استئجار مركبة دون سائق لتشغيلها لدى الشركة؟  نعم، توفر وسل خيار تأجير مركبات دون سائق بحسب احتياج المنشأة والفئات المتاحة. يُحدد نوع المركبة ومدة الاستخدام ونطاق التشغيل، وتُوضح شروط الاستخدام ومسؤوليات الأطراف في عرض الخدمة والعقد. هذا الخيار لا يشمل سائقًا؛ وإذا احتجتم المركبة والسائق معًا، فاختاروا خدمة النقل المناسبة مع توضيح برنامج الرحلات في طلب عرض السعر.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/workforce-project-transport",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/workforce-project-transport"
+    ],
+    "noindex": false,
+    "title": "نقل فرق العمل والمشاريع في السعودية | وسل",
+    "questions": [
+      "  ما البيانات اللازمة لتسعير نقل العمال؟  مواقع السكن والعمل، عدد الركاب لكل وردية، أيام التشغيل، تاريخ البداية ومدة المشروع، وأي شروط لدخول المواقع.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/"
+    ],
+    "noindex": false,
+    "title": "WOSOL | Employee Transport, Student Transport & Bus Hire",
+    "questions": [
+      "  Technology and reporting      SMART OPERATIONS. CONNECTED INSIGHT.  Behind every journey, a connected operation.   Tracking and operational reporting are included, with operations and monitoring around the clock. Integration with customer systems is defined in the agreed scope.     GPS  Live tracking  Visibility of vehicle locations and routes.    KPI  Performance dashboards  Operational visibility of key indicators.    API  Systems integration  Connected systems and data exchange.    OPS  Automated reports  Weekly and monthly reporting as agreed.     \n ",
+      "  About WOSOL    WOSOL TRANSPORTATION  Experience rooted in Jeddah. Ambition growing with the Kingdom.  Since 2013, WOSOL has provided transportation for individuals, organisations and educational institutions. We bring together varied vehicles, qualified drivers and modern technology to deliver flexible services with a clear scope for every journey.   Care  Safety  Professionalism  Efficiency     MEET WOSOL  A closer look at the WOSOL fleet  A short look at WOSOL vehicles and their distinctive branding.       A short WOSOL fleet film · 14 seconds     \n ",
+      "  Are all university campuses covered?  Al Sulaymaniyah is the campus currently listed in the form. Contact us to confirm availability for any other campus before registering.  ",
+      "  Does submitting the form reserve a seat?  Submission is a subscription request. Our team confirms coverage, availability and details before the service is agreed.  ",
+      "  When should I enquire for a new term or exams?  Enquire when your timetable is available. Share your neighbourhood, campus, attendance days and outbound and return times. Send exam timetable changes to the team for route review. Seats and schedule changes require confirmation.  ",
+      "  How much does employee transport in Jeddah cost?  Cost depends on routes, passenger count, vehicle requirements, shifts, operating days and contract duration. Share your requirements for a suitable quote.  ",
+      "  How do I plan seasonal shifts or a new site?  Share start and end dates, passengers per shift and pickup and destination links. Coverage, capacity and schedules are reviewed before a quote is confirmed. An enquiry is not a confirmed booking.  ",
+      "   Supporting documents  Optional   \n  Commercial registration (optional)    Choose file  No file selected   \n  Tax certificate (optional)    Choose file  No file selected   \n  National address (optional)    Choose file  No file selected   \n PDF, JPG or PNG: up to 3 MB per file and 9 MB total. Attachments are optional and sent with your request through Zoho Forms.   "
+    ],
+    "city_links": 17
+  },
+  {
+    "url": "https://www.wosol.net/en/airport-hotel-transfers/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/airport-hotel-transfers/"
+    ],
+    "noindex": false,
+    "title": "Airport & Hotel Transfers for Groups | WOSOL",
+    "questions": [
+      "  Is passenger capacity enough to select a vehicle?  No. Bag numbers and sizes also matter. Share both passenger and luggage details so we can assess a suitable option.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/corporate-transport-saudi-arabia/"
+    ],
+    "noindex": false,
+    "title": "Employee & Corporate Transport in Saudi Arabia | WOSOL",
+    "questions": [
+      "  What information is needed for transport outside Jeddah and Riyadh?  Share the city, pickup and destination locations, start date and passenger numbers. For multi-city requests, include a coordination contact and operating schedule for each site.  ",
+      "  How do I request transport for multiple cities?  List the cities in the region field and include headcount, locations, shifts and operating days for each city in the notes.  ",
+      "  How do I plan seasonal shifts or a new site?  Share start and end dates, passengers per shift and pickup and destination links. Identify days when passenger numbers or timings change so they can be reflected in the operating plan.  ",
+      "  Are tracking and operational reports included?  Yes. Corporate transport includes tracking and operational reporting, with round-the-clock operations and monitoring. The operating plan defines report recipients, frequency and access permissions. Office enquiries are handled Sunday to Thursday, 9 am–5 pm Saudi time.  ",
+      "  Should I request vehicles, drivers or staff transport?  Choose vehicle rental without a driver if your organisation has drivers, or driver-only services if you already have vehicles. For staff transport, start with passenger numbers, routes and shifts. Each option has a dedicated service page explaining the information needed for a quote.  ",
+      "  Does WOSOL transport employees and workers between accommodation and work?  Yes. WOSOL organises transport between staff accommodation and workplaces according to the client organisation’s requirements. Services can follow fixed schedules or shift patterns, with pickup points and arrival and departure times defined in the operating plan.  ",
+      "  Can transport cover multiple accommodation sites or workplaces?  A transport plan can include several accommodation sites or workplaces. We review passenger locations, numbers and work schedules to select suitable routes and vehicles, taking journey times and the order of pickup stops into account.  ",
+      "  Do you provide scheduled shuttle services for hotels and other organisations?  Yes. We can organise repeated shuttle journeys between agreed locations, such as hotel staff accommodation and the workplace, around operating hours and passenger demand. Hotel guest transfers from airports or to other destinations are planned separately around the guests’ itinerary and luggage requirements.  ",
+      "  How is transport organised for employees working different shifts?  The plan uses each shift’s start and finish times, passenger numbers and accommodation locations. Overlapping journeys are considered when determining how many vehicles are needed. Arrangements for coordinating changes to working hours or passenger numbers are agreed in advance.  "
+    ],
+    "city_links": 17
+  },
+  {
+    "url": "https://www.wosol.net/en/driver-only-services/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/driver-only-services/"
+    ],
+    "noindex": false,
+    "title": "Monthly & Annual Driver Services in Saudi Arabia | WOSOL",
+    "questions": [
+      "  Can I hire a driver monthly or annually outside Jeddah?  Yes. We welcome monthly and annual driver-hire requests from cities throughout Saudi Arabia, including Riyadh, Makkah, Madinah, Dammam, Khobar and AlUla. Share the city, work location and contract duration so we can review your requirements.  ",
+      "  We have our own vehicles and only need drivers. Can WOSOL help?  Yes. WOSOL provides drivers for customers’ vehicles on monthly and annual contracts. We review vehicle categories, work locations, operating hours and shifts to define service requirements and responsibilities before contracting. A vehicle is not included in this service. If you need both a vehicle and a driver, choose the relevant transport service from our service catalogue.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-dammam/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-dammam/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Dammam | WOSOL",
+    "questions": [
+      "  Can a route include a destination outside Dammam?  Share the origin and destination, including Khobar or Dhahran where needed, along with working days and shifts so we can plan the route and estimate journey time.  ",
+      "  How do we request transport from accommodation to several workplaces?  Break down the request by destination, showing passenger numbers, pickup location and shift for each group. State whether employees travel directly to one workplace or move between sites during the day; commuting and inter-site transport have different requirements.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-jeddah/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Jeddah | WOSOL",
+    "questions": [
+      "  Can employees be collected from different Jeddah neighbourhoods?  You can request multiple pickup points. Their sequence, journey time and capacity are reviewed before the route and price are agreed.  ",
+      "  Should we use one pickup point or several?  Start with employee accommodation locations and required arrival times. One shared pickup point reduces stops; several points may suit groups living farther apart. Passenger distribution and routing guide the arrangement; there is no single journey time for every neighbourhood.  ",
+      "  How can we compare staff transport quotes?  Compare the same route, trip frequency, operating days, capacity and contract duration. Review price inclusions, waiting time, schedule changes and replacement arrangements. Price alone does not explain differences in service scope.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-madinah/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-madinah/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Madinah | WOSOL",
+    "questions": [
+      "  Can outbound and return journeys have different passenger numbers?  Yes. Specify the actual count and time for each direction so capacity and the journey schedule can be assessed in the quotation.  ",
+      "  What if staff schedules change during the week?  Provide a day-by-day schedule with passenger numbers, arrival and departure times, and pickup points. Separate regular days from exceptions such as an additional shift, rather than assuming one timetable fits the whole week.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-makkah/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-makkah/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Makkah | WOSOL",
+    "questions": [
+      "  Can I request seasonal staff transport in Makkah?  Share start and end dates and passenger numbers for each shift, including any site access restrictions or required permits.  ",
+      "  How should we explain access requirements at the workplace?  Share the exact destination, gate or drop-off point, and any access instructions supplied by your organisation. Identify fixed arrival times and vehicle access restrictions so route planning reflects the actual site requirements.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-riyadh/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Riyadh | WOSOL",
+    "questions": [
+      "  How do I request transport for several Riyadh offices?  Provide each office location, passenger count, pickup points and shifts. The quotation should define each route separately.  ",
+      "  How do we plan transport for different shift start times?  Prepare a schedule for each shift with arrival and departure times, passenger numbers, pickup points and destination. Show any overlap between shifts. This helps define trips and capacity for each time slot instead of relying on one total headcount.  ",
+      "  Should we request one quote for all branches?  You can submit one consolidated request with a separate breakdown for each workplace. Include coordination contacts, locations, passenger numbers and timings for each branch so every route has a clear scope in the proposal.  "
+    ],
+    "city_links": 8
+  },
+  {
+    "url": "https://www.wosol.net/en/event-conference-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/event-conference-transport/"
+    ],
+    "noindex": false,
+    "title": "Event & Conference Transport for Groups | WOSOL",
+    "questions": [
+      "  Can a request cover several days?  Yes. Share each day’s programme, locations and passenger numbers. The quote separates journeys and waiting requirements by day.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/executive-vip-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/executive-vip-transport/"
+    ],
+    "noindex": false,
+    "title": "Executive & Business Guest Transport | WOSOL",
+    "questions": [
+      "  Can I request a vehicle with a driver for several hours?  Submit the required duration, cities and expected destinations. The quote specifies usage, waiting arrangements and pricing.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/intercity-group-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/intercity-group-transport/"
+    ],
+    "noindex": false,
+    "title": "Intercity Group Transport in Saudi Arabia | WOSOL",
+    "questions": [
+      "  Is this an individual scheduled ticket service?  This service is for private group transport on an agreed itinerary. This page does not offer individual tickets or a fixed public timetable.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/king-abdulaziz-university-transport/"
+    ],
+    "noindex": false,
+    "title": "Female Student Transport to King Abdulaziz University | WOSOL",
+    "questions": [
+      "  Are all university campuses covered?  Al Sulaymaniyah is the campus currently listed in the form. Contact us to confirm availability for any other campus before registering.  ",
+      "  Can I request outbound-only or inbound-only transport?  Yes. Select one-way or return journeys in the registration form and include your class start and finish times.  ",
+      "  Does submitting the form reserve a seat?  Submission is a subscription request. Our team confirms coverage, availability and details before the service is agreed.  ",
+      "  When should I enquire for a new term or exams?  Enquire when your timetable is available. Share your neighbourhood, campus, attendance days and outbound and return times. Send exam timetable changes to the team for route review. Seats and schedule changes require confirmation.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/private-day-trips/"
+    ],
+    "noindex": false,
+    "title": "Bus Hire with a Driver in Saudi Arabia | WOSOL",
+    "questions": [
+      "  Can I hire a bus with a driver for a day or on a monthly or annual contract?  Yes. We offer single-trip, daily, monthly and annual bus hire with a driver across Saudi Arabia. The service is planned around passenger numbers, routes, operating days and hours, whether for regular employee transport, trips or events. The quotation sets out the agreed service scope.  ",
+      "  What do I need to request a bus with a driver in Jeddah?  Provide the travel date, passenger count, pickup point, destination and return time. Include any waiting time or extra stops so we can quote for the full journey.  ",
+      "  We need a small bus for our group. How do we choose the right vehicle?  We offer vehicles and buses in a range of sizes and seating capacities, from small groups to large workforces. The right vehicle depends on passenger numbers, intended use and operating requirements. WOSOL bus categories include 9 or 11, 21 and 51 passenger seats. We also review luggage and route conditions: seat capacity alone does not determine luggage space. The vehicle category, seating capacity and availability are confirmed when preparing your quotation.  ",
+      "  How is bus hire with a driver priced, and what does the quote include?  This service provides a bus with a driver. Pricing depends on the vehicle category, passenger numbers, pickup and destination locations, hire duration, number of journeys and stops. Include departure and return times and any waiting periods in your request. The quotation sets out what is included and any additional charges before you contract; there is no single fixed price for every journey.  ",
+      "  Can I request a one-way trip?  Yes. Request a one-way or return trip and include dates and times so we can quote the required journey scope.  ",
+      "  What is the difference between hiring a bus for a trip and an employee transport contract?  Bus hire for a trip covers a specific route, schedule and hire period. An employee transport contract organises recurring journeys between accommodation and workplaces around agreed operating days, shifts and pickup points. The right option depends on how regularly transport is needed and your organisation’s requirements.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/tourism-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/tourism-transport/"
+    ],
+    "noindex": false,
+    "title": "Tourist & Group Transport in Saudi Arabia | WOSOL",
+    "questions": [
+      "  Can transport cover several destinations?  Yes. List destinations in visiting order, with dates and times, so we can plan travel and stop durations.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/umrah-visitor-transport/"
+    ],
+    "noindex": false,
+    "title": "Hajj & Umrah Transport: Jeddah, Makkah & Madinah | WOSOL",
+    "questions": [
+      "  How do we arrange Jeddah Airport transfers to a Makkah hotel?  Share the flight number, arrival time, hotel name, passenger count and luggage requirements. We coordinate the meeting point and hotel transfer; return airport journeys or onward travel to Madinah can be included in the same request.  ",
+      "  Can we hire a bus with a driver for an Umrah group?  Yes. Request a bus with a driver for a Jeddah–Makkah journey or a multi-trip itinerary. The vehicle category is matched to passengers and luggage, with routes, waiting time and return arrangements specified in the quote.  ",
+      "  How does Hajj-season transport differ from Umrah transport?  Umrah transport is planned around the visit itinerary. Hajj-season journeys also require review of applicable permits, entry restrictions and approved routes. Transport requests do not include issuing visas or permits.  ",
+      "  Can we arrange an Umrah group bus from Madinah to Makkah?  Yes. You can request group transport from Madinah to Makkah or in the reverse direction. Share the date, accommodation locations, passenger numbers and luggage requirements so we can plan the route and vehicle category.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/vehicle-rental-without-driver/"
+    ],
+    "noindex": false,
+    "title": "Vehicle Rental Without a Driver for Businesses | WOSOL",
+    "questions": [
+      "  Can our company rent a vehicle without a driver?  Yes. WOSOL offers vehicle rental without a driver based on your organisation’s needs and the available vehicle categories. The vehicle type, rental period and operating scope are defined, with usage terms and each party’s responsibilities set out in the quotation and contract. This option does not include a driver. If you need both a vehicle and a driver, choose the relevant transport service and include your journey schedule in the quote request.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/en/workforce-project-transport/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/workforce-project-transport/"
+    ],
+    "noindex": false,
+    "title": "Workforce & Project Team Transport in Saudi Arabia | WOSOL",
+    "questions": [
+      "  What do you need to quote workforce transport?  Accommodation and site locations, passengers per shift, operating days, start date, project duration and site access requirements.  "
+    ],
+    "city_links": 2
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-neom",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-neom"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في نيوم للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-neom/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-neom/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in NEOM | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-baha",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-al-baha"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في الباحة للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-al-baha/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Al Baha | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-alula",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-alula"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في العلا للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-alula/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-alula/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in AlUla | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-khobar",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-al-khobar"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في الخبر للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-al-khobar/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Al Khobar | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-buraydah",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-buraydah"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في بريدة للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-buraydah/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Buraydah | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-rabigh",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-rabigh"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في رابغ للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-rabigh/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Rabigh | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-qassim",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-al-qassim"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في القصيم للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-al-qassim/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Al Qassim | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-bisha",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-bisha"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في بيشة للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-bisha/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-bisha/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Bisha | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-umluj",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-umluj"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في أملج للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-umluj/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-umluj/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Umluj | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-tabuk",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-tabuk"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في تبوك للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-tabuk/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in Tabuk | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-king-abdullah-economic-city"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في مدينة الملك عبدالله الاقتصادية للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in King Abdullah Economic City (KAEC) | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-amaala",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/employee-transport-amaala"
+    ],
+    "noindex": false,
+    "title": "باصات نقل موظفين في أمالا للشركات | وسل",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-amaala/",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/employee-transport-amaala/"
+    ],
+    "noindex": false,
+    "title": "Employee Shuttle & Bus Transport in AMAALA | WOSOL",
+    "questions": [],
+    "city_links": 5
+  },
+  {
+    "url": "https://www.wosol.net/news-rehlat-manafe.html",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/news-rehlat-manafe.html"
+    ],
+    "noindex": false,
+    "title": "وسل توقّع اتفاقية تعاون مع شركة رحلات ومنافع للسياحة | أخبار وسل",
+    "questions": [],
+    "city_links": 0
+  },
+  {
+    "url": "https://www.wosol.net/en/news-rehlat-manafe.html",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/news-rehlat-manafe.html"
+    ],
+    "noindex": false,
+    "title": "WOSOL signs a cooperation agreement with Rehlat W Manafe Tourism | WOSOL News",
+    "questions": [],
+    "city_links": 0
+  },
+  {
+    "url": "https://www.wosol.net/news-hadiyah-alkhair.html",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/news-hadiyah-alkhair.html"
+    ],
+    "noindex": false,
+    "title": "وسل توقّع اتفاقية تعاون مع شركة هدية الخير الاستثمارية | أخبار وسل",
+    "questions": [],
+    "city_links": 0
+  },
+  {
+    "url": "https://www.wosol.net/en/news-hadiyah-alkhair.html",
+    "status": 200,
+    "canonical": [
+      "https://www.wosol.net/en/news-hadiyah-alkhair.html"
+    ],
+    "noindex": false,
+    "title": "WOSOL signs a cooperation agreement with Hadiyah Alkhair Investment Company | WOSOL News",
+    "questions": [],
+    "city_links": 0
+  }
+]
