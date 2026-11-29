@@ -1,0 +1,167 @@
+{
+  "pages": [
+    {
+      "url": "https://www.wosol.net/private-day-trips",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/private-day-trips",
+      "faq_count": 6,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/private-day-trips?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/private-day-trips",
+      "faq_count": 6,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/private-day-trips/",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/private-day-trips/",
+      "faq_count": 6,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/private-day-trips/?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/private-day-trips/",
+      "faq_count": 6,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "faq_count": 9,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "faq_count": 9,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "faq_count": 9,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "faq_count": 9,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/vehicle-rental-without-driver",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/vehicle-rental-without-driver",
+      "faq_count": 1,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/vehicle-rental-without-driver?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/vehicle-rental-without-driver",
+      "faq_count": 1,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+      "faq_count": 1,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/vehicle-rental-without-driver/?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+      "faq_count": 1,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/driver-only-services",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/driver-only-services",
+      "faq_count": 2,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/driver-only-services?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/driver-only-services",
+      "faq_count": 2,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/driver-only-services/",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/driver-only-services/",
+      "faq_count": 2,
+      "mobile_fix": true
+    },
+    {
+      "url": "https://www.wosol.net/en/driver-only-services/?verify=faq20261129",
+      "status": 200,
+      "hash_match": true,
+      "index_follow": true,
+      "x_robots": null,
+      "canonical": "https://www.wosol.net/en/driver-only-services/",
+      "faq_count": 2,
+      "mobile_fix": true
+    }
+  ],
+  "sitemap_count": 62,
+  "all_target_urls_in_sitemap": true,
+  "robots": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+}
