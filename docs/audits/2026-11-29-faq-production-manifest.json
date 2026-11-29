@@ -1,0 +1,58 @@
+[
+  {
+    "path": "private-day-trips.html",
+    "url": "https://www.wosol.net/private-day-trips",
+    "status": 200,
+    "before_sha256": "006ab7ecce15ac6af70dd29f429c3bf8c5929428fbf871274970a32a1aab1eb1",
+    "after_sha256": "bb74cf3a2ebdadaa3a3483417e822cd6322a208cda7dbca77f47e2c968e81f89"
+  },
+  {
+    "path": "en\\private-day-trips\\index.html",
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "status": 200,
+    "before_sha256": "9ac318efeaa1bf6df67b0b98a32018e1d6d5b7f50491311f219455791d358cb1",
+    "after_sha256": "30f25ec2946f45e14a842c4d8d6b89be15fce05047ffdc02d6446369ad80eac1"
+  },
+  {
+    "path": "corporate-transport-saudi-arabia.html",
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "before_sha256": "eea787e3d8ffc68a046a4e884cf21bf62c8a461f1169f6b4e5cffb725c26528d",
+    "after_sha256": "335ab25fc85f16ec05811df4dd4f090cf8144244413708acc9a94d7295f36714"
+  },
+  {
+    "path": "en\\corporate-transport-saudi-arabia\\index.html",
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "status": 200,
+    "before_sha256": "6185af33303832a6f5d3fb0abef1a477b8d845f35fcc9c3b32a6e6faddef6466",
+    "after_sha256": "f7be355e9f6c2f2a3d4d96ba1ccbb0dabada71c60121fa356f24164e520a1d83"
+  },
+  {
+    "path": "vehicle-rental-without-driver.html",
+    "url": "https://www.wosol.net/vehicle-rental-without-driver",
+    "status": 200,
+    "before_sha256": "380ef455d26a986abcb2d5cdd5fdd3326c29c8fbdc7a875b70214f622e04ba4f",
+    "after_sha256": "f5e2dfe987b3a6c18c094bc293493536f54827becd7c57166f0c0b78ad506906"
+  },
+  {
+    "path": "en\\vehicle-rental-without-driver\\index.html",
+    "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+    "status": 200,
+    "before_sha256": "05d8d85a50d14f7bbcfbbd9ac6a46a53d9e1323838be2ab55d84bc6ccda7b633",
+    "after_sha256": "b337cfea6dc5162c2440be6769ca0061f7e29f920dbda20a57bfbae16b6e677c"
+  },
+  {
+    "path": "driver-only-services.html",
+    "url": "https://www.wosol.net/driver-only-services",
+    "status": 200,
+    "before_sha256": "69e19f816e003028d9b9a62bde32bc7fad573b9f5edcbe7babab2cb47110fe6d",
+    "after_sha256": "fe32dd099275fe5300b6435bfce37684d33ae519d1d54c930b6992bb0a79e5eb"
+  },
+  {
+    "path": "en\\driver-only-services\\index.html",
+    "url": "https://www.wosol.net/en/driver-only-services/",
+    "status": 200,
+    "before_sha256": "b5ba183a3b4621778f3c20314a74f8adbbde01c9ad8875c122e4e3daf2520033",
+    "after_sha256": "6d2b34060496c2fd48d573bb6a91e1c72bcd0487923478580984bae920201263"
+  }
+]
