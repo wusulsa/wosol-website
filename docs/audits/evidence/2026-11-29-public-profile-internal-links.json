@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "scope": "wosol.net; read-only public profile and internal link audit",
+  "public_profile": {
+    "source": "https://share.google/uZfKSrBPZacYBu7zo",
+    "name": "مؤسسة وسل النقل",
+    "rating": 4.2,
+    "review_count": 306,
+    "phone": "0536060003",
+    "website": "https://www.wosol.net/",
+    "description": "Public description covers university and employee transport, capacities, monthly/annual contracts, license 35/00001075, unified number 920003790. Does not mention driver-only, vehicle-only or Umrah explicitly.",
+    "services_status": "Detailed service list not exposed in inspected public Search/Maps Overview/About; publication unproven, not rejected.",
+    "review_observation": "One displayed low-rated review about delayed response had no owner reply visible in the inspected excerpt. Not a complete review audit; allegations not verified."
+  },
+  "internal_links": [
+    {
+      "language": "ar",
+      "home_city_links": 17,
+      "corporate_city_links": 5,
+      "missing_from_corporate": [
+        "/employee-transport-al-baha",
+        "/employee-transport-al-khobar",
+        "/employee-transport-al-qassim",
+        "/employee-transport-alula",
+        "/employee-transport-amaala",
+        "/employee-transport-bisha",
+        "/employee-transport-buraydah",
+        "/employee-transport-king-abdullah-economic-city",
+        "/employee-transport-neom",
+        "/employee-transport-rabigh",
+        "/employee-transport-tabuk",
+        "/employee-transport-umluj"
+      ]
+    },
+    {
+      "language": "en",
+      "home_city_links": 17,
+      "corporate_city_links": 5,
+      "missing_from_corporate": [
+        "/en/employee-transport-al-baha/",
+        "/en/employee-transport-al-khobar/",
+        "/en/employee-transport-al-qassim/",
+        "/en/employee-transport-alula/",
+        "/en/employee-transport-amaala/",
+        "/en/employee-transport-bisha/",
+        "/en/employee-transport-buraydah/",
+        "/en/employee-transport-king-abdullah-economic-city/",
+        "/en/employee-transport-neom/",
+        "/en/employee-transport-rabigh/",
+        "/en/employee-transport-tabuk/",
+        "/en/employee-transport-umluj/"
+      ]
+    }
+  ],
+  "live_checks": [
+    {
+      "path": "/corporate-transport-saudi-arabia",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "eea787e3d8ffc68a046a4e884cf21bf62c8a461f1169f6b4e5cffb725c26528d"
+    },
+    {
+      "path": "/en/corporate-transport-saudi-arabia/",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "6185af33303832a6f5d3fb0abef1a477b8d845f35fcc9c3b32a6e6faddef6466"
+    },
+    {
+      "path": "/register/",
+      "status": 200,
+      "contains_legacy_license_9900": false,
+      "matches_local": false,
+      "note": "No edit inferred from byte mismatch; current registration content shown."
+    },
+    {
+      "path": "/?page_id=1050",
+      "final_url": "https://www.wosol.net/king-abdulaziz-university-transport",
+      "final_status": 200,
+      "note": "Search tool returned stale content; direct request follows existing redirect correctly."
+    }
+  ],
+  "changes": {
+    "website": false,
+    "profile": false,
+    "campaigns": false,
+    "forms_submitted": false,
+    "index_requests": 0
+  }
+}
