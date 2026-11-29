@@ -1,0 +1,594 @@
+[
+  {
+    "path": "airport-hotel-transfers.html",
+    "url": "https://www.wosol.net/airport-hotel-transfers",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "corporate-transport-saudi-arabia.html",
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "driver-only-services.html",
+    "url": "https://www.wosol.net/driver-only-services",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-al-baha.html",
+    "url": "https://www.wosol.net/employee-transport-al-baha",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-al-khobar.html",
+    "url": "https://www.wosol.net/employee-transport-al-khobar",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-al-qassim.html",
+    "url": "https://www.wosol.net/employee-transport-al-qassim",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-alula.html",
+    "url": "https://www.wosol.net/employee-transport-alula",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-amaala.html",
+    "url": "https://www.wosol.net/employee-transport-amaala",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-bisha.html",
+    "url": "https://www.wosol.net/employee-transport-bisha",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-buraydah.html",
+    "url": "https://www.wosol.net/employee-transport-buraydah",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-dammam.html",
+    "url": "https://www.wosol.net/employee-transport-dammam",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-jeddah.html",
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-king-abdullah-economic-city.html",
+    "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-madinah.html",
+    "url": "https://www.wosol.net/employee-transport-madinah",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-makkah.html",
+    "url": "https://www.wosol.net/employee-transport-makkah",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-neom.html",
+    "url": "https://www.wosol.net/employee-transport-neom",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-rabigh.html",
+    "url": "https://www.wosol.net/employee-transport-rabigh",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-riyadh.html",
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-tabuk.html",
+    "url": "https://www.wosol.net/employee-transport-tabuk",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "employee-transport-umluj.html",
+    "url": "https://www.wosol.net/employee-transport-umluj",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "event-conference-transport.html",
+    "url": "https://www.wosol.net/event-conference-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "executive-vip-transport.html",
+    "url": "https://www.wosol.net/executive-vip-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "index.html",
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "intercity-group-transport.html",
+    "url": "https://www.wosol.net/intercity-group-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "king-abdulaziz-university-transport.html",
+    "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "news-hadiyah-alkhair.html",
+    "url": "https://www.wosol.net/news-hadiyah-alkhair.html",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "news-rehlat-manafe.html",
+    "url": "https://www.wosol.net/news-rehlat-manafe.html",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "private-day-trips.html",
+    "url": "https://www.wosol.net/private-day-trips",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "register.html",
+    "url": "https://www.wosol.net/register",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "sitemap.xml",
+    "url": "https://www.wosol.net/sitemap.xml",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "tourism-transport.html",
+    "url": "https://www.wosol.net/tourism-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "umrah-visitor-transport.html",
+    "url": "https://www.wosol.net/umrah-visitor-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "vehicle-rental-without-driver.html",
+    "url": "https://www.wosol.net/vehicle-rental-without-driver",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "workforce-project-transport.html",
+    "url": "https://www.wosol.net/workforce-project-transport",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "css/wosol-film.css",
+    "url": "https://www.wosol.net/css/wosol-film.css",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "css/wosol-news.css",
+    "url": "https://www.wosol.net/css/wosol-news.css",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/index.html",
+    "url": "https://www.wosol.net/en/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/news-hadiyah-alkhair.html",
+    "url": "https://www.wosol.net/en/news-hadiyah-alkhair.html",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/news-rehlat-manafe.html",
+    "url": "https://www.wosol.net/en/news-rehlat-manafe.html",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/airport-hotel-transfers/index.html",
+    "url": "https://www.wosol.net/en/airport-hotel-transfers/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/corporate-transport-saudi-arabia/index.html",
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/driver-only-services/index.html",
+    "url": "https://www.wosol.net/en/driver-only-services/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-al-baha/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-al-khobar/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-al-qassim/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-alula/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-alula/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-amaala/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-amaala/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-bisha/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-bisha/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-buraydah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-dammam/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-dammam/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-jeddah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-king-abdullah-economic-city/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-madinah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-madinah/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-makkah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-makkah/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-neom/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-neom/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-rabigh/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-riyadh/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-tabuk/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/employee-transport-umluj/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-umluj/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/event-conference-transport/index.html",
+    "url": "https://www.wosol.net/en/event-conference-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/executive-vip-transport/index.html",
+    "url": "https://www.wosol.net/en/executive-vip-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/intercity-group-transport/index.html",
+    "url": "https://www.wosol.net/en/intercity-group-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/king-abdulaziz-university-transport/index.html",
+    "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/private-day-trips/index.html",
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/register/index.html",
+    "url": "https://www.wosol.net/en/register/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/tourism-transport/index.html",
+    "url": "https://www.wosol.net/en/tourism-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/umrah-visitor-transport/index.html",
+    "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/vehicle-rental-without-driver/index.html",
+    "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "en/workforce-project-transport/index.html",
+    "url": "https://www.wosol.net/en/workforce-project-transport/",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "assets/news/hadiyah-agreement.webp",
+    "url": "https://www.wosol.net/assets/news/hadiyah-agreement.webp",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "assets/news/rehlat-agreement.webp",
+    "url": "https://www.wosol.net/assets/news/rehlat-agreement.webp",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "assets/news/rehlat-meeting.webp",
+    "url": "https://www.wosol.net/assets/news/rehlat-meeting.webp",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "assets/news/wosol-fleet-film.mp4",
+    "url": "https://www.wosol.net/assets/news/wosol-fleet-film.mp4",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  },
+  {
+    "path": "assets/news/wosol-fleet-poster.webp",
+    "url": "https://www.wosol.net/assets/news/wosol-fleet-poster.webp",
+    "status": 200,
+    "match": true,
+    "last_modified": "Sun, 29 Nov 2026 21:11:14 GMT",
+    "x_robots": null
+  }
+]
