@@ -1,0 +1,98 @@
+{
+  "status": "prepared, awaiting visual QA and hosted preview",
+  "changes": [
+    {
+      "file": "employee-transport-rabigh.html",
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "before": "<section><h2>تخطيط المسار حسب الوجهة</h2><p>إذا كان الطلب يشمل رابغ ووجهة قريبة مثل مدينة الملك عبدالله الاقتصادية، افصل نقاط الوصول والرحلات لكل موقع. وضّح الانتظار ومتطلبات الدخول بدل افتراض أن المواقع تشترك في المسار نفسه.</p></section>",
+      "after": "<section><h2>تنظيم نقاط السكن والوصول في رابغ</h2><p>عند انطلاق الموظفين من أكثر من مقر سكن في رابغ، حدّد عدد الركاب في كل نقطة ووقت وصولهم المطلوب إلى العمل. يُراجع ترتيب الالتقاط ووقت الانتظار لكل نقطة، مع فصل رحلة الذهاب عن العودة عند اختلاف المجموعات أو المواعيد.</p><p>إذا كان التشغيل يشمل <a href=\"/employee-transport-king-abdullah-economic-city\">مدينة الملك عبدالله الاقتصادية</a>، فحدّد بوابة الدخول وموقع العمل لكل رحلة ومتطلبات الوصول التي تبلغكم بها الجهة المستقبلة. تُراجع هذه الرحلات كمسارات مستقلة بحسب الطلب، ولا يُفترض أنها ضمن المسار نفسه أو السعر نفسه.</p></section>",
+      "baseline_main_matches_live": true
+    },
+    {
+      "file": "en/employee-transport-rabigh/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "before": "<section><h2>Plan the route for your destination</h2><p>If your request covers Rabigh and another destination such as KAEC, separate the endpoints and journeys for each site. Specify waiting time and entry requirements instead of assuming a shared route.</p></section>",
+      "after": "<section><h2>Planning accommodation pickups and workplace arrivals in Rabigh</h2><p>When employees travel from several accommodation locations in Rabigh, specify the passenger count at each pickup point and the required arrival time at work. Pickup order and waiting time are reviewed for each stop, with outbound and return journeys planned separately when groups or schedules differ.</p><p>If operations include <a href=\"/en/employee-transport-king-abdullah-economic-city/\">King Abdullah Economic City (KAEC)</a>, specify the entry gate and workplace for each journey, together with access requirements provided by the receiving organisation. These journeys are assessed as separate routes for your request; they are not assumed to share the same route or price.</p></section>",
+      "baseline_main_matches_live": true
+    },
+    {
+      "file": "employee-transport-bisha.html",
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "before": "<section><h2>تخطيط المسار حسب الوجهة</h2><p>لنقل فرق تعمل في بيشة، أرسل جدول الورديات الأسبوعي وأيام التشغيل وأوقات العودة. وضّح إن كانت العودة ثابتة أو تتغير يوميًا لتحديد عدد الرحلات والانتظار ضمن العرض.</p></section>",
+      "after": "<section><h2>تنظيم الورديات ورحلات العودة في بيشة</h2><p>لتنظيم نقل الموظفين في بيشة، يُبنى جدول الرحلات على أيام العمل ومواعيد بدء كل وردية وانتهائها، مع تحديد عدد الركاب لكل رحلة. إذا اختلف موعد العودة عن وقت انتهاء الوردية أو تغيّر بين أيام الأسبوع، يُوضّح ذلك في الجدول لتحديد الرحلات والانتظار ضمن عرض السعر.</p><p>للمنشآت التي توزّع فرقها بين أكثر من موقع عمل، تساعد خطة <a href=\"/workforce-project-transport\">نقل فرق العمل والمشاريع</a> على توضيح نقطة السكن والوجهة وموعد الوصول لكل مجموعة. ويُحدّد نطاق تعديل الجدول وآلية التنسيق عند تغيّر الوردية ضمن الاتفاق، سواء كان التشغيل برحلات ثابتة أو نقل ترددي.</p></section>",
+      "baseline_main_matches_live": true
+    },
+    {
+      "file": "en/employee-transport-bisha/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "before": "<section><h2>Plan the route for your destination</h2><p>For teams working in Bisha, share the weekly shift schedule, working days and return times. State whether return journeys are fixed or vary daily to define trip counts and waiting time in the quote.</p></section>",
+      "after": "<section><h2>Planning shifts and return journeys in Bisha</h2><p>Employee transport in Bisha is scheduled around working days and the start and end of each shift, with passenger numbers specified for every trip. If return times differ from shift end times or vary during the week, these details are included in the schedule to define the journeys and waiting time covered by the quote.</p><p>For organisations with teams at several workplaces, a <a href=\"/en/workforce-project-transport/\">workforce and project transport</a> plan identifies the accommodation location, destination and arrival time for each group. The agreement defines the scope of schedule changes and coordination when shifts change, whether operations use fixed trips or recurring shuttles.</p></section>",
+      "baseline_main_matches_live": true
+    },
+    {
+      "file": "employee-transport-king-abdullah-economic-city.html",
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "before": "من جدة أو رابغ كمسارات",
+      "after": "من جدة أو <a href=\"/employee-transport-rabigh\">رابغ</a> كمسارات"
+    },
+    {
+      "file": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "before": "from Jeddah or Rabigh are assessed",
+      "after": "from Jeddah or <a href=\"/en/employee-transport-rabigh/\">Rabigh</a> are assessed"
+    }
+  ],
+  "validation": [
+    {
+      "file": "employee-transport-rabigh.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    },
+    {
+      "file": "en/employee-transport-rabigh/index.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    },
+    {
+      "file": "employee-transport-bisha.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    },
+    {
+      "file": "en/employee-transport-bisha/index.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    },
+    {
+      "file": "employee-transport-king-abdullah-economic-city.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    },
+    {
+      "file": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "head_header_footer_unchanged": true,
+      "mirror_matches": true,
+      "main_internal_links_resolve": true
+    }
+  ],
+  "sitemap": {
+    "urls": 66,
+    "lastmod": 6,
+    "undated": 60,
+    "unchanged_on_rebuild": true
+  },
+  "visual_qa": {
+    "status": "incomplete",
+    "requested_mobile_width": 390,
+    "actual_reported_width": 1560,
+    "requested_desktop_width": 1366,
+    "actual_desktop_width": 5464,
+    "screenshots": "capture failed",
+    "DOM": "all four updated city pages visible; LinkedIn present; no horizontal overflow at actual 1560px"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "preview-only; not deployed to wosol.net",
+  "policy": "Only verified content edits are dated. Unknown dates are omitted. Rebuilds must not refresh dates. Review signatures and dates before release.",
+  "pages": {
+    "https://www.wosol.net/employee-transport-rabigh": {
+      "file": "employee-transport-rabigh.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    },
+    "https://www.wosol.net/en/employee-transport-rabigh/": {
+      "file": "en/employee-transport-rabigh/index.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "6b673276563e1544fbe1b86811de021d166eddfbe789275b216d325d72989dcb",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    },
+    "https://www.wosol.net/employee-transport-bisha": {
+      "file": "employee-transport-bisha.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "ce0bda706f7b0b884684e3344666fd2cde2c67bab3befd6cd7a4dc6db8f12df2",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    },
+    "https://www.wosol.net/en/employee-transport-bisha/": {
+      "file": "en/employee-transport-bisha/index.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "b949b22ba01eebd65927f44699e93f5c1bde28638acbfecd5a0bf96629802e34",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    },
+    "https://www.wosol.net/employee-transport-king-abdullah-economic-city": {
+      "file": "employee-transport-king-abdullah-economic-city.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "bf450f6d16a19fb9cb25394d57e45f36fbbd42f1066a6961b163c3455092dd00",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    },
+    "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/": {
+      "file": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "lastmod": "2026-12-01T00:45:47+03:00",
+      "sha256": "2e460fb73e87bb8c96af55e7f868e9d6c35dd5d8c5ab4b403202e7cd372d813f",
+      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
+      "baseline_commit": "86cd765"
+    }
+  }
+}
