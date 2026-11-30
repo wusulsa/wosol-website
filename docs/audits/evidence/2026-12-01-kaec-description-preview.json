@@ -1,0 +1,37 @@
+{
+  "comparison": [
+    {
+      "language": "ar",
+      "before": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في مدينة الملك عبدالله الاقتصادية بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+      "after": "باصات نقل موظفين في مدينة الملك عبدالله الاقتصادية بين السكن والعمل، بعقود شهرية وسنوية ومسارات تناسب الورديات. اطلب عرض سعر حسب احتياج منشأتك.",
+      "before_length": 181,
+      "after_length": 143
+    },
+    {
+      "language": "en",
+      "before": "Employee shuttle and bus transport in King Abdullah Economic City (KAEC) on monthly and annual contracts. Share pickup points and shifts to review routes, coverage and a tailored quote.",
+      "after": "Employee buses in King Abdullah Economic City (KAEC), from accommodation to work. Monthly or annual contracts and shift-based routes. Request a tailored quote.",
+      "before_length": 185,
+      "after_length": 159
+    }
+  ],
+  "deployment": {
+    "id": "appgprj_6ad67faaa8148191a287e91c8d672716~appgdep_82991cdc81688191a454d0636e23067e",
+    "project_id": "appgprj_6ad67faaa8148191a287e91c8d672716",
+    "title": "معاينة تحسين واجهة وسل",
+    "version_id": "appgprj_6ad67faaa8148191a287e91c8d672716~appgver_b2b23dd97af081918dfd6303df8eda8d",
+    "type": "publish",
+    "status": "pending",
+    "publication_stage": "publishing",
+    "is_async_publication": true,
+    "url": "https://wosol-ui-review.a-m-alyamani.chatgpt.site",
+    "has_mcp": null,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": null,
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-30T22:27:57.752102+00:00"
+  },
+  "official_unchanged": true,
+  "html_change_scope": "meta-description only"
+}
