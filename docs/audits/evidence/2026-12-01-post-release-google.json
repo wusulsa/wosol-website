@@ -1,0 +1,151 @@
+{
+  "ok": true,
+  "siteUrl": "https://www.wosol.net/",
+  "results": [
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=9P--8FbWB3Fn1rDvZV5gFw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Discovered - currently not indexed",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=2d6w6Jqvw28aeBO07eBMOQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Discovered - currently not indexed",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=cqxP15_gGcEpDJw_29Q-MA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Discovered - currently not indexed",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.wosol.net/"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=7k14bPV683K-tG1Ygpt8eQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Discovered - currently not indexed",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=_DHMtBOIoC4Pk6vN0VtvoQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Submitted and indexed",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-28T14:50:06Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+          "userCanonical": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "result": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=_4UMA1aFSyAazXsKhCSVWQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Submitted and indexed",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-28T14:50:06Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+          "userCanonical": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+          "sitemap": [
+            "https://www.wosol.net/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.wosol.net/employee-transport-king-abdullah-economic-city"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "projectId": "e694c4ce-993f-4d82-a2f9-d252fc9ddd93",
+    "url": "https://app.openseo.so/p/e694c4ce-993f-4d82-a2f9-d252fc9ddd93/settings/integrations"
+  }
+}
