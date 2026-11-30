@@ -45,6 +45,38 @@
       "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
       "baseline_commit": "86cd765",
       "metadata_note": "Meta description only updated 2026-12-01; original substantive lastmod retained."
+    },
+    "https://www.wosol.net/employee-transport-makkah": {
+      "file": "employee-transport-makkah.html",
+      "lastmod": "2026-11-28T22:50:27+03:00",
+      "sha256": "9f4efa72d869c15f134f4ad480b50c613f84238c11be892c9fae1ee0eb6f51a6",
+      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
+      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
+      "status": "preview-only pending production approval"
+    },
+    "https://www.wosol.net/en/employee-transport-makkah/": {
+      "file": "en/employee-transport-makkah/index.html",
+      "lastmod": "2026-11-28T22:50:27+03:00",
+      "sha256": "aff534a79fc9e3dc6e32ce18a79b3447d84c4e6d9f24e7eb8047e2633b27e315",
+      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
+      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
+      "status": "preview-only pending production approval"
+    },
+    "https://www.wosol.net/en/employee-transport-dammam/": {
+      "file": "en/employee-transport-dammam/index.html",
+      "lastmod": "2026-11-28T22:50:27+03:00",
+      "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
+      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
+      "status": "preview-only pending production approval"
+    },
+    "https://www.wosol.net/en/employee-transport-madinah/": {
+      "file": "en/employee-transport-madinah/index.html",
+      "lastmod": "2026-11-28T22:50:27+03:00",
+      "sha256": "4e7965452f0f5f6532e49936173e6bf8aef2059e7ba82b84879459148011a9fd",
+      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
+      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
+      "status": "preview-only pending production approval"
     }
   }
 }

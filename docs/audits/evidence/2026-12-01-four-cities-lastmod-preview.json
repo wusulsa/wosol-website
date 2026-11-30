@@ -1,0 +1,60 @@
+{
+  "employee-transport-makkah.html": {
+    "sha256": "9f4efa72d869c15f134f4ad480b50c613f84238c11be892c9fae1ee0eb6f51a6",
+    "latest_file_commit": "5ba2f98e306a57955c18a2696005b1de627c120e|2026-11-30T00:43:28+03:00"
+  },
+  "en/employee-transport-makkah/index.html": {
+    "sha256": "aff534a79fc9e3dc6e32ce18a79b3447d84c4e6d9f24e7eb8047e2633b27e315",
+    "latest_file_commit": "5ba2f98e306a57955c18a2696005b1de627c120e|2026-11-30T00:43:28+03:00"
+  },
+  "en/employee-transport-dammam/index.html": {
+    "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+    "latest_file_commit": "843e4361fbb321b303427e1f4fb5456c918f4382|2026-11-30T01:49:32+03:00"
+  },
+  "en/employee-transport-madinah/index.html": {
+    "sha256": "4e7965452f0f5f6532e49936173e6bf8aef2059e7ba82b84879459148011a9fd",
+    "latest_file_commit": "5ba2f98e306a57955c18a2696005b1de627c120e|2026-11-30T00:43:28+03:00"
+  },
+  "log": {
+    "lines": 2229,
+    "first": "30/Nov/2026:07:10:23 -0500",
+    "last": "30/Nov/2026:18:05:33 -0500",
+    "googlebotUA": 34,
+    "verifiedGooglebot": 34,
+    "statuses": {
+      "301": 11,
+      "200": 22,
+      "404": 1
+    },
+    "lastVerified": "30/Nov/2026:14:28:52 -0500",
+    "targetHits": 0,
+    "ipValidation": "Google official googlebot.json; raw IPs not exported"
+  },
+  "crawlStats": {
+    "reportUpdated": "2026-11-29",
+    "requestsDisplayed": "1.4k",
+    "downloadBytesDisplayed": "15.6 million",
+    "averageResponseMs": 430,
+    "hostProblems90Days": false,
+    "responsePercent": {
+      "200": 77,
+      "404": 18,
+      "301": 5,
+      "302": "<1"
+    },
+    "refreshPercent": 76,
+    "discoveryPercent": 24,
+    "404Requests": 247,
+    "404Examples": [
+      "/apple-app-site-association",
+      "/.well-known/apple-app-site-association",
+      "/.well-known/assetlinks.json",
+      "/app-ads.txt",
+      "/wp-content/uploads/2026/",
+      "/wp-content/uploads/2022/02/شعار-وسل-04.png",
+      "/favicon.ico"
+    ]
+  },
+  "previewHostedUpdated": false,
+  "previewBlocked": "Auto-review rejected passing Sites credential to elevated publishing terminal outside managed network controls; no retry or workaround."
+}

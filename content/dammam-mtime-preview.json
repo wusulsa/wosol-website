@@ -1,0 +1,10 @@
+{
+  "status": "preview-only",
+  "file": "en/employee-transport-dammam/index.html",
+  "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+  "mtime": "2026-11-30T01:49:32+03:00",
+  "mtime_evidence_commit": "843e4361fbb321b303427e1f4fb5456c918f4382",
+  "permissions": "0644",
+  "content_changed": false,
+  "archive_format": "tar.gz; exact Unix epoch mtime, mode 0644; verify origin header after approved release"
+}
