@@ -1,0 +1,115 @@
+{
+  "scope": "wosol.net only",
+  "date_riyadh": "2026-12-01",
+  "baseline": [
+    {
+      "file": "sitemap.xml",
+      "sha256": "f91f2d691840fe764ce031b4b6fc84914fd83547600f27d6089cf43222de9c1c",
+      "lastModified": "Tue, 01 Dec 2026 05:46:06 GMT"
+    },
+    {
+      "file": "employee-transport-makkah.html",
+      "sha256": "9f4efa72d869c15f134f4ad480b50c613f84238c11be892c9fae1ee0eb6f51a6",
+      "lastModified": "Sun, 29 Nov 2026 21:41:46 GMT"
+    },
+    {
+      "file": "en/employee-transport-makkah/index.html",
+      "sha256": "aff534a79fc9e3dc6e32ce18a79b3447d84c4e6d9f24e7eb8047e2633b27e315",
+      "lastModified": "Sun, 29 Nov 2026 21:41:46 GMT"
+    },
+    {
+      "file": "en/employee-transport-dammam/index.html",
+      "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+      "lastModified": "Tue, 01 Jan 1980 05:00:00 GMT"
+    },
+    {
+      "file": "en/employee-transport-madinah/index.html",
+      "sha256": "4e7965452f0f5f6532e49936173e6bf8aef2059e7ba82b84879459148011a9fd",
+      "lastModified": "Sun, 29 Nov 2026 21:41:46 GMT"
+    }
+  ],
+  "checks": [
+    {
+      "url": "https://www.wosol.net/sitemap.xml",
+      "status": 200,
+      "sha256": "e37e9b793d231d58d8f1513a9fddb20b7357e0354733327c428c11d69439853d",
+      "last_modified": "Mon, 30 Nov 2026 23:18:10 GMT",
+      "cache": null,
+      "content_preserved": false,
+      "urls": 66,
+      "lastmod_count": 10
+    },
+    {
+      "url": "https://www.wosol.net/sitemap.xml?verify=dates-20261201",
+      "status": 200,
+      "sha256": "e37e9b793d231d58d8f1513a9fddb20b7357e0354733327c428c11d69439853d",
+      "last_modified": "Mon, 30 Nov 2026 23:18:10 GMT",
+      "cache": null,
+      "content_preserved": false,
+      "urls": 66,
+      "lastmod_count": 10
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "status": 200,
+      "sha256": "9f4efa72d869c15f134f4ad480b50c613f84238c11be892c9fae1ee0eb6f51a6",
+      "last_modified": "Sun, 29 Nov 2026 21:41:46 GMT",
+      "cache": null,
+      "content_preserved": true
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "status": 200,
+      "sha256": "aff534a79fc9e3dc6e32ce18a79b3447d84c4e6d9f24e7eb8047e2633b27e315",
+      "last_modified": "Sun, 29 Nov 2026 21:41:46 GMT",
+      "cache": null,
+      "content_preserved": true
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "status": 200,
+      "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+      "last_modified": "Sun, 29 Nov 2026 22:49:32 GMT",
+      "cache": null,
+      "content_preserved": true
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/?verify=dates-20261201",
+      "status": 200,
+      "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
+      "last_modified": "Sun, 29 Nov 2026 22:49:32 GMT",
+      "cache": null,
+      "content_preserved": true
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "status": 200,
+      "sha256": "4e7965452f0f5f6532e49936173e6bf8aef2059e7ba82b84879459148011a9fd",
+      "last_modified": "Sun, 29 Nov 2026 21:41:46 GMT",
+      "cache": null,
+      "content_preserved": true
+    },
+    {
+      "url": "https://www.wosol.net/sitemap.xml",
+      "status": 200,
+      "conditional_since": "Tue, 01 Dec 2026 05:46:06 GMT",
+      "last_modified": "Mon, 30 Nov 2026 23:21:55 GMT",
+      "date": "Mon, 30 Nov 2026 23:25:09 GMT",
+      "sha256": "e37e9b793d231d58d8f1513a9fddb20b7357e0354733327c428c11d69439853d"
+    },
+    {
+      "url": "https://www.wosol.net/sitemap.xml?verify=final-dates-20261201",
+      "status": 200,
+      "conditional_since": "Tue, 01 Dec 2026 05:46:06 GMT",
+      "last_modified": "Mon, 30 Nov 2026 23:21:55 GMT",
+      "date": "Mon, 30 Nov 2026 23:25:10 GMT",
+      "sha256": "e37e9b793d231d58d8f1513a9fddb20b7357e0354733327c428c11d69439853d"
+    }
+  ],
+  "html_unchanged": true,
+  "sitemap_urls": 66,
+  "lastmod_count": 10,
+  "indexing_requests": 0,
+  "campaign_changes": false,
+  "forms_submitted": false
+}
