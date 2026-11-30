@@ -33,16 +33,18 @@
     "https://www.wosol.net/employee-transport-king-abdullah-economic-city": {
       "file": "employee-transport-king-abdullah-economic-city.html",
       "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "bf450f6d16a19fb9cb25394d57e45f36fbbd42f1066a6961b163c3455092dd00",
+      "sha256": "de20925301ac632f22694a0e1aa3bc49233484d32270387dfc59edadaf6cfbed",
       "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "baseline_commit": "86cd765",
+      "metadata_note": "Meta description only updated 2026-12-01; original substantive lastmod retained."
     },
     "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/": {
       "file": "en/employee-transport-king-abdullah-economic-city/index.html",
       "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "2e460fb73e87bb8c96af55e7f868e9d6c35dd5d8c5ab4b403202e7cd372d813f",
+      "sha256": "2d3b2fd57ca5ac64994b13865e34314ebba56c43e826452b836030f8d509470c",
       "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "baseline_commit": "86cd765",
+      "metadata_note": "Meta description only updated 2026-12-01; original substantive lastmod retained."
     }
   }
 }
