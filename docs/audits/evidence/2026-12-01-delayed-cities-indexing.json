@@ -1,0 +1,131 @@
+{
+  "reviewDate": "2026-12-01",
+  "siteUrl": "https://www.wosol.net/",
+  "results": [
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/"
+      ],
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-21T02:27:37Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://www.wosol.net/employee-transport-makkah",
+      "userCanonical": "https://www.wosol.net/employee-transport-makkah",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/?page_id=9"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-21T13:42:21Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://www.wosol.net/en/employee-transport-makkah/",
+      "userCanonical": "https://www.wosol.net/en/employee-transport-makkah/",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/employee-transport-makkah"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-21T04:10:56Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://www.wosol.net/en/employee-transport-dammam/",
+      "userCanonical": "https://www.wosol.net/en/employee-transport-dammam/",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/en/employee-transport-dammam"
+      ],
+      "crawledAs": "MOBILE"
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "robotsTxtState": "ALLOWED",
+      "indexingState": "INDEXING_ALLOWED",
+      "lastCrawlTime": "2026-10-21T02:58:39Z",
+      "pageFetchState": "SUCCESSFUL",
+      "googleCanonical": "https://www.wosol.net/en/employee-transport-madinah/",
+      "userCanonical": "https://www.wosol.net/en/employee-transport-madinah/",
+      "sitemap": [
+        "https://www.wosol.net/sitemap.xml"
+      ],
+      "referringUrls": [
+        "https://www.wosol.net/employee-transport-madinah"
+      ],
+      "crawledAs": "MOBILE"
+    }
+  ]
+}
