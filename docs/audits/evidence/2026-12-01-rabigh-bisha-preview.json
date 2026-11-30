@@ -1,5 +1,5 @@
 {
-  "status": "prepared, awaiting visual QA and hosted preview",
+  "status": "hosted preview succeeded; reviewed; not published to wosol.net",
   "changes": [
     {
       "file": "employee-transport-rabigh.html",
@@ -87,12 +87,14 @@
     "unchanged_on_rebuild": true
   },
   "visual_qa": {
-    "status": "incomplete",
-    "requested_mobile_width": 390,
-    "actual_reported_width": 1560,
-    "requested_desktop_width": 1366,
-    "actual_desktop_width": 5464,
-    "screenshots": "capture failed",
-    "DOM": "all four updated city pages visible; LinkedIn present; no horizontal overflow at actual 1560px"
+    "status": "passed for reviewed six city pages",
+    "actual_mobile_innerWidth": 390,
+    "actual_desktop_innerWidth": 1366,
+    "screenshots": "working; Arabic and English mobile content reviewed",
+    "horizontal_overflow": false,
+    "sections_per_city_page": 5,
+    "linkedin_preserved": true,
+    "city_links_independent": true,
+    "production_changed": false
   }
 }
