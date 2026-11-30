@@ -1,0 +1,219 @@
+{
+  "review_date": "2026-12-01",
+  "timezone": "Asia/Riyadh",
+  "cutoff": "2026-11-30T02:48:00+03:00",
+  "files": [
+    {
+      "file": "sslaccesslog_wosol.net_11_30_2026.gz",
+      "sha256": "fa52f2e2a02403b5b7506a7f65c54e5eb413b0b926ed60ebef5d50995c1c4bf0",
+      "rows": 1659,
+      "unparsed": 3,
+      "start": "2026-11-30T15:10:07+03:00",
+      "end": "2026-12-01T00:16:29+03:00"
+    },
+    {
+      "file": "wosol.net-ssl_log-Nov-2026 (1).gz",
+      "sha256": "1388df525433915b5c6737212fd87dabe7ce5861e53615fb1194704acffd2a98",
+      "rows": 129836,
+      "unparsed": 118,
+      "start": "2026-10-31T15:05:05+03:00",
+      "end": "2026-11-30T15:08:17+03:00"
+    }
+  ],
+  "unique_rows": 131186,
+  "post_cutoff_rows": 3640,
+  "post_cutoff_googlebot_claims": 35,
+  "verified_googlebot_count": 35,
+  "verified_googlebot_statuses": {
+    "301": 11,
+    "200": 23,
+    "404": 1
+  },
+  "last_verified_googlebot": "2026-11-30 22:28:52+03:00",
+  "targets": {
+    "/employee-transport-rabigh": {
+      "all_requests": 5,
+      "all_statuses": {
+        "200": 4,
+        "301": 1
+      },
+      "verified_googlebot": []
+    },
+    "/en/employee-transport-rabigh": {
+      "all_requests": 9,
+      "all_statuses": {
+        "200": 7,
+        "301": 2
+      },
+      "verified_googlebot": []
+    },
+    "/employee-transport-bisha": {
+      "all_requests": 5,
+      "all_statuses": {
+        "301": 1,
+        "200": 4
+      },
+      "verified_googlebot": []
+    },
+    "/en/employee-transport-bisha": {
+      "all_requests": 8,
+      "all_statuses": {
+        "200": 6,
+        "301": 2
+      },
+      "verified_googlebot": []
+    },
+    "/employee-transport-makkah": {
+      "all_requests": 6,
+      "all_statuses": {
+        "200": 5,
+        "301": 1
+      },
+      "verified_googlebot": []
+    },
+    "/en/employee-transport-makkah": {
+      "all_requests": 6,
+      "all_statuses": {
+        "200": 4,
+        "301": 1,
+        "403": 1
+      },
+      "verified_googlebot": []
+    },
+    "/en/employee-transport-dammam": {
+      "all_requests": 6,
+      "all_statuses": {
+        "200": 5,
+        "301": 1
+      },
+      "verified_googlebot": []
+    },
+    "/en/employee-transport-madinah": {
+      "all_requests": 7,
+      "all_statuses": {
+        "200": 6,
+        "301": 1
+      },
+      "verified_googlebot": []
+    }
+  },
+  "googlebot_paths": {
+    "/": {
+      "count": 16,
+      "statuses": {
+        "301": 9,
+        "200": 7
+      },
+      "last": "2026-11-30 19:52:31+03:00"
+    },
+    "/assets/news/wosol-fleet-film.mp4": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 20:58:16+03:00"
+    },
+    "/assets/news/wosol-fleet-poster.webp": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 22:28:52+03:00"
+    },
+    "/css/mobile-scrolltop.20261130.css": {
+      "count": 2,
+      "statuses": {
+        "200": 2
+      },
+      "last": "2026-11-30 18:38:02+03:00"
+    },
+    "/css/wosol-film.css": {
+      "count": 3,
+      "statuses": {
+        "200": 3
+      },
+      "last": "2026-11-30 18:38:02+03:00"
+    },
+    "/css/wosol-news.css": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 19:50:39+03:00"
+    },
+    "/js/brand-route.recfa46735ec0.js": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 18:38:01+03:00"
+    },
+    "/js/experience.r6e701ed4a0ea.js": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 18:38:01+03:00"
+    },
+    "/js/quote-service-fields.r4d6ec31904b1.js": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 19:07:12+03:00"
+    },
+    "/js/ui-refinement.r91d65123ca8e.js": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 18:38:02+03:00"
+    },
+    "/js/zoho-submit.re1d05b031c4f.js": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 18:37:22+03:00"
+    },
+    "/news-hadiyah-alkhair.html": {
+      "count": 1,
+      "statuses": {
+        "200": 1
+      },
+      "last": "2026-11-30 19:50:36+03:00"
+    },
+    "/robots.txt": {
+      "count": 3,
+      "statuses": {
+        "301": 1,
+        "200": 2
+      },
+      "last": "2026-11-30 18:37:07+03:00"
+    },
+    "/wp-content/uploads/2026": {
+      "count": 2,
+      "statuses": {
+        "404": 1,
+        "301": 1
+      },
+      "last": "2026-11-30 15:57:53+03:00"
+    }
+  },
+  "method": {
+    "identity": "Googlebot user agent plus local IP membership in official common-crawlers.json",
+    "range_source": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+    "deduplication": "identical complete log lines removed",
+    "unparsed_limit": "121 lines contain escaped request syntax; separately scanned: zero Googlebot mentions and zero employee-transport paths",
+    "coverage_limit": "No entries between archive end 15:08:17 and current start 15:10:07; completeness of that interval not established. No claim beyond 2026-12-01 00:16:29 Riyadh.",
+    "privacy": "No raw logs, IP addresses, query strings, sessions or account details included."
+  },
+  "non_google_observation": {
+    "path": "/en/employee-transport-makkah/",
+    "time": "2026-11-30T11:38:35+03:00",
+    "status": 403,
+    "user_agent_claim": "Bytespider",
+    "identity_verified": false,
+    "interpretation": "Not a Googlebot request; root cause not established from access log."
+  }
+}
