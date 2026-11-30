@@ -1,0 +1,56 @@
+[
+  {
+    "file": "index.html",
+    "status": 200,
+    "bytes": 183130,
+    "match": true,
+    "cache": null,
+    "sitemapCount": null,
+    "text": null
+  },
+  {
+    "file": "en/index.html",
+    "status": 200,
+    "bytes": 176443,
+    "match": true,
+    "cache": null,
+    "sitemapCount": null,
+    "text": null
+  },
+  {
+    "file": "assets/profile-2026/hero-approved-20261128-480.webp",
+    "status": 200,
+    "bytes": 53452,
+    "match": true,
+    "cache": "public, max-age=2592000",
+    "sitemapCount": null,
+    "text": null
+  },
+  {
+    "file": "assets/profile-2026/hero-approved-20261128-768.webp",
+    "status": 200,
+    "bytes": 103936,
+    "match": true,
+    "cache": "public, max-age=2592000",
+    "sitemapCount": null,
+    "text": null
+  },
+  {
+    "file": "robots.txt",
+    "status": 200,
+    "bytes": 71,
+    "match": null,
+    "cache": null,
+    "sitemapCount": null,
+    "text": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+  },
+  {
+    "file": "sitemap.xml",
+    "status": 200,
+    "bytes": 4533,
+    "match": null,
+    "cache": null,
+    "sitemapCount": 62,
+    "text": null
+  }
+]

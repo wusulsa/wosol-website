@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-28",
+  "previewVersion": 40,
+  "deploymentStatus": "succeeded",
+  "method": {
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 1,
+    "bandwidthMbps": 1.6,
+    "requestDelayMs": 150,
+    "coldCache": true,
+    "cpuThrottling": false,
+    "runsPerLanguageVariant": 3,
+    "fieldData": false,
+    "notes": "Same local server and CSP; optimized preview omits measurement scripts, baseline loads them with network connections blocked. Not a pure isolated image-only benchmark. First iframe experiment excluded because original image selected in both variants."
+  },
+  "ar": {
+    "before": [
+      2548,
+      2516,
+      2520
+    ],
+    "after": [
+      700,
+      700,
+      696
+    ],
+    "medianBefore": 2520,
+    "medianAfter": 700,
+    "lcpElement": "IMG.signature-hero__art"
+  },
+  "en": {
+    "before": [
+      560,
+      568,
+      580
+    ],
+    "after": [
+      564,
+      568,
+      564
+    ],
+    "medianBefore": 568,
+    "medianAfter": 564,
+    "lcpElement": "P.signature-hero__description"
+  },
+  "visual": {
+    "localBuild": true,
+    "widths": [
+      320,
+      390,
+      1440
+    ],
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "pages": [
+      "home",
+      "corporate-transport-saudi-arabia"
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "horizontalOverflow": false,
+    "languageSwitchPassed": true,
+    "brokenImagesOnCorporateAfterLoad": 0,
+    "productionChanged": false,
+    "hostedVisual": "Blocked by sign-in; no bypass"
+  },
+  "structural": {
+    "pages": 60,
+    "textMismatches": 0,
+    "h1Errors": 0,
+    "noindexErrors": 0
+  },
+  "limits": [
+    "DPR2/3 not measured",
+    "Not a full screenshot review of all 60 pages",
+    "Field LCP not established",
+    "Transient menu overlap when resizing desktop to mobile cleared after reload; not changed in this performance scope"
+  ]
+}

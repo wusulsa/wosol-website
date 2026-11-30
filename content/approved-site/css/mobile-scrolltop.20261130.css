@@ -1,0 +1,4 @@
+/* Hide the floating back-to-top control on mobile to keep content unobstructed. */
+@media (max-width: 767px) {
+  #scrollToTop { display: none !important; }
+}

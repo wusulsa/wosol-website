@@ -1,0 +1,372 @@
+[
+  {
+    "path": "airport-hotel-transfers.html",
+    "before_sha256": "cf9450cbce26ebcc167c78758029ce2a1c8c15ae426780f959716fc15a3d793f",
+    "after_sha256": "06a7bdd2da12c65c0b81c25203cf66016f8938246f0672374495c597ff8ee9c9"
+  },
+  {
+    "path": "corporate-transport-saudi-arabia.html",
+    "before_sha256": "335ab25fc85f16ec05811df4dd4f090cf8144244413708acc9a94d7295f36714",
+    "after_sha256": "8cbc5974d61c6cf81909ca6ff44daa4cc398e1bce8f79aa71f0680543fb66612"
+  },
+  {
+    "path": "driver-only-services.html",
+    "before_sha256": "fe32dd099275fe5300b6435bfce37684d33ae519d1d54c930b6992bb0a79e5eb",
+    "after_sha256": "d959722b30a3c2bc715ff00fa84b549266f8615eddae1fd0b8bd1c1988173806"
+  },
+  {
+    "path": "employee-transport-al-baha.html",
+    "before_sha256": "8dcd2ac1ed8ec3002eb11073a75ee6eb054ff1622a7344d58730517028b932e3",
+    "after_sha256": "90313dd8251165ee8e4d6b21326935f5051102661ca53f92e1ef11552710ba8d"
+  },
+  {
+    "path": "employee-transport-al-khobar.html",
+    "before_sha256": "b46c85352b999b8ba295d9e4d9b1e94f7a9a36671faa1fc806d94d65a7dbd3b1",
+    "after_sha256": "673630c8526a82144b088e55294a9131fcb4ad90a22c304797369cd8b1a7a655"
+  },
+  {
+    "path": "employee-transport-al-qassim.html",
+    "before_sha256": "508fc63490a35c8aac4df794bca5e61ee286c98ba9bca98caf74507d50feabb8",
+    "after_sha256": "e23fafaa4706de495a0604e28f78b1d922970fd43fa0683654462d501ec8ffa4"
+  },
+  {
+    "path": "employee-transport-alula.html",
+    "before_sha256": "3eb1fc6d36286dad153d9727a76667f2057b65de1e5423f3f2349b07c3e80eac",
+    "after_sha256": "e1335dc4ce73692a2788b4816b400e8dd5b40cbf9889a05105c47f3ae0ddd1b1"
+  },
+  {
+    "path": "employee-transport-amaala.html",
+    "before_sha256": "ee76281a1d0aa1582ea34f74755b36d3b7531a3c664cf351e0ac37fd63a1d7f5",
+    "after_sha256": "23ba5c0bba93c158129383598c6c2330319dc343f80d141d45ddf6dff7890bcf"
+  },
+  {
+    "path": "employee-transport-bisha.html",
+    "before_sha256": "8b44b72e3b726f04d1bc9d0d638ab086c702e97d55d066d42c36715a0052dff1",
+    "after_sha256": "53797fa83417e5170cf1cdb46817412c4885ea0bda729cf5d96ce6f38cac7796"
+  },
+  {
+    "path": "employee-transport-buraydah.html",
+    "before_sha256": "d071b78ed3e4978262fd93a408e3aab344d2dc7f52dc012020399239fbf7086e",
+    "after_sha256": "0a5eaa29cf7d4cda7e4a745cec3274984b43ec272564f39b3786027866af143b"
+  },
+  {
+    "path": "employee-transport-dammam.html",
+    "before_sha256": "72f20f9affb98b43b4540a63a4b7cbef9e23ce8fc673bd3714bbcfed2753498a",
+    "after_sha256": "0338133115878f6a08eee52d8faf450cb5a135159759b45f5be39f2f54102e6d"
+  },
+  {
+    "path": "employee-transport-jeddah.html",
+    "before_sha256": "25ccf99807b5f595414ae8992e7c45baeafed96cf35f689b823fd055ed8b588f",
+    "after_sha256": "88f5c4ddf0b4b3a2056e0bdcbcb5848a7ca92392d62140bb1ce395bdc74457c4"
+  },
+  {
+    "path": "employee-transport-king-abdullah-economic-city.html",
+    "before_sha256": "a42981d835a1eade9a7301bc7204c468c48e0e69dbc061183969193d35ed7d70",
+    "after_sha256": "4a7516478d08e57974ab3c78a3e58ef7f23ceb48a99b74c284eefd8420566d43"
+  },
+  {
+    "path": "employee-transport-madinah.html",
+    "before_sha256": "1706e5611b2f99e16d00b8d34285e02b5685213a310fc8b724679db69e1f95d3",
+    "after_sha256": "5389408514ec70e39904662844c22744e467140d870d24a353a6a505906b4abd"
+  },
+  {
+    "path": "employee-transport-makkah.html",
+    "before_sha256": "162945fe926bd012f255aefa8e2630802e93aa98a6b9d644e216532b3888e57f",
+    "after_sha256": "6992e6039205c8221339b401fcc4d287290fa29ec344d58c6b064496463b4ead"
+  },
+  {
+    "path": "employee-transport-neom.html",
+    "before_sha256": "15a5597d945a8b0b926f827d994038d944416a805b0c63ed037ecc25a92be732",
+    "after_sha256": "10d43079366421d11f39913bc987dd6af8488b76c8c7754cd425b9e1dd451c11"
+  },
+  {
+    "path": "employee-transport-rabigh.html",
+    "before_sha256": "5247ec9d06d9f7c88e9e0b48983f4c2892afdbbd6072d3cf00662edf9210d05a",
+    "after_sha256": "a8496145f4ff010d862ae7326a0ba9e2d3519b1143f04449bfa6509e8b398eb2"
+  },
+  {
+    "path": "employee-transport-riyadh.html",
+    "before_sha256": "be38e6156ba5d67cd025195fc9288bfb2eb1a524c34cf926adac3991b81cd1c0",
+    "after_sha256": "f58ee8d5bb557d6b09f0bceba56e48b3e5f7592796fe5233e52186c3cd6e25be"
+  },
+  {
+    "path": "employee-transport-tabuk.html",
+    "before_sha256": "710e5e5d38dd56cb4fa83ed3985a2b1af54a6a0eaf17ed8abaac9e2355b19b65",
+    "after_sha256": "860d1e5c9d53c5dccd46a69c87cc395af93162a9e812ef0b077a1c8288e0daac"
+  },
+  {
+    "path": "employee-transport-umluj.html",
+    "before_sha256": "f7efa47a58ad3be2092343b954bac99e921fac945fed59e6423b573b380a9fd5",
+    "after_sha256": "62808b137b4873034ea2fb02e2957f723233fd69e767684e554fa6713c3a54d2"
+  },
+  {
+    "path": "event-conference-transport.html",
+    "before_sha256": "a504a8c37ea2cffbca70e4788ddf9ea8c485f2e3ce4ca6b8e7bc8112c9f3b226",
+    "after_sha256": "128801ef2ce63246c3a3789411373ec58c5a79ab3f110fd9d302b0c88fbc2f49"
+  },
+  {
+    "path": "executive-vip-transport.html",
+    "before_sha256": "4cc2cff91d8a4cb203d9aee76b178dce2861bda8ca5c5aab86eba0068bc1cbbc",
+    "after_sha256": "fa6f84ad3eaf96e45921f6b2ab8ef48f8cefd2008304a2718f5be00e7c98d7a1"
+  },
+  {
+    "path": "index.html",
+    "before_sha256": "ded151d8a2b5ee1ebd89181594cf3bcc7dc2bce5b0322c9559d61c5a06d13ccd",
+    "after_sha256": "8fa113b356a9181f3f88951dc7e165e5a0ee86dcfa82436d20b94babab539b96"
+  },
+  {
+    "path": "intercity-group-transport.html",
+    "before_sha256": "ad50c20a19c9503d10703afb8210190f71a00cc05da4ea991797c5054c26ecf0",
+    "after_sha256": "e8bd6cf38e58a5ed32b661ea270847c6bd4a5d30055052b3a3e47122bbca6cf3"
+  },
+  {
+    "path": "king-abdulaziz-university-transport.html",
+    "before_sha256": "4a61d93c6b2319e05334d0b9f341135fa3d02cf47133dbe6a00b5c143427a460",
+    "after_sha256": "a7097fbf569d9abc61eda6bb36a35c969e9e371a9d1ff678a694be99d9365e66"
+  },
+  {
+    "path": "news-hadiyah-alkhair.html",
+    "before_sha256": null,
+    "after_sha256": "e80983767f487b5d61bd35c7d62ebdadf05a40fb180869bb5e58889ea5139c85"
+  },
+  {
+    "path": "news-rehlat-manafe.html",
+    "before_sha256": null,
+    "after_sha256": "5cb93d211a3499cab3e081215d22e98d875c14ac0ee7f3e019d1bd8749f6c0cf"
+  },
+  {
+    "path": "private-day-trips.html",
+    "before_sha256": "bb74cf3a2ebdadaa3a3483417e822cd6322a208cda7dbca77f47e2c968e81f89",
+    "after_sha256": "d5895ba2717658867ff9a0b238c825eaebc36fe06fd4710942089d65687e605a"
+  },
+  {
+    "path": "register.html",
+    "before_sha256": "7c944bf389ddefe5c41cb9a2f362f621f8c463450a38f70e291867751c24c45d",
+    "after_sha256": "c0cccf6246253995dfef89b9eb5b7c71a7d4ee30f94d89192ad4e074a5aafe1d"
+  },
+  {
+    "path": "sitemap.xml",
+    "before_sha256": "55e0b4e3e1c5e504aba49b83cf9fd28ccc523eea9ca1cb2647d6e2000a03c8e1",
+    "after_sha256": "3d1d3c5f35f1440ed00bf611867212e33435e69711a9752e2e6b3330fea550c6"
+  },
+  {
+    "path": "tourism-transport.html",
+    "before_sha256": "3a25d83e72b2e6d5250fe659ab9521baa208fee4a8c9e229848b47ce592c7440",
+    "after_sha256": "e22e1dff6af9561ce9677083a3332c505e7ee153669a5742cc4e1366b8e78c88"
+  },
+  {
+    "path": "umrah-visitor-transport.html",
+    "before_sha256": "329865797b4540c63b4dcc3d6804c6c0cb00624e918d8d23127787846726dae3",
+    "after_sha256": "beffe774ef78bc5a3e79fd1b12fe418dce145f3938b71097351f4b5444f3afdc"
+  },
+  {
+    "path": "vehicle-rental-without-driver.html",
+    "before_sha256": "f5e2dfe987b3a6c18c094bc293493536f54827becd7c57166f0c0b78ad506906",
+    "after_sha256": "b5c05fa0d7b7527aaf8300c585c11f4288145ef6690864ce8d7b9c3bff35dcad"
+  },
+  {
+    "path": "workforce-project-transport.html",
+    "before_sha256": "58e203d953dcca097bd4fb77276b41f493586da8364f0519672a63f52fc06bc8",
+    "after_sha256": "dcb4d824992c04f1f9bcb8db879cf0e6edf4e4c6ec02a3a41d63b2a04e4e227f"
+  },
+  {
+    "path": "css/wosol-film.css",
+    "before_sha256": null,
+    "after_sha256": "6a63a883a8e812558a93bcf9999b9c85460deabf45ff28f71e2a3e20063e0805"
+  },
+  {
+    "path": "css/wosol-news.css",
+    "before_sha256": null,
+    "after_sha256": "bc221f0779c27ecf316bf052e41a4d1c8f25ecac0746aad41ff83dbea0596ac4"
+  },
+  {
+    "path": "en/index.html",
+    "before_sha256": "fe0af660f43bc4b52bbd495211f51a79f350c7ae0aff3f62c052c7623074a0e1",
+    "after_sha256": "e1bbf98f573023c5bbd5ab0c10d48bef153f79b022cabed857bd8f34d1598c5e"
+  },
+  {
+    "path": "en/news-hadiyah-alkhair.html",
+    "before_sha256": null,
+    "after_sha256": "804f0207d1b1d65386abb9438b047b24251cb57d665b4c0d9d8365716ae7745b"
+  },
+  {
+    "path": "en/news-rehlat-manafe.html",
+    "before_sha256": null,
+    "after_sha256": "9924a7e1c7fd42d7e09b61369dd3412d2cec927135e3ef7b2b19ccd15755686a"
+  },
+  {
+    "path": "en/airport-hotel-transfers/index.html",
+    "before_sha256": "8e32020161975c0d22e8d06b7563cd102e3f815e8aaa917b80c0ad53cb8946dc",
+    "after_sha256": "16966313c39270dfa8d3d816dcc155dd10f626b366a9ea8fbb6435f955d41380"
+  },
+  {
+    "path": "en/corporate-transport-saudi-arabia/index.html",
+    "before_sha256": "f7be355e9f6c2f2a3d4d96ba1ccbb0dabada71c60121fa356f24164e520a1d83",
+    "after_sha256": "381fcb693c67486e7d22ae29e7176e583db9ec8f9580710f39b491abbb5c30fc"
+  },
+  {
+    "path": "en/driver-only-services/index.html",
+    "before_sha256": "6d2b34060496c2fd48d573bb6a91e1c72bcd0487923478580984bae920201263",
+    "after_sha256": "732dce58ab584713ea3ed900bdbc2ba007b77dd92547d5d49dc7cb65bb5cb486"
+  },
+  {
+    "path": "en/employee-transport-al-baha/index.html",
+    "before_sha256": "6d7134b58a0e23b8f6de79b98d9b22c3dbbb1996c37db05c8966cf341031131a",
+    "after_sha256": "119beba089e9cd92f66ea27e64763bd520c485940112740d9b82be38a9d842bd"
+  },
+  {
+    "path": "en/employee-transport-al-khobar/index.html",
+    "before_sha256": "0c5b9fcf4d2697ff06ff329625f1ef3b9c21fd91015efde6837dd94ccaecd09e",
+    "after_sha256": "84c7b57300b16b23523d8b8a718bcc71b0d8e14b4a8ac7e8246559494748f967"
+  },
+  {
+    "path": "en/employee-transport-al-qassim/index.html",
+    "before_sha256": "f8f6ca2fd39beb6bac4d496899d5202c46fc66b01eacaea7ff6e06f3f66a2263",
+    "after_sha256": "d1549f1e4be9104ecd76b481698253eebbb580fa3a62535956f4c0d189464313"
+  },
+  {
+    "path": "en/employee-transport-alula/index.html",
+    "before_sha256": "f91a0144244ea2be5a6a8cc3ad5d2c7c953e1c6c00a215c7d874f2d4c1824ab3",
+    "after_sha256": "ebe906faf6da3b6f624f7abc00c3ae107261e5790e51c2639ec24536ee51b45c"
+  },
+  {
+    "path": "en/employee-transport-amaala/index.html",
+    "before_sha256": "cfae0c4da99fe8caf793cebe5799bd08ecb1f3f47a3486e28bb8549e6d7943f7",
+    "after_sha256": "2234ad50e24997f49efe00985aedee08b7691c3aae7ffb955b80071bb4a2fd4e"
+  },
+  {
+    "path": "en/employee-transport-bisha/index.html",
+    "before_sha256": "b0a0efb7f12c24c986665f5e3adb808324bc7a4f1efbc16c007d82e5aa3228f3",
+    "after_sha256": "b2d75dcdb391ab597ab6ffffef3dfbd69603d1c06f54670477ece4a4f5e359c4"
+  },
+  {
+    "path": "en/employee-transport-buraydah/index.html",
+    "before_sha256": "c922684b7f78be61cc9637a40d1ccb6771c6ce7571deb2d4823c7a05e2db3260",
+    "after_sha256": "c923b0d25523ee5a732ba710fe6970d1c6c64c230cac1560d42d36658b1b35cd"
+  },
+  {
+    "path": "en/employee-transport-dammam/index.html",
+    "before_sha256": "ba1c29a20f81958c1362cf30eaae7965979e61ecc29127fd75ef47000df1db13",
+    "after_sha256": "fff1584e4da258537d630203329d1cda900188c751cf33177f50300c4ffb2af2"
+  },
+  {
+    "path": "en/employee-transport-jeddah/index.html",
+    "before_sha256": "83d8d3a02fccadedba1773e07b857702ec7740a6c0798f6b397433b7f964f497",
+    "after_sha256": "b6ee3a483897ad780ef19f76c98612672d5263a7af80deeaaa1aeac33e102b3c"
+  },
+  {
+    "path": "en/employee-transport-king-abdullah-economic-city/index.html",
+    "before_sha256": "2d4185ad277c39b3a60724fb099837856d2f7cd69896fde49035bf2b3d1fe320",
+    "after_sha256": "af372303618529d60e458c786f3023c828d199e9eacb453446d1722ec1a290e6"
+  },
+  {
+    "path": "en/employee-transport-madinah/index.html",
+    "before_sha256": "a65cc52c89b06e578fe93338172008eedf22b1523abf489b246b6ef50380a499",
+    "after_sha256": "e8f3c24451a087e659dd668b938eefaa9812b59d113a61d762a584715997662c"
+  },
+  {
+    "path": "en/employee-transport-makkah/index.html",
+    "before_sha256": "f7ebcd825f452d373d981a380f4476ade3393c6265018499f3288c2a5448dd60",
+    "after_sha256": "cbdba70b8d11a7774c907683e060a9377a6eb2073537362b8829618a930440af"
+  },
+  {
+    "path": "en/employee-transport-neom/index.html",
+    "before_sha256": "2469c3d47cc4ea911542ce5e742bbb6f5127760bdf4ee41ee8b6a68dff5fce61",
+    "after_sha256": "f09f2699a7b06238bc8e95c0bcfeeeb2299a61bb2302d66a851477774a82eec4"
+  },
+  {
+    "path": "en/employee-transport-rabigh/index.html",
+    "before_sha256": "5389d24bdae5c8c89ddf41a6d96becd4d45144df6e0ddbe1226a69aefdefa30b",
+    "after_sha256": "5b34b16b15e075741bdc8de8cd8eb0ef128d51b5d06141a5c9ae7c4df524cbf2"
+  },
+  {
+    "path": "en/employee-transport-riyadh/index.html",
+    "before_sha256": "65973c16b765e341e2834f02b9421c2b517390caccbaf818d4d17671ab71127d",
+    "after_sha256": "e7362ea223f99ecaab4190671b04d4c4e4d141c22f5c7b2d51f3f9cdf2ed93e8"
+  },
+  {
+    "path": "en/employee-transport-tabuk/index.html",
+    "before_sha256": "52be1384b6a7d0d58db0514d94d33a6b1ad531b3a0b514b91825c6b1315268f9",
+    "after_sha256": "2ec781da90fd87e1b9ac1ac367a44bf3e2497eec9734b37a5236c56c421cb2e6"
+  },
+  {
+    "path": "en/employee-transport-umluj/index.html",
+    "before_sha256": "68e6e7896c522675a80d77c9c713957f311aa107773a4c29f68b84c71042f7a4",
+    "after_sha256": "7555dafb6af56138b8928504a8c3979da55aef733c3bab1fdc8aed00ccc31201"
+  },
+  {
+    "path": "en/event-conference-transport/index.html",
+    "before_sha256": "fe0d34c9a384f1f0682de36ee3767166ac843cd8b03bffb8512061d2269b4405",
+    "after_sha256": "cab54d36a60c9ea3d78bd5e3b9e4b8a19fee25ce59df6e35f4ef88609804d01d"
+  },
+  {
+    "path": "en/executive-vip-transport/index.html",
+    "before_sha256": "aece1a1ce13eba363d269556f2cb6964a527332d421e6746e230f04eece1aacc",
+    "after_sha256": "296fd7e03351f0a31b1b89b21a14b5ed2441e551a4e5ca371e92a9911e8a5759"
+  },
+  {
+    "path": "en/intercity-group-transport/index.html",
+    "before_sha256": "9b0fa063f3faba2063b8c69d0bbdaad9fa1b3299b4167be7698d8ee169a71f56",
+    "after_sha256": "ce3a8d62121f5d4fe4f2bea6c307607698229bfb065c94302599d411608ab392"
+  },
+  {
+    "path": "en/king-abdulaziz-university-transport/index.html",
+    "before_sha256": "eef9f080c423ae861d2a6685cb64fc76da95b1eeb063b16117737f23ba15298a",
+    "after_sha256": "b49eb3d42b20381261254ad4aaae06bea86907e5f58ac552fe5b3a5301b43c66"
+  },
+  {
+    "path": "en/private-day-trips/index.html",
+    "before_sha256": "30f25ec2946f45e14a842c4d8d6b89be15fce05047ffdc02d6446369ad80eac1",
+    "after_sha256": "0632834feb0494791b347964356d24eca0f43ff9dfb54462578c53bbd12287dd"
+  },
+  {
+    "path": "en/register/index.html",
+    "before_sha256": "345fee98c9cf16989f8bd22ca7cb7e730c3e70f8aab415b6fef06c7adeeefc85",
+    "after_sha256": "28cd7b4807eecc3e1519d522473725bd7c1db784d0a67be6c40ed7a69a125e0e"
+  },
+  {
+    "path": "en/tourism-transport/index.html",
+    "before_sha256": "07c86d0348d8cf28522a83ede7c6e4fca6e9a46689bec6a4cb4c0d225097c8f4",
+    "after_sha256": "614f881ca29a6a338118951053a5d897f8470d9dcf4f0dc1e347edde9af4910f"
+  },
+  {
+    "path": "en/umrah-visitor-transport/index.html",
+    "before_sha256": "850b4c55e7ec14f585445997e4c25abbd0dd2a1886dfeb89044489da7c904d8a",
+    "after_sha256": "c41cfaa40d0b888bf6b9599a3ceee94bc4d967ac088332107e5a31d2368dd602"
+  },
+  {
+    "path": "en/vehicle-rental-without-driver/index.html",
+    "before_sha256": "b337cfea6dc5162c2440be6769ca0061f7e29f920dbda20a57bfbae16b6e677c",
+    "after_sha256": "d4c4c652639026bdb98fd4640d114e3ea21fb9aae7fde5c955126c5ca4ef5b6f"
+  },
+  {
+    "path": "en/workforce-project-transport/index.html",
+    "before_sha256": "15aeba6d030cc7df7476908f804b392b319511b7206e799735a70fc838552aae",
+    "after_sha256": "6b8ffe3872923e11122250d52fae8e9fbf2fd5a9b71ee2a0f78e2b56d3c6c0d1"
+  },
+  {
+    "path": "assets/news/hadiyah-agreement.webp",
+    "before_sha256": null,
+    "after_sha256": "bce87e0ffbd2325aa6b9f44bb75d5cc1ce45fabb4e1e9cdbad264effbebac45f"
+  },
+  {
+    "path": "assets/news/rehlat-agreement.webp",
+    "before_sha256": null,
+    "after_sha256": "c9082317f9d84c0cac7d069ff114f258312d6679481e12d82c2496973837f4fa"
+  },
+  {
+    "path": "assets/news/rehlat-meeting.webp",
+    "before_sha256": null,
+    "after_sha256": "bde63c59c9e2f19810e3a3a91997b8feac2a8cde078641d04cbd0d2377223600"
+  },
+  {
+    "path": "assets/news/wosol-fleet-film.mp4",
+    "before_sha256": null,
+    "after_sha256": "ed7b0523c9ac4b5f44655c1b9c69bbc3288ccc3ed20e5a0a4c6f61a063fb77e6"
+  },
+  {
+    "path": "assets/news/wosol-fleet-poster.webp",
+    "before_sha256": null,
+    "after_sha256": "cc82dfca1b159e2647fa62cef0427f9c6d0c57d0d7d5786389529ae227d7dc73"
+  }
+]

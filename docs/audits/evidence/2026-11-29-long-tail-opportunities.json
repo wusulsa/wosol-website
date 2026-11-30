@@ -1,0 +1,42 @@
+{
+  "collected_dates_riyadh": ["2026-11-28", "2026-11-29"],
+  "property": "https://www.wosol.net/",
+  "source": "Search Console visible Performance UI; read-only",
+  "selected_range": "3 months",
+  "visible_chart_range": ["2026-10-17", "2026-11-26"],
+  "search_type": "Web (text)",
+  "country": "all",
+  "device": "all",
+  "regex": "^\\s*\\S+(\\s+\\S+){4,}\\s*$",
+  "unfiltered": {"clicks":468,"impressions":18197,"ctr_display":"2.6%","position":6.7,"visible_query_count":801},
+  "filtered": {"clicks":6,"impressions":350,"ctr_display":"1.7%","position":8.1,"visible_query_count":83},
+  "evidence_scope": "All 83 rows read; selected rows retained below, not a complete export. CTR per query is calculated from clicks/impressions.",
+  "columns": ["query","clicks","impressions","position"],
+  "selected_queries": [
+    ["أرقام باصات توصيل مدارس جدة",2,50,5.9],
+    ["سائقة توصيل جامعة الملك عبدالعزيز",1,19,3.9],
+    ["حجز باص من جدة الى الرياض",1,9,15.3],
+    ["شركة وصول لخدمات الشحن والنقل",1,6,5.2],
+    ["باص للإيجار مع السائق جدة",0,46,9.2],
+    ["أرقام باصات للنقل الجامعي بجدة",0,29,5.1],
+    ["wosol group hospitality official website",0,17,6.1],
+    ["تعليقات حول مؤسسة وسل النقل",0,13,2.5],
+    ["باصات توصيل جامعة الملك عبدالعزيز",0,13,3.5],
+    ["شركات نقل طالبات جنوب جدة",0,11,3.3],
+    ["شركات نقل طالبات المدينة المنورة",0,9,3.6],
+    ["bus rental jeddah per day sar event transportation",0,5,4.8],
+    ["rent a car without driver",0,3,6.7],
+    ["umrah bus service from madinah to makkah",0,3,35.7],
+    ["staff pick up and drop off service",0,1,1.0]
+  ],
+  "page_columns": ["url","clicks","impressions","position"],
+  "exact_query_page_checks": [
+    {"query":"باص للإيجار مع السائق جدة","pages":[["https://www.wosol.net/",0,46,9.2]]},
+    {"query":"أرقام باصات للنقل الجامعي بجدة","pages":[["https://www.wosol.net/",0,26,5.1],["https://www.wosol.net/king-abdulaziz-university-transport",0,6,7.5]]},
+    {"query":"حجز باص من جدة الى الرياض","pages":[["https://www.wosol.net/",1,9,15.3]]},
+    {"query":"bus rental jeddah per day sar event transportation","pages":[["https://www.wosol.net/",0,5,4.8]]},
+    {"query":"umrah bus service from madinah to makkah","pages":[["https://www.wosol.net/en/umrah-visitor-transport/",0,3,35.7]]}
+  ],
+  "limitations": ["Anonymized queries excluded by query filters", "Page and property aggregates are not additive", "Data ends before November 28 publication", "No causal or fixed-rank conclusion", "No AI citation measurement in this task"],
+  "mutations": {"website":false,"preview":false,"campaigns":false,"forms_submitted":false,"indexing_requests":false,"documentation_only":true}
+}

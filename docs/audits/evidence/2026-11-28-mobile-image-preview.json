@@ -1,0 +1,17 @@
+{
+  "originalBytes": 149488,
+  "variants": [
+    {
+      "width": 480,
+      "bytes": 53452,
+      "name": "hero-approved-20261128-480.webp"
+    },
+    {
+      "width": 768,
+      "bytes": 103936,
+      "name": "hero-approved-20261128-768.webp"
+    }
+  ],
+  "pages": 60,
+  "productionChanged": false
+}

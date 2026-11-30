@@ -1,0 +1,419 @@
+{
+  "date": "2026-11-28",
+  "yearForAllDates": 2026,
+  "dates": "UI displayed times; timezone not independently verified",
+  "scope": "36 URLs / 72 engine inspections",
+  "googleIndexed": 23,
+  "bingIndexed": 12,
+  "sitemaps": {
+    "google": {
+      "lastRead": "2026-11-28",
+      "count": 62,
+      "status": "success"
+    },
+    "bing": {
+      "lastCrawl": "2026-11-28",
+      "count": 62,
+      "status": "success"
+    }
+  },
+  "noIndexRequestsSent": true,
+  "rows": [
+    {
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "26/11 01:46:46",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "17/11 12:48",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "26/11 01:52:04",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "07/11 21:53",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-jeddah",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "25/11 06:33:19",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "05/11 11:48",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "16/11 11:26:28",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "24/11 09:25",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-riyadh",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "25/11 03:23:44",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "09/11 04:21",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "22/11 23:10:45",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "01/11 02:49",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "21/10 05:27:37",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "10/11 11:38",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "21/10 16:42:21",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "08/11 03:48",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-madinah",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "24/11 18:10:03",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "08/11 01:01",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "21/10 05:58:39",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "21/11 16:44",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-dammam",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "20/11 01:14:39",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "23/11 19:49",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "21/10 07:10:56",
+      "googleReason": null,
+      "bingIndexed": true,
+      "bingLastCrawlDisplayed": "06/11 04:05",
+      "bingIndexingAllowed": "Yes",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-neom",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:44:08",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:47",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-neom/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:46:05",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-baha",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:47",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-alula",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:52:17",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:49",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-alula/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:52:17",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-khobar",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:52:16",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:47",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-buraydah",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:49",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:49",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-qassim",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "discovered_not_indexed",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-umluj",
+      "lang": "ar",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-umluj/",
+      "lang": "en",
+      "googleIndexed": false,
+      "googleLastCrawlDisplayed": null,
+      "googleReason": "unknown_to_google",
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:47",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-tabuk",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:50:05",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:49",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:58:06",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:48",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:50:06",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:46",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:50:06",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:47",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-amaala",
+      "lang": "ar",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:46:05",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:46",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-amaala/",
+      "lang": "en",
+      "googleIndexed": true,
+      "googleLastCrawlDisplayed": "28/11 17:48:05",
+      "googleReason": null,
+      "bingIndexed": false,
+      "bingLastCrawlDisplayed": "28/11 17:46",
+      "bingIndexingAllowed": "No",
+      "newDescriptionReadConfirmed": false
+    }
+  ]
+}

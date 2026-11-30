@@ -1,0 +1,33 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "dpr": 1,
+  "method": "Local production-byte-matched files; cold cache; 1.6Mbps;150ms/request; no CPU throttling; same measurement scripts with network blocked",
+  "ar": {
+    "before": [
+      2512,
+      2528,
+      2516
+    ],
+    "after": [
+      1060,
+      1064,
+      1056
+    ]
+  },
+  "en": {
+    "before": [
+      576,
+      648,
+      564
+    ],
+    "after": [
+      564,
+      564,
+      564
+    ]
+  },
+  "fieldData": false
+}

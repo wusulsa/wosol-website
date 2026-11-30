@@ -1,0 +1,1025 @@
+{
+  "checks": [
+    {
+      "url": "https://www.wosol.net/employee-transport-al-baha",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-baha",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-baha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-baha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-baha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-baha?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-baha",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-baha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-baha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-baha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-khobar",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-khobar",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-khobar\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-khobar/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-khobar\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-khobar?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-khobar",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-khobar\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-khobar/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-khobar\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-qassim",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-qassim",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-qassim\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-qassim/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-qassim\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-al-qassim?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-al-qassim",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-qassim\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-qassim/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-qassim\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-alula",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-alula",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-alula\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-alula/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-alula\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-alula?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-alula",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-alula\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-alula/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-alula\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-amaala",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-amaala",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-amaala\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-amaala/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-amaala\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-amaala?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-amaala",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-amaala\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-amaala/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-amaala\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-bisha",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-bisha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-bisha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-bisha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-bisha?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-bisha",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-bisha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-bisha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-bisha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-buraydah",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-buraydah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-buraydah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-buraydah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-buraydah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-buraydah?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-buraydah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-buraydah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-buraydah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-buraydah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-dammam",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-dammam",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-dammam\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-dammam/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-dammam\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-dammam?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-dammam",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-dammam\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-dammam/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-dammam\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-jeddah",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-jeddah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-jeddah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-jeddah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-jeddah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-jeddah?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-jeddah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-jeddah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-jeddah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-jeddah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-madinah",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-madinah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-madinah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-madinah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-madinah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-madinah?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-madinah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-madinah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-madinah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-madinah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-makkah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-makkah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-makkah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-makkah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-makkah?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-makkah",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-makkah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-makkah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-makkah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-neom",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-neom",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-neom\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-neom/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-neom\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-neom?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-neom",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-neom\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-neom/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-neom\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-rabigh",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-rabigh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-rabigh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-rabigh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-rabigh?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-rabigh",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-rabigh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-rabigh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-rabigh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-riyadh",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-riyadh",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-riyadh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-riyadh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-riyadh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-riyadh?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-riyadh",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-riyadh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-riyadh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-riyadh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-tabuk",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-tabuk",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-tabuk\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-tabuk/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-tabuk\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-tabuk?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-tabuk",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-tabuk\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-tabuk/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-tabuk\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-umluj",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-umluj",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-umluj\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-umluj/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-umluj\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/employee-transport-umluj?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/employee-transport-umluj",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-umluj\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-umluj/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-umluj\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-baha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-baha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-baha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-baha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-baha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-baha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-khobar\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-khobar/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-khobar\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-khobar\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-khobar/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-khobar\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-qassim\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-qassim/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-qassim\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-al-qassim\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-al-qassim/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-al-qassim\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-alula/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-alula/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-alula\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-alula/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-alula\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-alula/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-alula/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-alula\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-alula/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-alula\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-amaala/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-amaala/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-amaala\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-amaala/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-amaala\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-amaala/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-amaala/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-amaala\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-amaala/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-amaala\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-bisha/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-bisha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-bisha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-bisha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-bisha/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-bisha/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-bisha\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-bisha/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-bisha\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-buraydah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-buraydah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-buraydah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-buraydah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-buraydah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-buraydah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-dammam/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-dammam\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-dammam/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-dammam\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-dammam/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-dammam/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-dammam\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-dammam/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-dammam\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-jeddah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-jeddah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-jeddah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-jeddah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-jeddah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-jeddah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-king-abdullah-economic-city\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-madinah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-madinah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-madinah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-madinah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-madinah/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-madinah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-madinah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-madinah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-madinah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-makkah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-makkah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-makkah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-makkah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-makkah/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-makkah/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-makkah\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-makkah/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-makkah\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-neom/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-neom/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-neom\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-neom/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-neom\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-neom/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-neom/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-neom\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-neom/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-neom\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-rabigh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-rabigh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-rabigh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-rabigh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-rabigh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-rabigh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-riyadh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-riyadh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-riyadh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-riyadh\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-riyadh/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-riyadh\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-tabuk\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-tabuk/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-tabuk\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-tabuk\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-tabuk/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-tabuk\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-umluj/",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-umluj/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-umluj\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-umluj/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-umluj\">"
+      ]
+    },
+    {
+      "url": "https://www.wosol.net/en/employee-transport-umluj/?verify=bus-city-20261128",
+      "status": 200,
+      "shaMatches": true,
+      "titleMatches": true,
+      "descriptionMatches": true,
+      "canonical": "https://www.wosol.net/en/employee-transport-umluj/",
+      "indexable": true,
+      "inSitemap": true,
+      "hreflang": [
+        "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://www.wosol.net/employee-transport-umluj\">",
+        "<link rel=\"alternate\" hreflang=\"en\" href=\"https://www.wosol.net/en/employee-transport-umluj/\">",
+        "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.wosol.net/employee-transport-umluj\">"
+      ]
+    }
+  ],
+  "robots": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+}
