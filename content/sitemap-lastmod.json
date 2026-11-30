@@ -1,5 +1,5 @@
 {
-  "scope": "preview-only; not deployed to wosol.net",
+  "scope": "Released to wosol.net only on 2026-12-01 after user approval and baseline match",
   "policy": "Only verified content edits are dated. Unknown dates are omitted. Rebuilds must not refresh dates. Review signatures and dates before release.",
   "pages": {
     "https://www.wosol.net/employee-transport-rabigh": {
