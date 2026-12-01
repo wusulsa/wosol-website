@@ -1,0 +1,215 @@
+{
+  "sourceFile": "sslaccesslog_wosol.net_12_1_2026 (1).gz",
+  "sha256": "4f7238d8f28991c1b92c3bd79812d32718799bce4c27a43d8b42f201149b4729",
+  "lines": 1303,
+  "parsed": 1301,
+  "unparsed": 2,
+  "unparsedGooglebot": 0,
+  "coverageStart": "2026-12-01T15:10:16+03:00",
+  "coverageEnd": "2026-12-01T23:00:31+03:00",
+  "comparisonCutoffRiyadh": "2026-12-01T22:28:00+03:00",
+  "postReleaseAllRequests": 83,
+  "googlebotRequests": 27,
+  "verified": 27,
+  "statusCounts": {
+    "301": 11,
+    "200": 15,
+    "404": 1
+  },
+  "newGooglebotSincePriorLog": [
+    {
+      "timeRiyadh": "2026-12-01T22:07:12+03:00",
+      "request": "GET /en/ HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T22:25:12+03:00",
+      "request": "GET /robots.txt HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T22:25:12+03:00",
+      "request": "GET /robots.txt HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    }
+  ],
+  "postReleaseGooglebot": [],
+  "targetGooglebot": {
+    "/employee-transport-rabigh": [],
+    "/en/employee-transport-rabigh": [],
+    "/employee-transport-makkah": [],
+    "/en/employee-transport-makkah": [],
+    "/en/employee-transport-dammam": [],
+    "/en/employee-transport-madinah": [],
+    "/sitemap.xml": []
+  },
+  "verificationSource": "https://developers.google.com/static/search/apis/ipranges/googlebot.json",
+  "prefixListCreationTime": "2026-12-01T15:46:02.000000",
+  "googlebotEvents": [
+    {
+      "timeRiyadh": "2026-12-01T15:30:46+03:00",
+      "request": "GET /?wp_lang=ar HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T15:33:06+03:00",
+      "request": "GET /en/employee-transport-tabuk/ HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T16:00:08+03:00",
+      "request": "GET /?page_id=18 HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T18:32:00+03:00",
+      "request": "GET / HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:46+03:00",
+      "request": "GET /my-account/ HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:46+03:00",
+      "request": "GET /subscriber-support.html HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:47+03:00",
+      "request": "GET /subscriber-support.html HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:45+03:00",
+      "request": "GET /my-account/ HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:48+03:00",
+      "request": "GET /css/fonts.css?v=1 HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T19:59:49+03:00",
+      "request": "GET /css/fonts.css?v=1 HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:00:57+03:00",
+      "request": "GET /?page_id=17 HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:01:01+03:00",
+      "request": "GET /css/wosol-film.css?v=20261130 HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:00:58+03:00",
+      "request": "GET / HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:06:41+03:00",
+      "request": "GET /?contactTab=quote HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:15:01+03:00",
+      "request": "GET /?contactTab=quote&quoteService=tourism HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:06:40+03:00",
+      "request": "GET /?page_id=1203 HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:07:39+03:00",
+      "request": "GET /employee-transport-al-qassim HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:07:53+03:00",
+      "request": "GET /?page_id=1131 HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:11:56+03:00",
+      "request": "GET /?page_id=9 HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:48:20+03:00",
+      "request": "GET /news-hadiyah-alkhair.html HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T20:55:35+03:00",
+      "request": "GET /robots.txt HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T21:24:05+03:00",
+      "request": "GET /wp-content/uploads/2026/ HTTP/1.0",
+      "status": 404,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T21:23:58+03:00",
+      "request": "GET /wp-content/uploads/2026/ HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T21:50:22+03:00",
+      "request": "GET /news-rehlat-manafe.html HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T22:07:12+03:00",
+      "request": "GET /en/ HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T22:25:12+03:00",
+      "request": "GET /robots.txt HTTP/1.0",
+      "status": 301,
+      "verifiedGoogleRange": true
+    },
+    {
+      "timeRiyadh": "2026-12-01T22:25:12+03:00",
+      "request": "GET /robots.txt HTTP/1.0",
+      "status": 200,
+      "verifiedGoogleRange": true
+    }
+  ]
+}
