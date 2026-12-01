@@ -1,0 +1,68 @@
+{
+  "employee-transport-rabigh": {
+    "status": 200,
+    "final_url": "https://www.wosol.net/employee-transport-rabigh",
+    "x_robots": null,
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://www.wosol.net/employee-transport-rabigh\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow\">"
+    ],
+    "rabigh_links": [
+      "https://www.wosol.net/employee-transport-rabigh",
+      "https://www.wosol.net/employee-transport-rabigh",
+      "https://www.wosol.net/en/employee-transport-rabigh/",
+      "https://www.wosol.net/employee-transport-rabigh",
+      "/en/employee-transport-rabigh/"
+    ]
+  },
+  "sitemap.xml": {
+    "status": 200,
+    "final_url": "https://www.wosol.net/sitemap.xml",
+    "x_robots": null,
+    "url_count": 66,
+    "rabigh_ar_present": true,
+    "lastmod_count": 10
+  },
+  "robots.txt": {
+    "status": 200,
+    "final_url": "https://www.wosol.net/robots.txt",
+    "x_robots": null,
+    "text": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+  },
+  "en/employee-transport-rabigh/": {
+    "status": 200,
+    "final_url": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "x_robots": null,
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://www.wosol.net/en/employee-transport-rabigh/\">"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index,follow\">"
+    ],
+    "rabigh_links": [
+      "https://www.wosol.net/en/employee-transport-rabigh/",
+      "https://www.wosol.net/employee-transport-rabigh",
+      "https://www.wosol.net/en/employee-transport-rabigh/",
+      "https://www.wosol.net/employee-transport-rabigh",
+      "/employee-transport-rabigh"
+    ]
+  },
+  "google_sitemap": {
+    "last_read": "2026-11-28",
+    "discovered": 62,
+    "status": "success"
+  },
+  "bing_sitemap": {
+    "last_read": "2026-11-29",
+    "discovered": 62,
+    "status": "success"
+  },
+  "bing_kaec": {
+    "ar_last_crawl_display": "28 Nov 2026 at 17:46",
+    "en_last_crawl_display": "28 Nov 2026 at 17:47",
+    "both_indexed": true,
+    "description_warning_both": true
+  }
+}
