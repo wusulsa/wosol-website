@@ -1,0 +1,101 @@
+{
+  "dateRiyadh": "2026-12-01",
+  "canonical": {
+    "ok": true,
+    "siteUrl": "https://www.wosol.net/",
+    "results": [
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=HC86rA5toXEVuyOHkkPn9Q&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Discovered - currently not indexed",
+            "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+            "indexingState": "INDEXING_STATE_UNSPECIFIED",
+            "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+            "sitemap": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://www.wosol.net/en/employee-transport-rabigh/"
+            ],
+            "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=lfFJTRrNl0DjsSOL7JjItg&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-12-01T04:42:56Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://www.wosol.net/en/employee-transport-rabigh/",
+            "userCanonical": "https://www.wosol.net/en/employee-transport-rabigh/",
+            "referringUrls": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      }
+    ],
+    "meta": {
+      "projectId": "e694c4ce-993f-4d82-a2f9-d252fc9ddd93",
+      "url": "https://app.openseo.so/p/e694c4ce-993f-4d82-a2f9-d252fc9ddd93/settings/integrations"
+    }
+  },
+  "aliases": {
+    "ok": true,
+    "siteUrl": "https://www.wosol.net/",
+    "results": [
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh.html",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=gXeaTzKxQZTPw18NL2ELRA&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "URL is unknown to Google",
+            "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+            "indexingState": "INDEXING_STATE_UNSPECIFIED",
+            "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh/",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=IP9broTGNu6e0-o3aj7Mfw&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "URL is unknown to Google",
+            "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+            "indexingState": "INDEXING_STATE_UNSPECIFIED",
+            "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      }
+    ],
+    "meta": {
+      "projectId": "e694c4ce-993f-4d82-a2f9-d252fc9ddd93",
+      "url": "https://app.openseo.so/p/e694c4ce-993f-4d82-a2f9-d252fc9ddd93/settings/integrations"
+    }
+  }
+}

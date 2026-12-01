@@ -1,0 +1,437 @@
+[
+  {
+    "url": "https://www.wosol.net/employee-transport-rabigh",
+    "status": 200,
+    "final": "https://www.wosol.net/employee-transport-rabigh",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في رابغ بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "action-btn lang-btn",
+        "id": "langToggle",
+        "href": "/en/employee-transport-rabigh/",
+        "lang": "en",
+        "aria-label": "English version"
+      }
+    ],
+    "matches_repo": true
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "status": 200,
+    "final": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "6b673276563e1544fbe1b86811de021d166eddfbe789275b216d325d72989dcb",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "Employee shuttle and bus transport in Rabigh on monthly and annual contracts. Share pickup points and shifts to review routes, coverage and a tailored quote."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "action-btn lang-btn",
+        "id": "langToggle",
+        "href": "/employee-transport-rabigh",
+        "lang": "ar",
+        "aria-label": "النسخة العربية"
+      }
+    ],
+    "matches_repo": true
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-rabigh.html",
+    "status": 200,
+    "final": "https://www.wosol.net/employee-transport-rabigh.html",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في رابغ بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "action-btn lang-btn",
+        "id": "langToggle",
+        "href": "/en/employee-transport-rabigh/",
+        "lang": "en",
+        "aria-label": "English version"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-rabigh/",
+    "status": 200,
+    "final": "https://www.wosol.net/employee-transport-rabigh/",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في رابغ بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "action-btn lang-btn",
+        "id": "langToggle",
+        "href": "/en/employee-transport-rabigh/",
+        "lang": "en",
+        "aria-label": "English version"
+      }
+    ]
+  },
+  {
+    "url": "https://wosol.net/employee-transport-rabigh",
+    "status": 200,
+    "final": "https://www.wosol.net/employee-transport-rabigh",
+    "redirects": [
+      {
+        "status": 301,
+        "to": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "x_robots": null,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-rabigh/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-rabigh"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في رابغ بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "action-btn lang-btn",
+        "id": "langToggle",
+        "href": "/en/employee-transport-rabigh/",
+        "lang": "en",
+        "aria-label": "English version"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "final": "https://www.wosol.net/",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "1517330a065216d2654a3cf780772d1852458bd1054aa60e77527d11a9fa80fb",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "حلول نقل للموظفين والجهات، ونقل طالبات جامعة الملك عبدالعزيز بجدة، وتأجير حافلات مع سائق. خطط تشغيل وتغطية تُراجع حسب احتياجك."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "destination-link",
+        "href": "/employee-transport-rabigh",
+        "aria-label": "نقل الموظفين في رابغ"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "final": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "9f844c6d4dcf1bfcc159a909ee237e6a51a1f38000573291012d1796f0121de7",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/corporate-transport-saudi-arabia"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/corporate-transport-saudi-arabia"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/corporate-transport-saudi-arabia/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/corporate-transport-saudi-arabia"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "نقل منسوبي الشركات والجهات وفرق العمل بعقود شهرية وسنوية، ومسارات تناسب الورديات، مع التتبع والتقارير التشغيلية والمتابعة على مدار الساعة."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "class": "destination-link",
+        "href": "/employee-transport-rabigh",
+        "aria-label": "نقل الموظفين في رابغ"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "status": 200,
+    "final": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "de20925301ac632f22694a0e1aa3bc49233484d32270387dfc59edadaf6cfbed",
+    "canonical": [
+      {
+        "rel": "canonical",
+        "href": "https://www.wosol.net/employee-transport-king-abdullah-economic-city"
+      }
+    ],
+    "hreflang": [
+      {
+        "rel": "alternate",
+        "hreflang": "ar",
+        "href": "https://www.wosol.net/employee-transport-king-abdullah-economic-city"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://www.wosol.net/employee-transport-king-abdullah-economic-city"
+      }
+    ],
+    "meta": [
+      {
+        "name": "description",
+        "content": "باصات نقل موظفين في مدينة الملك عبدالله الاقتصادية بين السكن والعمل، بعقود شهرية وسنوية ومسارات تناسب الورديات. اطلب عرض سعر حسب احتياج منشأتك."
+      },
+      {
+        "name": "robots",
+        "content": "index,follow"
+      }
+    ],
+    "rabigh_anchors": [
+      {
+        "href": "/employee-transport-rabigh"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/sitemap.xml",
+    "status": 200,
+    "final": "https://www.wosol.net/sitemap.xml",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "e37e9b793d231d58d8f1513a9fddb20b7357e0354733327c428c11d69439853d",
+    "canonical": [],
+    "hreflang": [],
+    "meta": [],
+    "rabigh_anchors": [],
+    "url_count": 66,
+    "rabigh_entries": [
+      {
+        "loc": "https://www.wosol.net/employee-transport-rabigh",
+        "lastmod": "2026-12-01T00:45:47+03:00"
+      },
+      {
+        "loc": "https://www.wosol.net/en/employee-transport-rabigh/",
+        "lastmod": "2026-12-01T00:45:47+03:00"
+      }
+    ]
+  },
+  {
+    "url": "https://www.wosol.net/robots.txt",
+    "status": 200,
+    "final": "https://www.wosol.net/robots.txt",
+    "redirects": [],
+    "x_robots": null,
+    "sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+    "canonical": [],
+    "hreflang": [],
+    "meta": [],
+    "rabigh_anchors": [],
+    "robots_txt": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+  }
+]
