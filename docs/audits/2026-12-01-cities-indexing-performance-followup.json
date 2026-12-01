@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-01",
+  "indexing": {
+    "ok": true,
+    "siteUrl": "https://www.wosol.net/",
+    "results": [
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=sCUjxQnE5o7fqaL1xl_29w&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "NEUTRAL",
+            "coverageState": "Discovered - currently not indexed",
+            "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+            "indexingState": "INDEXING_STATE_UNSPECIFIED",
+            "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+            "sitemap": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://www.wosol.net/en/employee-transport-rabigh/"
+            ],
+            "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-makkah",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=211IO4Rh4t2MhJcRCyHH6Q&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-21T02:27:37Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://www.wosol.net/employee-transport-makkah",
+            "userCanonical": "https://www.wosol.net/employee-transport-makkah",
+            "sitemap": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://www.wosol.net/?page_id=9"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-makkah/",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=Qx2lwdyNZOLhFdFlrjGHaw&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-21T13:42:21Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://www.wosol.net/en/employee-transport-makkah/",
+            "userCanonical": "https://www.wosol.net/en/employee-transport-makkah/",
+            "referringUrls": [
+              "https://www.wosol.net/employee-transport-makkah"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-dammam/",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=veBr45LcpSpv-4rGUaoPmw&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-21T04:10:56Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://www.wosol.net/en/employee-transport-dammam/",
+            "userCanonical": "https://www.wosol.net/en/employee-transport-dammam/",
+            "sitemap": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://www.wosol.net/en/employee-transport-dammam"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-madinah/",
+        "result": {
+          "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.wosol.net/&id=6qezp8X6nKgOsaAm0E1Jow&utm_medium=link&utm_source=api",
+          "indexStatusResult": {
+            "verdict": "PASS",
+            "coverageState": "Submitted and indexed",
+            "robotsTxtState": "ALLOWED",
+            "indexingState": "INDEXING_ALLOWED",
+            "lastCrawlTime": "2026-10-21T02:58:39Z",
+            "pageFetchState": "SUCCESSFUL",
+            "googleCanonical": "https://www.wosol.net/en/employee-transport-madinah/",
+            "userCanonical": "https://www.wosol.net/en/employee-transport-madinah/",
+            "sitemap": [
+              "https://www.wosol.net/sitemap.xml"
+            ],
+            "referringUrls": [
+              "https://www.wosol.net/employee-transport-madinah"
+            ],
+            "crawledAs": "MOBILE"
+          },
+          "mobileUsabilityResult": {
+            "verdict": "VERDICT_UNSPECIFIED"
+          }
+        }
+      }
+    ],
+    "meta": {
+      "projectId": "e694c4ce-993f-4d82-a2f9-d252fc9ddd93",
+      "url": "https://app.openseo.so/p/e694c4ce-993f-4d82-a2f9-d252fc9ddd93/settings/integrations"
+    }
+  },
+  "performance": {
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-28",
+    "rowCount": 818,
+    "hasMore": false,
+    "dimensions": [
+      "query",
+      "page"
+    ],
+    "selectedCityRows": [
+      {
+        "keys": [
+          "باصات نقل موظفين جدة",
+          "https://www.wosol.net/"
+        ],
+        "clicks": 2,
+        "impressions": 11,
+        "ctr": 0.1818,
+        "position": 1.8
+      },
+      {
+        "keys": [
+          "تعليقات حول مؤسسة عقد توصيل للنقل - النقل الجامعي - توصيل المعلمات والموظفات - التوصيل من وإلى المطار. الرياض",
+          "https://www.wosol.net/"
+        ],
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "مؤسسة عقد توصيل للنقل - النقل الجامعي - توصيل المعلمات والموظفات - التوصيل من وإلى المطار. الرياض",
+          "https://www.wosol.net/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 4.8
+      },
+      {
+        "keys": [
+          "corporate transportation company riyadh",
+          "https://www.wosol.net/en/corporate-transport-saudi-arabia/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "keys": [
+          "corporate transportation company riyadh",
+          "https://www.wosol.net/en/employee-transport-riyadh/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": [
+          "توصيل عمال بالرياض",
+          "https://www.wosol.net/employee-transport-riyadh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": [
+          "توصيل موظفات بالشهر الرياض",
+          "https://www.wosol.net/employee-transport-riyadh"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 16
+      }
+    ],
+    "cityAggregation": {
+      "https://www.wosol.net/employee-transport-riyadh": {
+        "clicks": 3,
+        "impressions": 80,
+        "weighted": 472.5,
+        "rows": 18
+      },
+      "https://www.wosol.net/employee-transport-jeddah": {
+        "clicks": 3,
+        "impressions": 97,
+        "weighted": 554.5999999999999,
+        "rows": 11
+      },
+      "https://www.wosol.net/en/employee-transport-jeddah/": {
+        "clicks": 1,
+        "impressions": 5,
+        "weighted": 78,
+        "rows": 4
+      },
+      "https://www.wosol.net/en/employee-transport-dammam/": {
+        "clicks": 1,
+        "impressions": 35,
+        "weighted": 1171.4,
+        "rows": 16
+      },
+      "https://www.wosol.net/employee-transport-dammam": {
+        "clicks": 2,
+        "impressions": 19,
+        "weighted": 203.1,
+        "rows": 13
+      },
+      "https://www.wosol.net/employee-transport-makkah": {
+        "clicks": 1,
+        "impressions": 34,
+        "weighted": 295.6,
+        "rows": 6
+      },
+      "https://www.wosol.net/en/employee-transport-amaala/": {
+        "clicks": 0,
+        "impressions": 4,
+        "weighted": 13.2,
+        "rows": 1
+      },
+      "https://www.wosol.net/en/employee-transport-riyadh/": {
+        "clicks": 0,
+        "impressions": 54,
+        "weighted": 1734.6,
+        "rows": 26
+      },
+      "https://www.wosol.net/en/employee-transport-makkah/": {
+        "clicks": 0,
+        "impressions": 9,
+        "weighted": 330,
+        "rows": 4
+      },
+      "https://www.wosol.net/en/employee-transport-madinah/": {
+        "clicks": 0,
+        "impressions": 4,
+        "weighted": 59,
+        "rows": 4
+      },
+      "https://www.wosol.net/en/employee-transport-neom/": {
+        "clicks": 0,
+        "impressions": 1,
+        "weighted": 10,
+        "rows": 1
+      },
+      "https://www.wosol.net/en/employee-transport-riyadh": {
+        "clicks": 0,
+        "impressions": 1,
+        "weighted": 11,
+        "rows": 1
+      },
+      "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/": {
+        "clicks": 0,
+        "impressions": 1,
+        "weighted": 6,
+        "rows": 1
+      },
+      "https://www.wosol.net/employee-transport-madinah": {
+        "clicks": 0,
+        "impressions": 6,
+        "weighted": 187,
+        "rows": 4
+      },
+      "https://www.wosol.net/employee-transport-amaala": {
+        "clicks": 0,
+        "impressions": 1,
+        "weighted": 12,
+        "rows": 1
+      }
+    }
+  },
+  "sitemap": {
+    "googleLastRead": "2026-11-28",
+    "googleStatus": "Success",
+    "googlePages": 62,
+    "liveStatus": 200,
+    "liveUrls": 66,
+    "liveLastmod": 10
+  }
+}
