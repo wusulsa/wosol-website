@@ -3,7 +3,9 @@
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
 RewriteCond %{THE_REQUEST} \s/+employee-transport-rabigh(?:\.html|/)[?\s]
-RewriteRule ^employee-transport-rabigh(?:\.html|/)$ https://www.wosol.net/employee-transport-rabigh [R=301,L]
+RewriteRule ^employee-transport-rabigh(?:\.html)?/?$ https://www.wosol.net/employee-transport-rabigh [R=301,L,DPI]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
+RewriteRule ^employee-transport-rabigh$ employee-transport-rabigh.html [END]
 </IfModule>
 
 # Retired legacy offers, gallery and cart (2026-11-24)

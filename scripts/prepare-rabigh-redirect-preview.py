@@ -9,7 +9,9 @@ block=r"""# Preview candidate: exact Rabigh Arabic aliases only.
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
 RewriteCond %{THE_REQUEST} \s/+employee-transport-rabigh(?:\.html|/)[?\s]
-RewriteRule ^employee-transport-rabigh(?:\.html|/)$ https://www.wosol.net/employee-transport-rabigh [R=301,L]
+RewriteRule ^employee-transport-rabigh(?:\.html)?/?$ https://www.wosol.net/employee-transport-rabigh [R=301,L,DPI]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
+RewriteRule ^employee-transport-rabigh$ employee-transport-rabigh.html [END]
 </IfModule>
 
 """
@@ -18,7 +20,7 @@ candidate=block.encode()+base
 (out/'change.patch').write_text(''.join(difflib.unified_diff(base.decode().splitlines(True),candidate.decode().splitlines(True),fromfile='.htaccess',tofile='candidate.htaccess')),encoding='utf-8')
 host=re.compile(r'^(?:www\.)?wosol\.net$',re.I)
 request=re.compile(r'\s/+employee-transport-rabigh(?:\.html|/)[?\s]')
-rule=re.compile(r'^employee-transport-rabigh(?:\.html|/)$')
+rule=re.compile(r'^employee-transport-rabigh(?:\.html)?/?$')
 def match(h,req,path): return bool(host.search(h) and request.search(req) and rule.search(path))
 cases=[]
 for suffix in ['.html','/']:
