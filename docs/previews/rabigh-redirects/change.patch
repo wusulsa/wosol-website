@@ -11,6 +11,6 @@
 +RewriteRule ^employee-transport-rabigh$ employee-transport-rabigh.html [END]
 +</IfModule>
 +
- # Retired legacy offers, gallery and cart (2026-11-24)
- <IfModule mod_rewrite.c>
- RewriteEngine On
+ # Retired legacy offers, gallery and cart (2026-11-24)
+ <IfModule mod_rewrite.c>
+ RewriteEngine On
