@@ -1,0 +1,1313 @@
+{
+  "evidence": {
+    "date": "2026-11-26",
+    "scope": "wosol.net Google Ads only",
+    "activatedThisRun": false,
+    "activeCombinedCampaign": {
+      "id": "24543626541",
+      "averageDailyBudgetSAR": 50
+    },
+    "jeddahPausedCampaign": {
+      "id": "24549430559",
+      "averageDailyBudgetSAR": 30,
+      "englishGroupId": "203938431522",
+      "newEnglishKeywordsSaved": 6,
+      "totalEnglishKeywords": 13,
+      "newEnglishNegativePhrasesSaved": 10
+    },
+    "oldCampaigns": "Paused at last verified UI check",
+    "university": "No active university campaign/group found in last verified UI check",
+    "pending": [
+      "Create remaining seven campaigns in account",
+      "Confirm language and presence settings: lower settings failed to load in prior UI review",
+      "Verify/adjust Arabic keywords and all assets",
+      "Add English sitelinks and precise 24/7 operational support wording",
+      "Resolve Amaala geography and Tabuk/Amaala overlap",
+      "Verify final URLs and tracking without submitting forms",
+      "Present final account state before activation"
+    ],
+    "warning": "This file is a preparation/review specification, not evidence that eight campaigns exist or are ready to activate."
+  },
+  "campaigns": [
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | جدة",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": true,
+      "averageDailyBudgetSAR": 30,
+      "city": "جدة",
+      "cityEN": "Jeddah",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | جدة | AR",
+          "headlines": [
+            "نقل موظفين جدة",
+            "توصيل موظفين جدة",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي الشركات",
+            "باصات للشركات والمؤسسات",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في جدة بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "نقل منسوبي الشركات بين السكن ومقار العمل، بمسارات تناسب الفريق ومواعيد الورديات.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/employee-transport-jeddah",
+          "keywords": [
+            "[نقل موظفين جدة]",
+            "\"نقل موظفين جدة\"",
+            "\"توصيل موظفين جدة\"",
+            "\"باصات نقل موظفين جدة\"",
+            "\"تأجير باصات للشركات جدة\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين جدة",
+              "url": "https://www.wosol.net/employee-transport-jeddah"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Jeddah | EN",
+          "headlines": [
+            "Staff Transport in Jeddah",
+            "Employee Transport Jeddah",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Corporate Staff Transport",
+            "Transport for Company Teams",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Jeddah, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport between staff accommodation and workplaces, with routes tailored to your team.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+          "keywords": [
+            "[staff transport jeddah]",
+            "\"employee transportation jeddah\"",
+            "\"staff transportation jeddah\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Jeddah",
+              "url": "https://www.wosol.net/en/employee-transport-jeddah/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Dedicated city page; verify AR and EN before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | الرياض",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 30,
+      "city": "الرياض",
+      "cityEN": "Riyadh",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | الرياض | AR",
+          "headlines": [
+            "نقل موظفين الرياض",
+            "توصيل موظفين الرياض",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي الشركات",
+            "باصات للشركات والمؤسسات",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في الرياض بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "نقل منسوبي الشركات بين السكن ومقار العمل، بمسارات تناسب الفريق ومواعيد الورديات.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/employee-transport-riyadh",
+          "keywords": [
+            "[نقل موظفين الرياض]",
+            "\"نقل موظفين الرياض\"",
+            "\"توصيل موظفين الرياض\"",
+            "\"باصات نقل موظفين الرياض\"",
+            "\"تأجير باصات للشركات الرياض\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين الرياض",
+              "url": "https://www.wosol.net/employee-transport-riyadh"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Riyadh | EN",
+          "headlines": [
+            "Staff Transport in Riyadh",
+            "Employee Transport Riyadh",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Corporate Staff Transport",
+            "Transport for Company Teams",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Riyadh, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport between staff accommodation and workplaces, with routes tailored to your team.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+          "keywords": [
+            "[staff transport riyadh]",
+            "\"employee transportation riyadh\"",
+            "\"staff transportation riyadh\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Riyadh",
+              "url": "https://www.wosol.net/en/employee-transport-riyadh/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Dedicated city page; verify AR and EN before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | مكة المكرمة",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "مكة المكرمة",
+      "cityEN": "Makkah",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | مكة المكرمة | AR",
+          "headlines": [
+            "نقل موظفين مكة المكرمة",
+            "توصيل موظفين مكة المكرمة",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي الشركات",
+            "باصات للشركات والمؤسسات",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في مكة المكرمة بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "نقل منسوبي الشركات بين السكن ومقار العمل، بمسارات تناسب الفريق ومواعيد الورديات.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/employee-transport-makkah",
+          "keywords": [
+            "[نقل موظفين مكة المكرمة]",
+            "\"نقل موظفين مكة المكرمة\"",
+            "\"توصيل موظفين مكة المكرمة\"",
+            "\"باصات نقل موظفين مكة المكرمة\"",
+            "\"تأجير باصات للشركات مكة المكرمة\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين مكة المكرمة",
+              "url": "https://www.wosol.net/employee-transport-makkah"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Makkah | EN",
+          "headlines": [
+            "Staff Transport in Makkah",
+            "Employee Transport Makkah",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Corporate Staff Transport",
+            "Transport for Company Teams",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Makkah, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport between staff accommodation and workplaces, with routes tailored to your team.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/employee-transport-makkah/",
+          "keywords": [
+            "[staff transport makkah]",
+            "\"employee transportation makkah\"",
+            "\"staff transportation makkah\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Makkah",
+              "url": "https://www.wosol.net/en/employee-transport-makkah/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Dedicated city page; verify AR and EN before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | المدينة المنورة",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "المدينة المنورة",
+      "cityEN": "Madinah",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | المدينة المنورة | AR",
+          "headlines": [
+            "نقل موظفين المدينة المنورة",
+            "توصيل موظفين المدينة المنورة",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي الشركات",
+            "باصات للشركات والمؤسسات",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في المدينة المنورة بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "نقل منسوبي الشركات بين السكن ومقار العمل، بمسارات تناسب الفريق ومواعيد الورديات.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/employee-transport-madinah",
+          "keywords": [
+            "[نقل موظفين المدينة المنورة]",
+            "\"نقل موظفين المدينة المنورة\"",
+            "\"توصيل موظفين المدينة المنورة\"",
+            "\"باصات نقل موظفين المدينة المنورة\"",
+            "\"تأجير باصات للشركات المدينة المنورة\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل موظفين بالمدينة",
+              "url": "https://www.wosol.net/employee-transport-madinah"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Madinah | EN",
+          "headlines": [
+            "Staff Transport in Madinah",
+            "Employee Transport Madinah",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Corporate Staff Transport",
+            "Transport for Company Teams",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Madinah, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport between staff accommodation and workplaces, with routes tailored to your team.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/employee-transport-madinah/",
+          "keywords": [
+            "[staff transport madinah]",
+            "\"employee transportation madinah\"",
+            "\"staff transportation madinah\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Madinah",
+              "url": "https://www.wosol.net/en/employee-transport-madinah/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Dedicated city page; verify AR and EN before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | الدمام",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "الدمام",
+      "cityEN": "Dammam",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | الدمام | AR",
+          "headlines": [
+            "نقل موظفين الدمام",
+            "توصيل موظفين الدمام",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي الشركات",
+            "باصات للشركات والمؤسسات",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في الدمام بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "نقل منسوبي الشركات بين السكن ومقار العمل، بمسارات تناسب الفريق ومواعيد الورديات.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/employee-transport-dammam",
+          "keywords": [
+            "[نقل موظفين الدمام]",
+            "\"نقل موظفين الدمام\"",
+            "\"توصيل موظفين الدمام\"",
+            "\"باصات نقل موظفين الدمام\"",
+            "\"تأجير باصات للشركات الدمام\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين الدمام",
+              "url": "https://www.wosol.net/employee-transport-dammam"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Dammam | EN",
+          "headlines": [
+            "Staff Transport in Dammam",
+            "Employee Transport Dammam",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Corporate Staff Transport",
+            "Transport for Company Teams",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Dammam, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport between staff accommodation and workplaces, with routes tailored to your team.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/employee-transport-dammam/",
+          "keywords": [
+            "[staff transport dammam]",
+            "\"employee transportation dammam\"",
+            "\"staff transportation dammam\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Dammam",
+              "url": "https://www.wosol.net/en/employee-transport-dammam/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Dedicated city page; verify AR and EN before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | تبوك",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "تبوك",
+      "cityEN": "Tabuk",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "العلا",
+        "AlUla",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | تبوك | AR",
+          "headlines": [
+            "نقل موظفين تبوك",
+            "توصيل موظفين تبوك",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي المشاريع",
+            "تنقلات موظفي الفنادق",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في تبوك بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "تنظيم نقل موظفي المشاريع والفنادق بين السكن ومواقع العمل وفق احتياج المنشأة.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/workforce-project-transport",
+          "keywords": [
+            "[نقل موظفين تبوك]",
+            "\"نقل موظفين تبوك\"",
+            "\"توصيل موظفين تبوك\"",
+            "\"باصات نقل موظفين تبوك\"",
+            "\"تأجير باصات للشركات تبوك\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين تبوك",
+              "url": "https://www.wosol.net/workforce-project-transport"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Tabuk | EN",
+          "headlines": [
+            "Staff Transport in Tabuk",
+            "Employee Transport Tabuk",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Transport for Project Teams",
+            "Hotel Staff Transport",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Tabuk, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport for project and hotel teams between accommodation and work sites.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/workforce-project-transport/",
+          "keywords": [
+            "[staff transport tabuk]",
+            "\"employee transportation tabuk\"",
+            "\"staff transportation tabuk\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Tabuk",
+              "url": "https://www.wosol.net/en/workforce-project-transport/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Generic project page; verify content fit and mobile before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | العلا",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "العلا",
+      "cityEN": "AlUla",
+      "targeting": "City presence: verify in UI before activation",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "أمالا",
+        "Amaala"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | العلا | AR",
+          "headlines": [
+            "نقل موظفين العلا",
+            "توصيل موظفين العلا",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي المشاريع",
+            "تنقلات موظفي الفنادق",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في العلا بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "تنظيم نقل موظفي المشاريع والفنادق بين السكن ومواقع العمل وفق احتياج المنشأة.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/workforce-project-transport",
+          "keywords": [
+            "[نقل موظفين العلا]",
+            "\"نقل موظفين العلا\"",
+            "\"توصيل موظفين العلا\"",
+            "\"باصات نقل موظفين العلا\"",
+            "\"تأجير باصات للشركات العلا\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين العلا",
+              "url": "https://www.wosol.net/workforce-project-transport"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | AlUla | EN",
+          "headlines": [
+            "Staff Transport in AlUla",
+            "Employee Transport AlUla",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Transport for Project Teams",
+            "Hotel Staff Transport",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in AlUla, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport for project and hotel teams between accommodation and work sites.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/workforce-project-transport/",
+          "keywords": [
+            "[staff transport alula]",
+            "\"employee transportation alula\"",
+            "\"staff transportation alula\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport AlUla",
+              "url": "https://www.wosol.net/en/workforce-project-transport/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Generic project page; verify content fit and mobile before activation"
+    },
+    {
+      "campaign": "حملة نقل الموظفين عام 2027 | أمالا",
+      "status": "PAUSED - proposed/preparation only",
+      "accountCreated": false,
+      "averageDailyBudgetSAR": 10,
+      "city": "أمالا",
+      "cityEN": "Amaala",
+      "targeting": "Pending verification of supported Amaala location/radius; do not substitute all Tabuk silently",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "network": "Google Search only",
+      "aiMax": false,
+      "matchTypes": [
+        "Exact",
+        "Phrase"
+      ],
+      "bidding": "Maximize clicks initially; review CPC estimates before deciding a cap; do not switch to conversion bidding without validated tracking",
+      "negativePhrases": [
+        "وظائف",
+        "وظيفة",
+        "مطلوب سائق",
+        "ابحث عن عمل",
+        "نقل طالبات",
+        "توصيل طالبات",
+        "نقل طلاب",
+        "توصيل طلاب",
+        "نقل مدرسي",
+        "توصيل مدارس",
+        "توصيل جامعات",
+        "jobs",
+        "job vacancy",
+        "vacancies",
+        "driver wanted",
+        "driver salary",
+        "school bus",
+        "school transport",
+        "student transport",
+        "student transportation",
+        "university students"
+      ],
+      "crossCityNegativeCandidates": [
+        "جدة",
+        "Jeddah",
+        "الرياض",
+        "Riyadh",
+        "مكة المكرمة",
+        "Makkah",
+        "المدينة المنورة",
+        "Madinah",
+        "الدمام",
+        "Dammam",
+        "تبوك",
+        "Tabuk",
+        "العلا",
+        "AlUla"
+      ],
+      "crossCityNote": "Review queries before adding: negatives can block genuine multi-city corporate enquiries. Do not blanket-exclude Tabuk from Amaala or vice versa.",
+      "ads": [
+        {
+          "language": "ar",
+          "group": "نقل الموظفين | أمالا | AR",
+          "headlines": [
+            "نقل موظفين أمالا",
+            "توصيل موظفين أمالا",
+            "عقود نقل شهرية وسنوية",
+            "تتبع وتقارير تشغيلية مشمولة",
+            "متابعة تشغيلية 24/7",
+            "مسارات تناسب ورديات العمل",
+            "وُسُل للنقل | اطلب عرض سعر",
+            "نقل من السكن إلى مقر العمل",
+            "نقل منسوبي الشركات",
+            "خطة نقل تناسب منشأتك",
+            "تنظيم تنقلات فرق العمل",
+            "حلول نقل الموظفين",
+            "نقل موظفي المشاريع",
+            "تنقلات موظفي الفنادق",
+            "ناقش احتياجات النقل معنا"
+          ],
+          "descriptions": [
+            "نقل موظفي الشركات في أمالا بخطط تناسب مواقع العمل والورديات. اطلب عرض سعر.",
+            "عقود شهرية وسنوية، وتتبع وتقارير تشغيلية مشمولة، ومتابعة تشغيلية على مدار الساعة.",
+            "تنظيم نقل موظفي المشاريع والفنادق بين السكن ومواقع العمل وفق احتياج المنشأة.",
+            "شاركنا مواقع الانطلاق وعدد الموظفين والورديات لنجهز عرضًا يناسب احتياج شركتك."
+          ],
+          "url": "https://www.wosol.net/workforce-project-transport",
+          "keywords": [
+            "[نقل موظفين أمالا]",
+            "\"نقل موظفين أمالا\"",
+            "\"توصيل موظفين أمالا\"",
+            "\"باصات نقل موظفين أمالا\"",
+            "\"تأجير باصات للشركات أمالا\"",
+            "[نقل موظفين]",
+            "\"نقل موظفي الشركات\"",
+            "\"باصات للشركات\""
+          ],
+          "sitelinks": [
+            {
+              "text": "نقل الموظفين أمالا",
+              "url": "https://www.wosol.net/workforce-project-transport"
+            },
+            {
+              "text": "طلب عرض سعر للشركات",
+              "url": "https://www.wosol.net/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "group": "Staff Transport | Amaala | EN",
+          "headlines": [
+            "Staff Transport in Amaala",
+            "Employee Transport Amaala",
+            "Monthly & Annual Contracts",
+            "Tracking & Reports Included",
+            "24/7 Operational Support",
+            "Transport Around Your Shifts",
+            "WOSOL | Request a Quote",
+            "Accommodation to Workplace",
+            "Buses for Your Workforce",
+            "Staff Shuttle Services",
+            "Routes Built for Your Team",
+            "Plan Your Staff Transport",
+            "Transport for Project Teams",
+            "Hotel Staff Transport",
+            "Discuss Your Requirements"
+          ],
+          "descriptions": [
+            "Staff transport in Amaala, planned around your workplaces and shifts. Request a quote.",
+            "Monthly and annual contracts. Tracking, reports and 24/7 operational support included.",
+            "Transport for project and hotel teams between accommodation and work sites.",
+            "Share your locations, passenger numbers and shifts to request a tailored transport quote."
+          ],
+          "url": "https://www.wosol.net/en/workforce-project-transport/",
+          "keywords": [
+            "[staff transport amaala]",
+            "\"employee transportation amaala\"",
+            "\"staff transportation amaala\"",
+            "[staff transport]",
+            "\"staff transportation\"",
+            "[employee transportation]",
+            "\"employee transport\"",
+            "\"staff shuttle service\"",
+            "\"employee shuttle service\""
+          ],
+          "sitelinks": [
+            {
+              "text": "Staff Transport Amaala",
+              "url": "https://www.wosol.net/en/workforce-project-transport/"
+            },
+            {
+              "text": "Request a Transport Quote",
+              "url": "https://www.wosol.net/en/?contactTab=quote&quoteService=employees#contact"
+            }
+          ]
+        }
+      ],
+      "landingPageVerification": "Generic project page; verify content fit and mobile before activation"
+    }
+  ]
+}
