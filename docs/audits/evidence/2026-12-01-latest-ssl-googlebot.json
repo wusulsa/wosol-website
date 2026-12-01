@@ -1,0 +1,104 @@
+{
+  "scope": "wosol.net SSL only",
+  "checked_date_riyadh": "2026-12-01",
+  "files": [
+    {
+      "file": "sslaccesslog_wosol.net_12_1_2026.gz",
+      "sha256": "462a078d171dea7aaa50ded84f8e6bbde7d84c0b086508b13af32fbf71d25d92",
+      "lines": 1144,
+      "parsed": 1142,
+      "first": "2026-12-01T15:10:16+03:00",
+      "last": "2026-12-01T22:05:51+03:00"
+    },
+    {
+      "file": "wosol.net-ssl_log-Dec-2026.gz",
+      "sha256": "250cfee7975ca4e7793f073540ba311ffb2ff22606fa6f0d23cd339069939992",
+      "lines": 5017,
+      "parsed": 5013,
+      "first": "2026-11-30T15:10:07+03:00",
+      "last": "2026-12-01T15:07:57+03:00"
+    }
+  ],
+  "unique_lines": 6056,
+  "googlebot_ua_count": 77,
+  "verified_googlebot_count": 77,
+  "verification": "IP membership in https://developers.google.com/static/search/apis/ipranges/googlebot.json",
+  "range_list_creation": "2026-12-01T15:46:02.000000",
+  "statuses": {
+    "301": 23,
+    "200": 52,
+    "404": 2
+  },
+  "post_0248_count": 43,
+  "post_0248_statuses": {
+    "301": 12,
+    "200": 30,
+    "404": 1
+  },
+  "last_verified": "2026-12-01T21:50:22+03:00",
+  "targets": {
+    "/employee-transport-rabigh": [],
+    "/en/employee-transport-rabigh/": [
+      {
+        "time": "2026-12-01T07:42:56+03:00",
+        "status": 200
+      }
+    ],
+    "/employee-transport-bisha": [
+      {
+        "time": "2026-12-01T08:02:54+03:00",
+        "status": 200
+      },
+      {
+        "time": "2026-12-01T09:51:42+03:00",
+        "status": 200
+      }
+    ],
+    "/en/employee-transport-bisha/": [
+      {
+        "time": "2026-12-01T09:51:50+03:00",
+        "status": 200
+      },
+      {
+        "time": "2026-12-01T14:08:28+03:00",
+        "status": 200
+      }
+    ],
+    "/employee-transport-makkah": [],
+    "/en/employee-transport-makkah/": [],
+    "/en/employee-transport-dammam/": [],
+    "/en/employee-transport-madinah/": [],
+    "/employee-transport-king-abdullah-economic-city": [
+      {
+        "time": "2026-12-01T11:09:15+03:00",
+        "status": 200
+      }
+    ],
+    "/en/employee-transport-king-abdullah-economic-city/": [
+      {
+        "time": "2026-12-01T09:38:32+03:00",
+        "status": 200
+      }
+    ]
+  },
+  "sitemap": [],
+  "bot_errors": [
+    {
+      "time": "2026-12-01T21:24:05+03:00",
+      "path": "/wp-content/uploads/2026/",
+      "status": 404
+    },
+    {
+      "time": "2026-11-30T15:57:53+03:00",
+      "path": "/wp-content/uploads/2026/",
+      "status": 404
+    }
+  ],
+  "unparsed_googlebot_lines": 0,
+  "limitations": [
+    "SSL logs only; small gap 15:07:57–15:10:16 Riyadh between archived and current samples",
+    "No target hit does not establish blocking or a crawl failure",
+    "Successful 200 proves fetch, not exact indexed content",
+    "Raw visitor addresses and logs excluded from GitHub"
+  ]
+}
