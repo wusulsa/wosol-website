@@ -1,0 +1,130 @@
+[
+  {
+    "method": "GET",
+    "path": "/employee-transport-rabigh.html",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "contentUnchanged": true
+  },
+  {
+    "method": "GET",
+    "path": "/employee-transport-rabigh/",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "contentUnchanged": true
+  },
+  {
+    "method": "GET",
+    "path": "/employee-transport-rabigh.html?utm_source=release-check",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh?utm_source=release-check",
+    "passed": true,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "contentUnchanged": true
+  },
+  {
+    "method": "GET",
+    "path": "/employee-transport-rabigh/?utm_source=release-check",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh?utm_source=release-check",
+    "passed": true,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "contentUnchanged": true
+  },
+  {
+    "method": "GET",
+    "path": "/employee-transport-rabigh",
+    "chain": [
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true,
+    "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+    "contentUnchanged": true
+  },
+  {
+    "method": "GET",
+    "path": "/en/employee-transport-rabigh/",
+    "chain": [
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "passed": true,
+    "sha256": "6b673276563e1544fbe1b86811de021d166eddfbe789275b216d325d72989dcb",
+    "contentUnchanged": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/employee-transport-rabigh.html",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/employee-transport-rabigh/",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/employee-transport-rabigh.html?utm_source=release-check",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh?utm_source=release-check",
+    "passed": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/employee-transport-rabigh/?utm_source=release-check",
+    "chain": [
+      301,
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh?utm_source=release-check",
+    "passed": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/employee-transport-rabigh",
+    "chain": [
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/employee-transport-rabigh",
+    "passed": true
+  },
+  {
+    "method": "HEAD",
+    "path": "/en/employee-transport-rabigh/",
+    "chain": [
+      200
+    ],
+    "finalUrl": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "passed": true
+  }
+]
