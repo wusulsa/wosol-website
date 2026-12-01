@@ -1,0 +1,392 @@
+[
+  {
+    "url": "https://www.wosol.net/airport-hotel-transfers",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/driver-only-services",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-baha",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-khobar",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-al-qassim",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-alula",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-amaala",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-bisha",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-buraydah",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-dammam",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-madinah",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-makkah",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-neom",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-rabigh",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-tabuk",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-umluj",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/event-conference-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/executive-vip-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/intercity-group-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/private-day-trips",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/register",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/tourism-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/umrah-visitor-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/vehicle-rental-without-driver",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/workforce-project-transport",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/airport-hotel-transfers/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/driver-only-services/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-alula/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-amaala/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-bisha/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-dammam/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-madinah/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-makkah/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-neom/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-umluj/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/event-conference-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/executive-vip-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/intercity-group-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/register/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/tourism-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/workforce-project-transport/",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/?verify=footer-20261202",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/en/?verify=footer-20261202",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "BYPASS"
+  },
+  {
+    "url": "https://www.wosol.net/assets/footer-authorities.png",
+    "status": 200,
+    "matchesRelease": true,
+    "cache": "MISS"
+  }
+]
