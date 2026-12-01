@@ -1,0 +1,14 @@
+--- .htaccess
++++ candidate.htaccess
+@@ -1,3 +1,11 @@
++# Preview candidate: exact Rabigh Arabic aliases only.
++<IfModule mod_rewrite.c>
++RewriteEngine On
++RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
++RewriteCond %{THE_REQUEST} \s/+employee-transport-rabigh(?:\.html|/)[?\s]
++RewriteRule ^employee-transport-rabigh(?:\.html|/)$ https://www.wosol.net/employee-transport-rabigh [R=301,L]
++</IfModule>
++
+ # Retired legacy offers, gallery and cart (2026-11-24)
+ <IfModule mod_rewrite.c>
+ RewriteEngine On

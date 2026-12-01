@@ -1,0 +1,93 @@
+{
+  "previewOnly": true,
+  "validation": "static regex and byte-preservation tests; not Apache runtime",
+  "apacheAvailable": false,
+  "baseCommit": "10d30c577eb8b45186b36771d264d0a6b0f6a7d4",
+  "baseHtaccessSha256": "378879ebb9b221588eb03b85d45ab4414ef8d876190487ed8016bdf9e2677506",
+  "candidateSha256": "feb3412e40be9a44027d83c0502459dfb1c1d3e70227dce6ed0b5ad7b5f72945",
+  "existingRulesPreserved": true,
+  "internalRewriteLoopGuard": true,
+  "otherDomainExcluded": true,
+  "cases": [
+    {
+      "request": "GET /employee-transport-rabigh.html HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "request": "GET /employee-transport-rabigh.html?utm_source=test HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh?utm_source=test"
+    },
+    {
+      "request": "HEAD /employee-transport-rabigh.html HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "request": "HEAD /employee-transport-rabigh.html?utm_source=test HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh?utm_source=test"
+    },
+    {
+      "request": "GET /employee-transport-rabigh/ HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "request": "GET /employee-transport-rabigh/?utm_source=test HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh?utm_source=test"
+    },
+    {
+      "request": "HEAD /employee-transport-rabigh/ HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "request": "HEAD /employee-transport-rabigh/?utm_source=test HTTP/1.1",
+      "expected": 301,
+      "destination": "https://www.wosol.net/employee-transport-rabigh?utm_source=test"
+    },
+    {
+      "request": "employee-transport-rabigh",
+      "expected": "no match"
+    },
+    {
+      "request": "en/employee-transport-rabigh/",
+      "expected": "no match"
+    },
+    {
+      "request": "en/employee-transport-rabigh/index.html",
+      "expected": "no match"
+    },
+    {
+      "request": "employee-transport-bisha/",
+      "expected": "no match"
+    },
+    {
+      "request": "employee-transport-rabigh.html/",
+      "expected": "no match"
+    },
+    {
+      "request": "employee-transport-rabigh/other",
+      "expected": "no match"
+    }
+  ],
+  "pages": [
+    {
+      "file": "employee-transport-rabigh.html",
+      "unchangedFromHEAD": true,
+      "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
+      "canonical": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "file": "en/employee-transport-rabigh/index.html",
+      "unchangedFromHEAD": true,
+      "sha256": "6b673276563e1544fbe1b86811de021d166eddfbe789275b216d325d72989dcb",
+      "canonical": "https://www.wosol.net/en/employee-transport-rabigh/"
+    }
+  ],
+  "queryStrings": "preserved (no QSD or replacement query)",
+  "deploymentPerformed": false
+}
