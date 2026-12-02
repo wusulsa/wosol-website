@@ -1,0 +1,517 @@
+[
+  {
+    "file": "choosing-employee-transport-bus.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-dammam.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-jeddah.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-madinah.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-makkah.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-riyadh.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "index.html",
+    "changes": [
+      {
+        "before": "8 ركاب، دون السائق",
+        "after": "9 مقاعد شاملة السائق — 8 ركاب + السائق",
+        "count": 1
+      },
+      {
+        "before": "10 ركاب، دون السائق",
+        "after": "11 مقعدًا شاملًا السائق — 10 ركاب + السائق",
+        "count": 1
+      },
+      {
+        "before": "19 / 22 / 25 راكبًا، دون السائق",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق — حسب المركبة (19 أو 22 أو 25 راكبًا + السائق)",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا، دون السائق",
+        "after": "51 مقعدًا شاملًا السائق — 50 راكبًا + السائق",
+        "count": 1
+      },
+      {
+        "before": "السعات الموضحة أدناه للركاب دون السائق.",
+        "after": "أعداد المقاعد الموضحة أدناه تشمل مقعد السائق، مع بيان سعة الركاب بصورة منفصلة.",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا،",
+        "after": "51 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)8،\\ 10(</b>) (راكب|passengers)",
+        "new_seats": "9، 11"
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)19\\ /\\ 22\\ /\\ 25(</b>) (راكب|passengers)",
+        "new_seats": "20 / 23 / 26"
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)50(</b>) (راكب|passengers)",
+        "new_seats": "51"
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "private-day-trips.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 2
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 2
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 2
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "choosing-employee-transport-bus\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-dammam\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-jeddah\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-madinah\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-makkah\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "employee-transport-riyadh\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\index.html",
+    "changes": [
+      {
+        "before": "8 passengers, excluding the driver",
+        "after": "9 seats including the driver — 8 passengers + driver",
+        "count": 1
+      },
+      {
+        "before": "10 passengers, excluding the driver",
+        "after": "11 seats including the driver — 10 passengers + driver",
+        "count": 1
+      },
+      {
+        "before": "19 / 22 / 25 passengers, excluding the driver",
+        "after": "20, 23 or 26 seats including the driver — depending on the vehicle (19, 22 or 25 passengers + driver)",
+        "count": 1
+      },
+      {
+        "before": "50 passengers, excluding the driver",
+        "after": "51 seats including the driver — 50 passengers + driver",
+        "count": 1
+      },
+      {
+        "before": "Passenger capacities below exclude the driver.",
+        "after": "Seat totals below include the driver’s seat; passenger capacities are shown separately.",
+        "count": 1
+      },
+      {
+        "before": "Minibuses for 8 or 10 passengers",
+        "after": "Minibuses with 9 or 11 seats including the driver",
+        "count": 1
+      },
+      {
+        "before": "Mid-size buses for 19, 22 or 25 passengers",
+        "after": "Mid-size buses with 20, 23 or 26 seats including the driver",
+        "count": 1
+      },
+      {
+        "before": "Large buses for 50 passengers",
+        "after": "Large buses with 51 seats including the driver",
+        "count": 1
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)8,\\ 10(</b>) (راكب|passengers)",
+        "new_seats": "9, 11"
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)19\\ /\\ 22\\ /\\ 25(</b>) (راكب|passengers)",
+        "new_seats": "20 / 23 / 26"
+      },
+      {
+        "pattern": "(<b\\b[^>]*>)50(</b>) (راكب|passengers)",
+        "new_seats": "51"
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "private-day-trips\\index.html",
+    "changes": [
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 2
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 2
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 2
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\choosing-employee-transport-bus\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-seat vehicles, 19-, 22- or 25-seat buses and 50-seat coaches",
+        "after": "9- or 11-seat vehicles, 20-, 23- or 26-seat buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\employee-transport-dammam\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\employee-transport-jeddah\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\employee-transport-madinah\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\employee-transport-makkah\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\employee-transport-riyadh\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  },
+  {
+    "file": "en\\private-day-trips\\index.html",
+    "changes": [
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      },
+      {
+        "before": "8 or 10, 19, 22 or 25, and 50 passenger seats",
+        "after": "9 or 11, 20, 23 or 26, and 51 seats, including the driver",
+        "count": 1
+      }
+    ],
+    "photos_preserved": true,
+    "links_preserved": true
+  }
+]
