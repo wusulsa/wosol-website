@@ -1,0 +1,26 @@
+[
+  {
+    "file": "corporate-transport-saudi-arabia.html",
+    "original_sha256": "9d81f5a92444e5aee9aa1c91bc0f34f03d89781395ba7ce2328172fc31744cc2",
+    "preserved_exactly": true,
+    "new_sections": 1,
+    "faq_unchanged": true
+  },
+  {
+    "file": "private-day-trips.html",
+    "preserved_exactly": true,
+    "new_links": 2
+  },
+  {
+    "file": "en/corporate-transport-saudi-arabia/index.html",
+    "original_sha256": "cff5021f06b8864a7f5c5f731d2582c66d0ee37a831fd62499294d7412ced949",
+    "preserved_exactly": true,
+    "new_sections": 1,
+    "faq_unchanged": true
+  },
+  {
+    "file": "en/private-day-trips/index.html",
+    "preserved_exactly": true,
+    "new_links": 2
+  }
+]
