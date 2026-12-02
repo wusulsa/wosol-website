@@ -1,0 +1,44 @@
+[
+  {
+    "file": "corporate-transport-saudi-arabia.html",
+    "url": "corporate-transport-saudi-arabia",
+    "before_sha256": "9d81f5a92444e5aee9aa1c91bc0f34f03d89781395ba7ce2328172fc31744cc2",
+    "after_sha256": "95e5ba0970d048b6bce5f4a8a4738a98a795cf0a584f2a8793a435497215cd6f",
+    "preserved_all_original_bytes": true
+  },
+  {
+    "file": "choosing-employee-transport-bus.html",
+    "after_sha256": "95ac5b0a093b3d501478df5a2cdc38afa4d08cc2ef1036a67f3630c067492ebc",
+    "new_page": true,
+    "preview_main_exact_match": true,
+    "official_header_footer_preserved": true
+  },
+  {
+    "file": "comparing-employee-transport-quotes.html",
+    "after_sha256": "f8141432c6cc36efa207c80cc3b6c88b326da53f26d112eab49a4b734b23f2ee",
+    "new_page": true,
+    "preview_main_exact_match": true,
+    "official_header_footer_preserved": true
+  },
+  {
+    "file": "en/corporate-transport-saudi-arabia/index.html",
+    "url": "en/corporate-transport-saudi-arabia/",
+    "before_sha256": "cff5021f06b8864a7f5c5f731d2582c66d0ee37a831fd62499294d7412ced949",
+    "after_sha256": "c4a03d27ab85abfcdceffc6d08addfb7ce297f8657442c2c1fccfdb1c09b1c3c",
+    "preserved_all_original_bytes": true
+  },
+  {
+    "file": "en/choosing-employee-transport-bus/index.html",
+    "after_sha256": "e289f8e980b32a6f6c7d69c789698838acd96d0d03a195b61c8562e0e6c9838d",
+    "new_page": true,
+    "preview_main_exact_match": true,
+    "official_header_footer_preserved": true
+  },
+  {
+    "file": "en/comparing-employee-transport-quotes/index.html",
+    "after_sha256": "d8f123f625a4aefde4c1057461928097781026c93ce97335319a12396866e090",
+    "new_page": true,
+    "preview_main_exact_match": true,
+    "official_header_footer_preserved": true
+  }
+]

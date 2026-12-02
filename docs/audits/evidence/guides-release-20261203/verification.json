@@ -1,0 +1,134 @@
+[
+  {
+    "file": "corporate-transport-saudi-arabia.html",
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "noindex": false,
+      "linkedin": true
+    }
+  },
+  {
+    "file": "choosing-employee-transport-bus.html",
+    "url": "https://www.wosol.net/choosing-employee-transport-bus",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/choosing-employee-transport-bus",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/choosing-employee-transport-bus",
+      "noindex": false,
+      "linkedin": true
+    }
+  },
+  {
+    "file": "comparing-employee-transport-quotes.html",
+    "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/comparing-employee-transport-quotes",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/comparing-employee-transport-quotes",
+      "noindex": false,
+      "linkedin": true
+    }
+  },
+  {
+    "file": "en/corporate-transport-saudi-arabia/index.html",
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "noindex": false,
+      "linkedin": true
+    }
+  },
+  {
+    "file": "en/choosing-employee-transport-bus/index.html",
+    "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+      "noindex": false,
+      "linkedin": true
+    }
+  },
+  {
+    "file": "en/comparing-employee-transport-quotes/index.html",
+    "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+    "normal": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+      "noindex": false,
+      "linkedin": true
+    },
+    "fresh": {
+      "status": 200,
+      "match": true,
+      "cache_control": null,
+      "age": null,
+      "canonical": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+      "noindex": false,
+      "linkedin": true
+    }
+  }
+]

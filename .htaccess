@@ -1,3 +1,13 @@
+# Approved buyer guide routes, wosol.net only (2026-12-03)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
+RewriteCond %{THE_REQUEST} \s/+(?:choosing-employee-transport-bus|comparing-employee-transport-quotes)(?:\.html|/)[?\s]
+RewriteRule ^(choosing-employee-transport-bus|comparing-employee-transport-quotes)(?:\.html)?/?$ https://www.wosol.net/$1 [R=301,L,DPI]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?wosol\.net$ [NC]
+RewriteRule ^(choosing-employee-transport-bus|comparing-employee-transport-quotes)$ $1.html [END]
+</IfModule>
+
 # Preview candidate: exact Rabigh Arabic aliases only.
 <IfModule mod_rewrite.c>
 RewriteEngine On
