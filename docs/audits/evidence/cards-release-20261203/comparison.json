@@ -1,0 +1,18 @@
+[
+  {
+    "file": "corporate-transport-saudi-arabia.html",
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "before_sha256": "95e5ba0970d048b6bce5f4a8a4738a98a795cf0a584f2a8793a435497215cd6f",
+    "after_sha256": "3efb792183857a2666f06e83da00acb94884f2159fc4f0ed1f7c19b05a3772a3",
+    "all_previous_bytes_preserved": true,
+    "price_unchanged": true
+  },
+  {
+    "file": "en/corporate-transport-saudi-arabia/index.html",
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "before_sha256": "c4a03d27ab85abfcdceffc6d08addfb7ce297f8657442c2c1fccfdb1c09b1c3c",
+    "after_sha256": "65da7c2b90ba3a296b4ddae53f4e501400ad01a0db2329ee431864bbd7a071be",
+    "all_previous_bytes_preserved": true,
+    "price_unchanged": true
+  }
+]

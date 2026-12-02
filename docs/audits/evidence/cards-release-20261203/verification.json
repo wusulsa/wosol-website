@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+    "status": 200,
+    "sha256": "3efb792183857a2666f06e83da00acb94884f2159fc4f0ed1f7c19b05a3772a3",
+    "matches_release": true
+  },
+  {
+    "url": "https://www.wosol.net/corporate-transport-saudi-arabia?cards_verify=20261203",
+    "status": 200,
+    "sha256": "3efb792183857a2666f06e83da00acb94884f2159fc4f0ed1f7c19b05a3772a3",
+    "matches_release": true
+  },
+  {
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+    "status": 200,
+    "sha256": "65da7c2b90ba3a296b4ddae53f4e501400ad01a0db2329ee431864bbd7a071be",
+    "matches_release": true
+  },
+  {
+    "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/?cards_verify=20261203",
+    "status": 200,
+    "sha256": "65da7c2b90ba3a296b4ddae53f4e501400ad01a0db2329ee431864bbd7a071be",
+    "matches_release": true
+  },
+  {
+    "url": "https://www.wosol.net/choosing-employee-transport-bus",
+    "status": 200
+  },
+  {
+    "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+    "status": 200
+  },
+  {
+    "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+    "status": 200
+  },
+  {
+    "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+    "status": 200
+  }
+]
