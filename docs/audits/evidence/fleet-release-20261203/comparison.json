@@ -1,0 +1,534 @@
+[
+  {
+    "file": "employee-transport-dammam.html",
+    "url": "https://www.wosol.net/employee-transport-dammam",
+    "before_sha256": "c1d59df8d8ffe78d376de20a117091af5577d852df114d9dfe464609e618cf73",
+    "after_sha256": "1624169c72edc3f6881cd3d24bb67bc8cb76ff4b144ebe49b4d263e0f634c629",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "employee-transport-jeddah.html",
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "before_sha256": "4875326ee454a71629752c426d2897d75b3e4db2511d8b570d9b429fc2f749a6",
+    "after_sha256": "317ee1005f0ee9386fb47ec42c7c336027b9ef5e795419af95e31b16b4cc1d99",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "employee-transport-madinah.html",
+    "url": "https://www.wosol.net/employee-transport-madinah",
+    "before_sha256": "f438920c542f47df9755a46cb75dd85691518066bdee75969af4221004610214",
+    "after_sha256": "3dbef765a1a50efd9bebbca8a3246422af8123737707f3e112bd97157279f063",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "employee-transport-makkah.html",
+    "url": "https://www.wosol.net/employee-transport-makkah",
+    "before_sha256": "015d516596ff1ad29c6b3ed5db6d035f3be8d9cb3b087ac3c1a3b77a9946aa2e",
+    "after_sha256": "56531acaf5c9d18467be7964b3693d6a0c8b20470a9a23906aa5790d86d915ce",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "employee-transport-riyadh.html",
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "before_sha256": "047956ee9352431456f98298334cbce5225d590d1487152ff3b446ba53618d86",
+    "after_sha256": "ea279f3f6502f817df136d4c2aa1dc668835cba256f2e3385134b4bc90df0ccd",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "index.html",
+    "url": "https://www.wosol.net/",
+    "before_sha256": "01697a09c5ff102e5ee1c1c1c92ffa77cefd8ac6a5a09a02d5ca1741424af101",
+    "after_sha256": "81d1a540022920df7818ca7ccb1c18c3456f144848dbab6941c9a68c63682af8",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 1
+      },
+      {
+        "before": "9، 11",
+        "after": "8، 10",
+        "count": 2
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 1
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 1
+      },
+      {
+        "before": ">21</b>",
+        "after": ">19 / 22 / 25</b>",
+        "count": 2
+      },
+      {
+        "before": ">51</b>",
+        "after": ">50</b>",
+        "count": 2
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 1
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "before": "50 راكبًا،",
+        "after": "51 مقعدًا شاملًا السائق،",
+        "count": 1
+      },
+      {
+        "add": "approved-gallery-and-style"
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "private-day-trips.html",
+    "url": "https://www.wosol.net/private-day-trips",
+    "before_sha256": "d2ad3cd5a154aab5ba29ae0a2114c87832de483e25409bfcd3a0f4e781cab5e3",
+    "after_sha256": "05dc75804c49385065a956025b09806b285fcf4e314d6e751a4f12f37c0098a8",
+    "changes": [
+      {
+        "before": "9 أو 11",
+        "after": "8 أو 10",
+        "count": 2
+      },
+      {
+        "before": "21 راكب",
+        "after": "19 أو 22 أو 25 راكب",
+        "count": 2
+      },
+      {
+        "before": "51 راكب",
+        "after": "50 راكب",
+        "count": 2
+      },
+      {
+        "before": "8 أو 10 راكبًا",
+        "after": "9 أو 11 مقعدًا شاملًا السائق",
+        "count": 2
+      },
+      {
+        "before": "19 أو 22 أو 25 راكبًا،",
+        "after": "20 أو 23 أو 26 مقعدًا شاملًا السائق،",
+        "count": 2
+      },
+      {
+        "before": "50 راكبًا.",
+        "after": "51 مقعدًا شاملًا السائق.",
+        "count": 2
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/index.html",
+    "url": "https://www.wosol.net/en/",
+    "before_sha256": "ed735416d0e8bbcfe3cb0d7b9f03ac7b8f7d2e2a8da9733be665bea1601f2243",
+    "after_sha256": "cc898b72f740826ba66f0c47ce78e67ae3dd0a215c142dc80f2edd71240d9c15",
+    "changes": [
+      {
+        "before": "9, 11",
+        "after": "8, 10",
+        "count": 2
+      },
+      {
+        "before": "9 or 11",
+        "after": "8 or 10",
+        "count": 1
+      },
+      {
+        "before": "21 passengers",
+        "after": "19, 22 or 25 passengers",
+        "count": 1
+      },
+      {
+        "before": "51 passengers",
+        "after": "50 passengers",
+        "count": 1
+      },
+      {
+        "before": ">21</b>",
+        "after": ">19 / 22 / 25</b>",
+        "count": 2
+      },
+      {
+        "before": ">51</b>",
+        "after": ">50</b>",
+        "count": 2
+      },
+      {
+        "before": "Minibuses for 8 or 10 passengers",
+        "after": "Minibuses with 9 or 11 seats including the driver",
+        "count": 1
+      },
+      {
+        "before": "Mid-size buses for 19, 22 or 25 passengers",
+        "after": "Mid-size buses with 20, 23 or 26 seats including the driver",
+        "count": 1
+      },
+      {
+        "before": "Large buses for 50 passengers",
+        "after": "Large buses with 51 seats including the driver",
+        "count": 1
+      },
+      {
+        "add": "approved-gallery-and-style"
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/employee-transport-dammam/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-dammam/",
+    "before_sha256": "0da0ce8a61b3df8eff0c356d1816665ce1ea0182d8cb96889657ff68b5f34b77",
+    "after_sha256": "d4824b30949fc698cd4d11386d0e98e67aa4738c944acdf0e6f3def87b56fdc7",
+    "changes": [
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/employee-transport-jeddah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "before_sha256": "1a170939d1b0b8993228773c553a3491bfb67247f78634b526ff1e7529ade064",
+    "after_sha256": "0dd03691a62bbeda5bef3cad958737e82209ef97afb0b85d58662c5f0f734dd5",
+    "changes": [
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/employee-transport-madinah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-madinah/",
+    "before_sha256": "6389bfe2b3a968a81d65c7bc5974d656655867db33612e27af471fa99b9fc60a",
+    "after_sha256": "f887be0f823b5f1a036628a60b7fd66749be19526a0012b17ae214258537720c",
+    "changes": [
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/employee-transport-makkah/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-makkah/",
+    "before_sha256": "2cbfd5a3018321b0acb06cd65ad3dfa871295b757cd2896982c3a71d306e808b",
+    "after_sha256": "46973d6379ff90711752cc98aa1d982d3a3edec566aa0a44eacacfeee418e527",
+    "changes": [
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/employee-transport-riyadh/index.html",
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "before_sha256": "44179a0e47a61f97d6954ac707583551aa8c1208c4597fd06655fd0fb4e4285d",
+    "after_sha256": "90d5590e851f6d2572d80b01fa94388c9dd0a600d845e11ea47a4abb4c86124d",
+    "changes": [
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  },
+  {
+    "file": "en/private-day-trips/index.html",
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "before_sha256": "a047ad3907249eac6bc0414078951e892045d5c29942f0c6ffd9ccbb441719ef",
+    "after_sha256": "26e1592700181344795d776bf7886124d82d48c8b9d64340589fae7a79a9562b",
+    "changes": [
+      {
+        "before": "9 or 11, 21 and 51",
+        "after": "8 or 10, 19, 22 or 25, and 50",
+        "count": 1
+      },
+      {
+        "before": "9- or 11-",
+        "after": "8- or 10-",
+        "count": 1
+      },
+      {
+        "before": "21-passenger",
+        "after": "19-, 22- or 25-passenger",
+        "count": 1
+      },
+      {
+        "before": "51-passenger",
+        "after": "50-passenger",
+        "count": 1
+      },
+      {
+        "before": "8- or 10-passenger minibuses, 19-, 22- or 25-passenger mid-size buses and 50-passenger coaches",
+        "after": "9- or 11-seat minibuses, 20-, 23- or 26-seat mid-size buses and 51-seat coaches (all seat totals include the driver)",
+        "count": 1
+      },
+      {
+        "before": "8 or 10, 19, 22 or 25, and 50 passenger seats",
+        "after": "9 or 11, 20, 23 or 26, and 51 seats, including the driver",
+        "count": 1
+      }
+    ],
+    "previous_images_and_links_preserved": true
+  }
+]

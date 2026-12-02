@@ -1,0 +1,254 @@
+[
+  {
+    "url": "https://www.wosol.net/employee-transport-dammam",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-dammam?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-jeddah",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-jeddah?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-madinah",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-madinah?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-makkah",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-makkah?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-riyadh",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/employee-transport-riyadh?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:00 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/private-day-trips",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/private-day-trips?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-dammam/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-dammam/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-jeddah/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-madinah/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-madinah/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-makkah/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-makkah/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/employee-transport-riyadh/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/private-day-trips/",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/en/private-day-trips/?verify_fleet=20261203",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 05:22:02 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/coaster-exterior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:30 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/coaster-interior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:24 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/hiace-exterior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:08 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/hiace-interior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:14 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:54 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/king-long-interior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:49:42 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/staria-exterior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:48:36 GMT"
+  },
+  {
+    "url": "https://www.wosol.net/assets/fleet/actual/staria-interior.jpg",
+    "status": 200,
+    "match": true,
+    "cache": null,
+    "last_modified": "Thu, 03 Dec 2026 04:48:50 GMT"
+  }
+]
