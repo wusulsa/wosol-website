@@ -1,0 +1,753 @@
+{
+  "checkedAt": "2026-12-02T18:49:42.675985+00:00",
+  "pages": [
+    {
+      "file": "employee-transport-al-baha.html",
+      "url": "https://www.wosol.net/employee-transport-al-baha",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-al-khobar.html",
+      "url": "https://www.wosol.net/employee-transport-al-khobar",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-al-qassim.html",
+      "url": "https://www.wosol.net/employee-transport-al-qassim",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-alula.html",
+      "url": "https://www.wosol.net/employee-transport-alula",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-amaala.html",
+      "url": "https://www.wosol.net/employee-transport-amaala",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-bisha.html",
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-buraydah.html",
+      "url": "https://www.wosol.net/employee-transport-buraydah",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-dammam.html",
+      "url": "https://www.wosol.net/employee-transport-dammam",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-jeddah.html",
+      "url": "https://www.wosol.net/employee-transport-jeddah",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-king-abdullah-economic-city.html",
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-madinah.html",
+      "url": "https://www.wosol.net/employee-transport-madinah",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-makkah.html",
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-neom.html",
+      "url": "https://www.wosol.net/employee-transport-neom",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-rabigh.html",
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-riyadh.html",
+      "url": "https://www.wosol.net/employee-transport-riyadh",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-tabuk.html",
+      "url": "https://www.wosol.net/employee-transport-tabuk",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "employee-transport-umluj.html",
+      "url": "https://www.wosol.net/employee-transport-umluj",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-al-baha/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-al-khobar/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-al-qassim/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-alula/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-alula/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-amaala/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-amaala/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-bisha/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-buraydah/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-dammam/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-jeddah/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-madinah/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-makkah/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-neom/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-neom/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-rabigh/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-riyadh/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-tabuk/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    },
+    {
+      "file": "en/employee-transport-umluj/index.html",
+      "url": "https://www.wosol.net/en/employee-transport-umluj/",
+      "normal": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      },
+      "fresh": {
+        "status": 200,
+        "matchesCandidate": true,
+        "sectionCount": 1,
+        "faqCount": 1,
+        "headers": {
+          "last-modified": "Wed, 02 Dec 2026 18:42:50 GMT"
+        }
+      }
+    }
+  ]
+}
