@@ -1,0 +1,26 @@
+[
+  {
+    "file": "corporate-transport-saudi-arabia.html",
+    "before_sha256": "fdfc0e937b907f7d7bec7c653f15621fcf6894bae7c89b038396eefd6c1f475f",
+    "after_sha256": "7783b1685a19ce91a805d54399d6550518cf253bfcf726c9e5078fc1e39af1b2",
+    "entire_previous_content_preserved": true,
+    "pricing_section_identical": true,
+    "placement": "immediately after operating-patterns"
+  },
+  {
+    "file": "corporate-transport-saudi-arabia/index.html",
+    "before_sha256": "fdfc0e937b907f7d7bec7c653f15621fcf6894bae7c89b038396eefd6c1f475f",
+    "after_sha256": "7783b1685a19ce91a805d54399d6550518cf253bfcf726c9e5078fc1e39af1b2",
+    "entire_previous_content_preserved": true,
+    "pricing_section_identical": true,
+    "placement": "immediately after operating-patterns"
+  },
+  {
+    "file": "en/corporate-transport-saudi-arabia/index.html",
+    "before_sha256": "f3846883ac2afa75b8b32d89fd57eea6a4148ec3b5c8271f0a5a0646951d3725",
+    "after_sha256": "b1e9a9332ff3d80609e7b23f7ff20db7e4b0c9c87ea5dcffdbf68c3e261ff9cb",
+    "entire_previous_content_preserved": true,
+    "pricing_section_identical": true,
+    "placement": "immediately after operating-patterns"
+  }
+]
