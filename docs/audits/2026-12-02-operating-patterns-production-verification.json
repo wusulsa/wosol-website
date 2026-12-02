@@ -1,0 +1,49 @@
+{
+  "verifiedAt": "2026-12-02T20:06:59.824702+00:00",
+  "checks": [
+    {
+      "language": "ar",
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+      "status": 200,
+      "matchesApproved": true,
+      "sha256": "9d81f5a92444e5aee9aa1c91bc0f34f03d89781395ba7ce2328172fc31744cc2",
+      "headers": {
+        "last-modified": "Wed, 02 Dec 2026 20:05:38 GMT",
+        "supersonic-cache-status": "BYPASS"
+      }
+    },
+    {
+      "language": "ar",
+      "url": "https://www.wosol.net/corporate-transport-saudi-arabia?verify=operating-20261202",
+      "status": 200,
+      "matchesApproved": true,
+      "sha256": "9d81f5a92444e5aee9aa1c91bc0f34f03d89781395ba7ce2328172fc31744cc2",
+      "headers": {
+        "last-modified": "Wed, 02 Dec 2026 20:05:38 GMT",
+        "supersonic-cache-status": "BYPASS"
+      }
+    },
+    {
+      "language": "en",
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+      "status": 200,
+      "matchesApproved": true,
+      "sha256": "cff5021f06b8864a7f5c5f731d2582c66d0ee37a831fd62499294d7412ced949",
+      "headers": {
+        "last-modified": "Wed, 02 Dec 2026 20:05:38 GMT",
+        "supersonic-cache-status": "BYPASS"
+      }
+    },
+    {
+      "language": "en",
+      "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/?verify=operating-20261202",
+      "status": 200,
+      "matchesApproved": true,
+      "sha256": "cff5021f06b8864a7f5c5f731d2582c66d0ee37a831fd62499294d7412ced949",
+      "headers": {
+        "last-modified": "Wed, 02 Dec 2026 20:05:38 GMT",
+        "supersonic-cache-status": "BYPASS"
+      }
+    }
+  ]
+}
