@@ -1,0 +1,574 @@
+[
+  {
+    "file": "choosing-employee-transport-bus.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "b3e6d35a67d89da947959dd21bd0f21216f9c334a3568ef18e53efd029dc1518",
+    "after_sha256": "47654a181177f4dc2019e5751b8810bdf304cd9010a3554008aa0627ce573865",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-dammam.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "641f1b64f94f75fab2f94d04d22f676e9035c84edbda56aafdc7ddbdc8591f81",
+    "after_sha256": "41e3751907a1c01a36b06d4acb3c451f3072919f3115b0d8f3dcb899b7076a72",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-jeddah.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "08a38ff84d80639ee72cb4d1d2d9d311bd2b3a28bdb973067d76ded989d38000",
+    "after_sha256": "88c560a120327960bda3d41bc3b438279fd4eb21d83ff29963559e9ff9560247",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-madinah.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "19be233f88edfea891cdd7ce7cac7ffb9dcd6cc51b0f603947e62b6a34203325",
+    "after_sha256": "b943c5493f892a26abeae8506dc85e53c3e582b4bc6aabb170f653d9ef73f08e",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-makkah.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "3c4f9870ef4faf157a008995fa78423a65dfaa478fc8157649859b219feecb2c",
+    "after_sha256": "b94878854b44228a6916bb6435e143018b0718ee10866259835676bda3e521a9",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-riyadh.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "ae4ff00df2509b37d0448024e5b67941e1e02d222a0f5e079caa2addd2548efc",
+    "after_sha256": "5994d08ac92b18d86cf41d995da34f9491137a964de99a6dccb643eefe720e13",
+    "only_approved_changes": true
+  },
+  {
+    "file": "index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "9، 11",
+        "8، 10",
+        2
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ],
+      [
+        ">21</b>",
+        ">19 / 22 / 25</b>",
+        2
+      ],
+      [
+        ">51</b>",
+        ">50</b>",
+        2
+      ],
+      [
+        "additive_gallery",
+        8
+      ]
+    ],
+    "before_sha256": "0a07f565ef01dc03ddd172abbcc9b703b74b6a4e9833b04982b60a28851a7d4a",
+    "after_sha256": "ed2825e76b8192afac477a1b228bcc683f5dfb0a95e58854a1f694c030b44e02",
+    "only_approved_changes": true
+  },
+  {
+    "file": "private-day-trips.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        2
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        2
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        2
+      ]
+    ],
+    "before_sha256": "b056f208f3b31006d1fd0e86b5c911723f79c8c87144aded478c38749cde12d8",
+    "after_sha256": "f7507a2b28f091fa5581f46aedb74bc52442da39c411d85374853817396b3f92",
+    "only_approved_changes": true
+  },
+  {
+    "file": "choosing-employee-transport-bus\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "b3e6d35a67d89da947959dd21bd0f21216f9c334a3568ef18e53efd029dc1518",
+    "after_sha256": "47654a181177f4dc2019e5751b8810bdf304cd9010a3554008aa0627ce573865",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-dammam\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "641f1b64f94f75fab2f94d04d22f676e9035c84edbda56aafdc7ddbdc8591f81",
+    "after_sha256": "41e3751907a1c01a36b06d4acb3c451f3072919f3115b0d8f3dcb899b7076a72",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-jeddah\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "08a38ff84d80639ee72cb4d1d2d9d311bd2b3a28bdb973067d76ded989d38000",
+    "after_sha256": "88c560a120327960bda3d41bc3b438279fd4eb21d83ff29963559e9ff9560247",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-madinah\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "19be233f88edfea891cdd7ce7cac7ffb9dcd6cc51b0f603947e62b6a34203325",
+    "after_sha256": "b943c5493f892a26abeae8506dc85e53c3e582b4bc6aabb170f653d9ef73f08e",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-makkah\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "3c4f9870ef4faf157a008995fa78423a65dfaa478fc8157649859b219feecb2c",
+    "after_sha256": "b94878854b44228a6916bb6435e143018b0718ee10866259835676bda3e521a9",
+    "only_approved_changes": true
+  },
+  {
+    "file": "employee-transport-riyadh\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        1
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        1
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        1
+      ]
+    ],
+    "before_sha256": "ae4ff00df2509b37d0448024e5b67941e1e02d222a0f5e079caa2addd2548efc",
+    "after_sha256": "5994d08ac92b18d86cf41d995da34f9491137a964de99a6dccb643eefe720e13",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\index.html",
+    "changes": [
+      [
+        "9, 11",
+        "8, 10",
+        2
+      ],
+      [
+        "9 or 11",
+        "8 or 10",
+        1
+      ],
+      [
+        "21 passengers",
+        "19, 22 or 25 passengers",
+        1
+      ],
+      [
+        "51 passengers",
+        "50 passengers",
+        1
+      ],
+      [
+        ">21</b>",
+        ">19 / 22 / 25</b>",
+        2
+      ],
+      [
+        ">51</b>",
+        ">50</b>",
+        2
+      ],
+      [
+        "additive_gallery",
+        8
+      ]
+    ],
+    "before_sha256": "d84a3278e1fc99e629b040098cd975dcb9b8c870be0f06c4233ff451d97bfe30",
+    "after_sha256": "b15c1b5acbc5c89b6b955648402bc34dc94599bb6a4a105f0c4194ef14ea5413",
+    "only_approved_changes": true
+  },
+  {
+    "file": "private-day-trips\\index.html",
+    "changes": [
+      [
+        "9 أو 11",
+        "8 أو 10",
+        2
+      ],
+      [
+        "21 راكب",
+        "19 أو 22 أو 25 راكب",
+        2
+      ],
+      [
+        "51 راكب",
+        "50 راكب",
+        2
+      ]
+    ],
+    "before_sha256": "b056f208f3b31006d1fd0e86b5c911723f79c8c87144aded478c38749cde12d8",
+    "after_sha256": "f7507a2b28f091fa5581f46aedb74bc52442da39c411d85374853817396b3f92",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\choosing-employee-transport-bus\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-seat",
+        "19-, 22- or 25-seat",
+        1
+      ],
+      [
+        "51-seat",
+        "50-seat",
+        1
+      ]
+    ],
+    "before_sha256": "f0d5f9564fc1c6cf0d2e65d3787f99a411423aad8ada5496184e4a0411890957",
+    "after_sha256": "da7c481cba6b8c4e4751924852d282ae20dcf1aa30490859f14b215bf365cd24",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\employee-transport-dammam\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "e013b895f737c6742c17c67d57a9f23e9869a7f19b57bdbc53d35444929f624e",
+    "after_sha256": "4d8ac561dcfcb991ea9d5fac1311311d4e0fb481f81d50780ec2ea257c195e97",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\employee-transport-jeddah\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "4bba5f2b545bc9926071b9071f20018869b9b5e65df08ce2a587bf92fa04b923",
+    "after_sha256": "33d2b10bf3cf57bd4a870788ddb3cafd9bd9a854ede953a43e3109efaa6018e2",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\employee-transport-madinah\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "a471b9938eb3c72337ea2f79741e5fbeec3553d7a282977c6511013c99a7210c",
+    "after_sha256": "c50080059aa45ee01a861647d77dc35c497b5f14b52e36f7b69ce5d613584d8b",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\employee-transport-makkah\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "9605ce1f7676291fcfc8ff50de1487ab8cb3466e2f8246da01e276b9796c59ef",
+    "after_sha256": "e095c254c398ea5853d43053ca4a954fea822684685d75d2f299414f0573ae63",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\employee-transport-riyadh\\index.html",
+    "changes": [
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "9f873235ceb26d4869c0bae9ddeebabe337f6534349ab93dadf71898945b064b",
+    "after_sha256": "96d8b582c88ff869a7172dd8fa88e4f25e5ee02b6ccbf88f5a3532adab4722b5",
+    "only_approved_changes": true
+  },
+  {
+    "file": "en\\private-day-trips\\index.html",
+    "changes": [
+      [
+        "9 or 11, 21 and 51",
+        "8 or 10, 19, 22 or 25, and 50",
+        1
+      ],
+      [
+        "9- or 11-",
+        "8- or 10-",
+        1
+      ],
+      [
+        "21-passenger",
+        "19-, 22- or 25-passenger",
+        1
+      ],
+      [
+        "51-passenger",
+        "50-passenger",
+        1
+      ]
+    ],
+    "before_sha256": "c6de2723d7ba014e9c07aa92e8d6b0203f1547f743ba314ef3297cf1289110a5",
+    "after_sha256": "6059c8aa0b59452febf3a7a7d31714cc772912698c8d8c58c762c1cd8c00e856",
+    "only_approved_changes": true
+  }
+]
