@@ -1,82 +1,312 @@
 {
-  "scope": "Released to wosol.net only on 2026-12-01 after user approval and baseline match",
-  "policy": "Only verified content edits are dated. Unknown dates are omitted. Rebuilds must not refresh dates. Review signatures and dates before release.",
+  "scope": "Production: 34 city pages; sitemap deployed on wosol.net only",
+  "policy": "Dates follow evidenced substantive publication. Rebuilds and inspections do not refresh dates. Verify every content hash and live sitemap baseline again before deployment.",
   "pages": {
     "https://www.wosol.net/employee-transport-rabigh": {
       "file": "employee-transport-rabigh.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "fb0c1e7a3f26e8bed93f7d2b77c0ae0fb9fa904d315013d263c9df9e161bf924",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "lastmod": "2026-12-02",
+      "sha256": "cc77586110e4ecf48552c836876b954742e61f6e792516a2ad353af1b6b56a55",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-rabigh/": {
       "file": "en/employee-transport-rabigh/index.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "6b673276563e1544fbe1b86811de021d166eddfbe789275b216d325d72989dcb",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "lastmod": "2026-12-02",
+      "sha256": "407e661bbeff7dfbed8cb71183a2f58a43c83a0cf0e293874930756a524ab598",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/employee-transport-bisha": {
       "file": "employee-transport-bisha.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "ce0bda706f7b0b884684e3344666fd2cde2c67bab3befd6cd7a4dc6db8f12df2",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "lastmod": "2026-12-02",
+      "sha256": "42af05f9effb536ab51d0c887548fe5bfb3053b03b74aa0e964a6427cbab49b2",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-bisha/": {
       "file": "en/employee-transport-bisha/index.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "b949b22ba01eebd65927f44699e93f5c1bde28638acbfecd5a0bf96629802e34",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765"
+      "lastmod": "2026-12-02",
+      "sha256": "3c3c9e2fc36751f9edcf557badb12704cab85f4cf36e29ede1241bffcf8b4123",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/employee-transport-king-abdullah-economic-city": {
       "file": "employee-transport-king-abdullah-economic-city.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "de20925301ac632f22694a0e1aa3bc49233484d32270387dfc59edadaf6cfbed",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765",
-      "metadata_note": "Meta description only updated 2026-12-01; original substantive lastmod retained."
+      "lastmod": "2026-12-02",
+      "sha256": "fa9ef0e269dedcc9020dd6e85c3bb100914e6431e69357564e7fcde72c1423c9",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/": {
       "file": "en/employee-transport-king-abdullah-economic-city/index.html",
-      "lastmod": "2026-12-01T00:45:47+03:00",
-      "sha256": "2d3b2fd57ca5ac64994b13865e34314ebba56c43e826452b836030f8d509470c",
-      "evidence": "Content or contextual link authored in this preview; comparison in audit evidence",
-      "baseline_commit": "86cd765",
-      "metadata_note": "Meta description only updated 2026-12-01; original substantive lastmod retained."
+      "lastmod": "2026-12-02",
+      "sha256": "58f7ff262aa1f5a89bc5bbeac279d035bd3fcf6f418e02905ab9fdec1a388d71",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/employee-transport-makkah": {
       "file": "employee-transport-makkah.html",
-      "lastmod": "2026-11-28T22:50:27+03:00",
-      "sha256": "9f4efa72d869c15f134f4ad480b50c613f84238c11be892c9fae1ee0eb6f51a6",
-      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
-      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
-      "status": "deployed and verified on wosol.net 2026-12-01"
+      "lastmod": "2026-12-02",
+      "sha256": "015d516596ff1ad29c6b3ed5db6d035f3be8d9cb3b087ac3c1a3b77a9946aa2e",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-makkah/": {
       "file": "en/employee-transport-makkah/index.html",
-      "lastmod": "2026-11-28T22:50:27+03:00",
-      "sha256": "aff534a79fc9e3dc6e32ce18a79b3447d84c4e6d9f24e7eb8047e2633b27e315",
-      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
-      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
-      "status": "deployed and verified on wosol.net 2026-12-01"
+      "lastmod": "2026-12-02",
+      "sha256": "2cbfd5a3018321b0acb06cd65ad3dfa871295b757cd2896982c3a71d306e808b",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-dammam/": {
       "file": "en/employee-transport-dammam/index.html",
-      "lastmod": "2026-11-28T22:50:27+03:00",
-      "sha256": "3fc96f8c1731be3aa1484414a87b589da2fd2dae58f0c741aed3877666a5f07d",
-      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
-      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
-      "status": "deployed and verified on wosol.net 2026-12-01"
+      "lastmod": "2026-12-02",
+      "sha256": "0da0ce8a61b3df8eff0c356d1816665ce1ea0182d8cb96889657ff68b5f34b77",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     },
     "https://www.wosol.net/en/employee-transport-madinah/": {
       "file": "en/employee-transport-madinah/index.html",
-      "lastmod": "2026-11-28T22:50:27+03:00",
-      "sha256": "4e7965452f0f5f6532e49936173e6bf8aef2059e7ba82b84879459148011a9fd",
-      "evidence": "aa7fbd927ed3e3bdf6c3f8585fc9228148f3014c published substantive workforce description; later shared footer/mobile CSS and Dammam OG-image-alt changes excluded from substantive-content dating",
-      "baseline_commit": "0465d708a883e5989cbb6b34c133dd25eeb2da73",
-      "status": "deployed and verified on wosol.net 2026-12-01"
+      "lastmod": "2026-12-02",
+      "sha256": "6389bfe2b3a968a81d65c7bc5974d656655867db33612e27af471fa99b9fc60a",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-al-baha": {
+      "file": "employee-transport-al-baha.html",
+      "lastmod": "2026-12-02",
+      "sha256": "fb30e81ded021afcbbd31c9f06733f0c55593ce6f130c25ec7d32bf1bbeab7b9",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-al-khobar": {
+      "file": "employee-transport-al-khobar.html",
+      "lastmod": "2026-12-02",
+      "sha256": "4be35cecba9bb45dff219e8399d501b8282c39ea80e197e85679f2cff56fe134",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-al-qassim": {
+      "file": "employee-transport-al-qassim.html",
+      "lastmod": "2026-12-02",
+      "sha256": "8eeeb6dfd88457d1f85dc5e8fd4f13626a7e59841e8a6d56a38ed7d9d7499d0a",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-alula": {
+      "file": "employee-transport-alula.html",
+      "lastmod": "2026-12-02",
+      "sha256": "c07e2b099772ed00c88090f2257ef4cab75e12c2a68f33f7136a7ff878fb30ee",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-amaala": {
+      "file": "employee-transport-amaala.html",
+      "lastmod": "2026-12-02",
+      "sha256": "203732f342683fe851ace106f0729eb25ec9abc9d19324cc6e40874d889e2448",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-buraydah": {
+      "file": "employee-transport-buraydah.html",
+      "lastmod": "2026-12-02",
+      "sha256": "da9c4ff6cb63509f3a721da385167299656429718b73e5bbe5eb67c339f18378",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-dammam": {
+      "file": "employee-transport-dammam.html",
+      "lastmod": "2026-12-02",
+      "sha256": "c1d59df8d8ffe78d376de20a117091af5577d852df114d9dfe464609e618cf73",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-jeddah": {
+      "file": "employee-transport-jeddah.html",
+      "lastmod": "2026-12-02",
+      "sha256": "4875326ee454a71629752c426d2897d75b3e4db2511d8b570d9b429fc2f749a6",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-madinah": {
+      "file": "employee-transport-madinah.html",
+      "lastmod": "2026-12-02",
+      "sha256": "f438920c542f47df9755a46cb75dd85691518066bdee75969af4221004610214",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-neom": {
+      "file": "employee-transport-neom.html",
+      "lastmod": "2026-12-02",
+      "sha256": "858190942cb5a5797ff87e582f509eaf11732df20c61c175fd35d159a767ed55",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-riyadh": {
+      "file": "employee-transport-riyadh.html",
+      "lastmod": "2026-12-02",
+      "sha256": "047956ee9352431456f98298334cbce5225d590d1487152ff3b446ba53618d86",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-tabuk": {
+      "file": "employee-transport-tabuk.html",
+      "lastmod": "2026-12-02",
+      "sha256": "056316a36027c5fcfc37ebad11f4f110260866ddd237324dd900caf85dca94d0",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/employee-transport-umluj": {
+      "file": "employee-transport-umluj.html",
+      "lastmod": "2026-12-02",
+      "sha256": "22ae66358351841435f0fd78ad34dea5229c1a9cddc24b63e52d70ee4f847fef",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-al-baha/": {
+      "file": "en/employee-transport-al-baha/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "42a39c929166640930b203968b8891b310d24b1ea410a5574e40c990db3e2536",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-al-khobar/": {
+      "file": "en/employee-transport-al-khobar/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "20d4e6b4ab9178afee587bea3e02fea0fe5dafa3fed68cc4cca05fbf1c73c3f2",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-al-qassim/": {
+      "file": "en/employee-transport-al-qassim/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "4f7132e1f9b99b30cdd4753855182bedf1f7861853e6d5f42becb9d999a7a4e6",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-alula/": {
+      "file": "en/employee-transport-alula/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "83ea236749d5759b830ae08177b5fa4abe448bed884642306298b0286ffbaae5",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-amaala/": {
+      "file": "en/employee-transport-amaala/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "f4ac538c8159a0e9de0581d390f94cae354982e0d856d6d1b9bde714655c1227",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-buraydah/": {
+      "file": "en/employee-transport-buraydah/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "0945802e740b48c8aecfda83506892d06809724be211295721c04536a808ec04",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-jeddah/": {
+      "file": "en/employee-transport-jeddah/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "1a170939d1b0b8993228773c553a3491bfb67247f78634b526ff1e7529ade064",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-neom/": {
+      "file": "en/employee-transport-neom/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "6b120877a6644b483bb339d2835206ddfafa6d3b0407f4202a1ab55c17881f97",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-riyadh/": {
+      "file": "en/employee-transport-riyadh/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "44179a0e47a61f97d6954ac707583551aa8c1208c4597fd06655fd0fb4e4285d",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-tabuk/": {
+      "file": "en/employee-transport-tabuk/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "5e698394dabc8755433abf9a3efaab34ef2754cc1bb606c2e38061947786ca46",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
+    },
+    "https://www.wosol.net/en/employee-transport-umluj/": {
+      "file": "en/employee-transport-umluj/index.html",
+      "lastmod": "2026-12-02",
+      "sha256": "3640f2ec1574a275656a9a5be4606b201bce1b5a848d69827829130465bd71af",
+      "evidence": "docs/audits/2026-12-02-city-rental-production-manifest.json; substantive bus rental section and FAQ published and verified",
+      "baseline_commit": "14530db",
+      "status": "deployed and verified in public sitemap",
+      "precision": "calendar date of verified substantive publication in Asia/Riyadh; not build/inspection/mtime date"
     }
   }
 }
