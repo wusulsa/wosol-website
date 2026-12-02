@@ -1,0 +1,51 @@
+{
+  "changes": [
+    {
+      "file": "choosing-employee-transport-bus.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>كيف تختار الحافلة المناسبة لنقل موظفيك؟</h1>",
+      "title_after": "<h1>كيف تختار حافلة نقل الموظفين حسب العدد والمسار والورديات؟</h1>",
+      "final_preservation_pass": true
+    },
+    {
+      "file": "choosing-employee-transport-bus/index.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>كيف تختار الحافلة المناسبة لنقل موظفيك؟</h1>",
+      "title_after": "<h1>كيف تختار حافلة نقل الموظفين حسب العدد والمسار والورديات؟</h1>",
+      "final_preservation_pass": true
+    },
+    {
+      "file": "en/choosing-employee-transport-bus/index.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>How Do You Choose the Right Bus for Employee Transport?</h1>",
+      "title_after": "<h1>How to Choose a Staff Transport Bus: Capacity, Routes and Shifts</h1>",
+      "final_preservation_pass": true
+    },
+    {
+      "file": "comparing-employee-transport-quotes.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>كيف تقارن عروض نقل الموظفين للشركات؟</h1>",
+      "title_after": "<h1>كيف تقارن عروض أسعار نقل الموظفين وما يشمله العقد؟</h1>",
+      "final_preservation_pass": true
+    },
+    {
+      "file": "comparing-employee-transport-quotes/index.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>كيف تقارن عروض نقل الموظفين للشركات؟</h1>",
+      "title_after": "<h1>كيف تقارن عروض أسعار نقل الموظفين وما يشمله العقد؟</h1>",
+      "final_preservation_pass": true
+    },
+    {
+      "file": "en/comparing-employee-transport-quotes/index.html",
+      "previous_body_and_links_preserved": true,
+      "title_before": "<h1>How Should Your Business Compare Employee Transport Quotes?</h1>",
+      "title_after": "<h1>How to Compare Employee Transport Quotes and Contract Inclusions</h1>",
+      "final_preservation_pass": true
+    }
+  ],
+  "unchanged_corporate_page_hashes": {
+    "corporate-transport-saudi-arabia.html": "fdfc0e937b907f7d7bec7c653f15621fcf6894bae7c89b038396eefd6c1f475f",
+    "corporate-transport-saudi-arabia\\index.html": "fdfc0e937b907f7d7bec7c653f15621fcf6894bae7c89b038396eefd6c1f475f",
+    "en\\corporate-transport-saudi-arabia\\index.html": "f3846883ac2afa75b8b32d89fd57eea6a4148ec3b5c8271f0a5a0646951d3725"
+  }
+}
