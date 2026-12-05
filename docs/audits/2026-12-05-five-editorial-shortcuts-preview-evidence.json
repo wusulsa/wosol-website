@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-05",
+  "status": "PREVIEW_DEPLOYED_AND_METADATA_VERIFIED_PRODUCTION_APPROVAL_PENDING",
+  "scope": "Private preview only",
+  "userApprovedEditorialChanges": true,
+  "sourceCommit": "bbac67276ff4e9f3208c5fef50fa07e604d3666f",
+  "sitesVersionNumber": 96,
+  "sitesVersionId": "appgprj_6ad67faaa8148191a287e91c8d672716~appgver_55d96ec4a854819188cc3b15e6779b8d",
+  "deploymentId": "appgdep_6b146f689a8c8191a48c25b33fba49f7",
+  "deploymentSucceededAtUtc": "2026-12-05T20:09:24Z",
+  "previewUrl": "https://wosol-ui-review.a-m-alyamani.chatgpt.site",
+  "changes": [
+    {
+      "page": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+      "key": "choosing_en",
+      "field": "title",
+      "before": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts | WOSOL",
+      "beforeCharacters": 72,
+      "proposed": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+      "proposedCharacters": 58,
+      "applied": true,
+      "approvalRequired": false,
+      "scope": "preview only",
+      "after": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+      "browserAfterJavaScriptVerified": true
+    },
+    {
+      "page": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+      "key": "comparing_en",
+      "field": "title",
+      "before": "How to Compare Employee Transport Quotes and Contract Inclusions | WOSOL",
+      "beforeCharacters": 72,
+      "proposed": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+      "proposedCharacters": 59,
+      "applied": true,
+      "approvalRequired": false,
+      "scope": "preview only",
+      "after": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+      "browserAfterJavaScriptVerified": true
+    },
+    {
+      "page": "https://www.wosol.net/en/school-transport/",
+      "key": "school_en",
+      "field": "description",
+      "before": "School transport contracts for all school levels across Saudi Arabia. Routes, vehicles, supervision and student handover arrangements are agreed with your organisation.",
+      "beforeCharacters": 168,
+      "proposed": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school.",
+      "proposedCharacters": 145,
+      "applied": true,
+      "approvalRequired": false,
+      "scope": "preview only",
+      "after": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school.",
+      "browserAfterJavaScriptVerified": true
+    },
+    {
+      "page": "https://www.wosol.net/employee-transport-madinah",
+      "key": "madinah_ar",
+      "field": "description",
+      "before": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+      "beforeCharacters": 166,
+      "proposed": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية.",
+      "proposedCharacters": 137,
+      "applied": true,
+      "approvalRequired": false,
+      "scope": "preview only",
+      "after": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية.",
+      "browserAfterJavaScriptVerified": true
+    },
+    {
+      "page": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "key": "riyadh_en",
+      "field": "description",
+      "before": "Employee shuttle and bus transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included.",
+      "beforeCharacters": 171,
+      "proposed": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports.",
+      "proposedCharacters": 140,
+      "applied": true,
+      "approvalRequired": false,
+      "scope": "preview only",
+      "after": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports.",
+      "browserAfterJavaScriptVerified": true
+    }
+  ],
+  "preservation": {
+    "scope": "Private preview only",
+    "base_commit": "7940af3b0b8fe7a0790e336ec373093111ab48d7",
+    "plan": [
+      {
+        "key": "choosing_bus_en_title",
+        "field": "title",
+        "files": [
+          "en/choosing-employee-transport-bus/index.html"
+        ],
+        "count": 1,
+        "before": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts | WOSOL",
+        "after": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL"
+      },
+      {
+        "key": "comparing_quotes_en_title",
+        "field": "title",
+        "files": [
+          "en/comparing-employee-transport-quotes/index.html"
+        ],
+        "count": 1,
+        "before": "How to Compare Employee Transport Quotes and Contract Inclusions | WOSOL",
+        "after": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL"
+      },
+      {
+        "key": "school_en_description",
+        "field": "description",
+        "files": [
+          "en/school-transport.html",
+          "en/school-transport/index.html"
+        ],
+        "count": 4,
+        "before": "School transport contracts for all school levels across Saudi Arabia. Routes, vehicles, supervision and student handover arrangements are agreed with your organisation.",
+        "after": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school."
+      },
+      {
+        "key": "madinah_ar_description",
+        "field": "description",
+        "files": [
+          "employee-transport-madinah.html",
+          "employee-transport-madinah/index.html"
+        ],
+        "count": 2,
+        "before": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+        "after": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية."
+      },
+      {
+        "key": "riyadh_en_description",
+        "field": "description",
+        "files": [
+          "en/employee-transport-riyadh/index.html"
+        ],
+        "count": 2,
+        "before": "Employee shuttle and bus transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included.",
+        "after": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports."
+      }
+    ],
+    "dist_file_count": 374,
+    "changed_files": [
+      "employee-transport-madinah.html",
+      "employee-transport-madinah/index.html",
+      "en/choosing-employee-transport-bus/index.html",
+      "en/comparing-employee-transport-quotes/index.html",
+      "en/employee-transport-riyadh/index.html",
+      "en/school-transport.html",
+      "en/school-transport/index.html"
+    ],
+    "unchanged_files": 367,
+    "metadata_replacements": 16,
+    "all_body_bytes_preserved": true,
+    "file_inventory_unchanged": true,
+    "files": [
+      {
+        "path": "en/choosing-employee-transport-bus/index.html",
+        "before_sha256": "00e7e0f8f645ab1dd4acbda2ae8f9460727b0a0e000cc48863741d0313d3cd39",
+        "after_sha256": "d6903c45f110f764f9cad5fdaecc56b9b80a096347cbf480641e572681a058d7",
+        "body_sha256": "8176b191f6f12d768b4b08b46f10f28c8d0da9054bb6bda4dbf6e92147f11a38",
+        "body_preserved": true
+      },
+      {
+        "path": "en/comparing-employee-transport-quotes/index.html",
+        "before_sha256": "140a8eda8912d3d67d39d83a1f701e506e4c14aee77b24d864d1dd3e4de573fa",
+        "after_sha256": "45a832835758f307cc33e7d92b6ece3856566d7ba864e89778c1f1ceafcafced",
+        "body_sha256": "3d3eec76ec38e47633f41b6f36a54c8cdfb9966f12fe062bab1aa30f370142aa",
+        "body_preserved": true
+      },
+      {
+        "path": "en/school-transport.html",
+        "before_sha256": "db82ae0587858be6dbd349803558a11db72192114f25597499b46ea85078504a",
+        "after_sha256": "8a59948a3ff2208a0534218bfd4797270bc36d13aa6f1771981ab8c0b77d44a3",
+        "body_sha256": "d3df57f74ccf8754612335d789af0b601c7e3b580f8446fe8c678cb8a92f95b3",
+        "body_preserved": true
+      },
+      {
+        "path": "en/school-transport/index.html",
+        "before_sha256": "db82ae0587858be6dbd349803558a11db72192114f25597499b46ea85078504a",
+        "after_sha256": "8a59948a3ff2208a0534218bfd4797270bc36d13aa6f1771981ab8c0b77d44a3",
+        "body_sha256": "d3df57f74ccf8754612335d789af0b601c7e3b580f8446fe8c678cb8a92f95b3",
+        "body_preserved": true
+      },
+      {
+        "path": "employee-transport-madinah.html",
+        "before_sha256": "0237f98ae47dbfdb901a0af9ec9ce9ae7b035ea0d323549ee6f2b6cc08b4d1ff",
+        "after_sha256": "b88d40ff322d8d6ac8ce6f660dd3206c07c7771088349d952a9bb95c238facd5",
+        "body_sha256": "8678781860fe6db0c427d6a081c16a9a8e7272041718ad6095ccce1541f563a8",
+        "body_preserved": true
+      },
+      {
+        "path": "employee-transport-madinah/index.html",
+        "before_sha256": "0237f98ae47dbfdb901a0af9ec9ce9ae7b035ea0d323549ee6f2b6cc08b4d1ff",
+        "after_sha256": "b88d40ff322d8d6ac8ce6f660dd3206c07c7771088349d952a9bb95c238facd5",
+        "body_sha256": "8678781860fe6db0c427d6a081c16a9a8e7272041718ad6095ccce1541f563a8",
+        "body_preserved": true
+      },
+      {
+        "path": "en/employee-transport-riyadh/index.html",
+        "before_sha256": "37d0fc42fbf55fd8e36188c71967a73a33638f38b1d0d8816b65e6130e64f657",
+        "after_sha256": "6423c346a87136ddd470661c3b64311debc444a0c5ff224a4db3550eb7146592",
+        "body_sha256": "84262a6245bfd2711a229e6c3dc562ba5ace967752da0a7259eb32afa95c0af1",
+        "body_preserved": true
+      }
+    ]
+  },
+  "independentScopeReview": {
+    "changedFiles": 7,
+    "headMetadataReplacements": 16,
+    "bodyByteIdentical": true,
+    "filesUnchanged": 367,
+    "filesTotal": 374,
+    "fileAdditions": 0,
+    "fileDeletions": 0
+  },
+  "browserVerification": {
+    "source": "Primary agent authenticated browser observations",
+    "metadataVerified": 5,
+    "metadataExpected": 5,
+    "H1Preserved": true,
+    "scope": "Representative spot checks only; no new full-site visual audit",
+    "samples": [
+      {
+        "page": "employee-transport-madinah",
+        "language": "ar",
+        "actualWidth": 582,
+        "clientWidth": 560,
+        "horizontalOverflow": false
+      },
+      {
+        "page": "en/comparing-employee-transport-quotes/",
+        "language": "en",
+        "actualWidth": 389,
+        "clientWidth": 367,
+        "horizontalOverflow": false
+      },
+      {
+        "page": "en/comparing-employee-transport-quotes/",
+        "language": "en",
+        "actualWidth": 1910,
+        "clientWidth": 1888,
+        "horizontalOverflow": false
+      }
+    ],
+    "viewportCaveat": "Requested width390 initially returned582; calibrated requested261 returned389. No exact390px verification claimed.",
+    "blockingIssueObserved": false
+  },
+  "officialSiteChanged": false,
+  "campaignsChanged": false,
+  "formsSent": false,
+  "whatsappMessagesSent": false,
+  "indexingRequestsSent": false,
+  "productionDeploymentAuthorized": false,
+  "priorReferenceCommit": "8dd32ad5405608f2fa79be388967ba4be655dffd",
+  "openItemsBeforeBlobSHA": "a3ace4c32d015619c99185d3d626264c2e901757",
+  "verifiedAt": "2026-12-05T23:11:24+03:00",
+  "hostedVerification": {
+    "preview": {
+      "id": "appgdep_6b146f689a8c8191a48c25b33fba49f7",
+      "version_id": "appgprj_6ad67faaa8148191a287e91c8d672716~appgver_55d96ec4a854819188cc3b15e6779b8d",
+      "status": "succeeded",
+      "url": "https://wosol-ui-review.a-m-alyamani.chatgpt.site",
+      "updated_at": "2026-12-05T20:09:24.270474+00:00"
+    },
+    "versionNumber": 96,
+    "sourceCommit": "bbac67276ff4e9f3208c5fef50fa07e604d3666f",
+    "archiveContentHash": "sha256:1b00953c27a0f50035f0fb2d1173764ce06c2378fb5dd1f5bbfb7dc638d29d04",
+    "archiveFileCount": 375,
+    "browserMetadataVerified": [
+      {
+        "path": "/en/choosing-employee-transport-bus/",
+        "field": "title",
+        "value": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+        "unchanged_h1": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts"
+      },
+      {
+        "path": "/en/comparing-employee-transport-quotes/",
+        "field": "title",
+        "value": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+        "unchanged_h1": "How to Compare Employee Transport Quotes and Contract Inclusions"
+      },
+      {
+        "path": "/en/school-transport/",
+        "field": "description_and_og_description",
+        "value": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school.",
+        "unchanged_h1": "School Transport for Schools and Organisations Across Saudi Arabia"
+      },
+      {
+        "path": "/employee-transport-madinah",
+        "field": "description_and_og_description",
+        "value": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية.",
+        "unchanged_h1": "نقل وتوصيل الموظفين في المدينة المنورة"
+      },
+      {
+        "path": "/en/employee-transport-riyadh/",
+        "field": "description_and_og_description",
+        "value": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports.",
+        "unchanged_h1": "Employee transport and staff shuttles in Riyadh"
+      }
+    ],
+    "visualSpotChecks": [
+      {
+        "path": "/employee-transport-madinah",
+        "actual_inner_width": 582,
+        "client_width": 560,
+        "scroll_width": 560,
+        "observation": "Arabic hero, text, buttons and image rendered without overlap."
+      },
+      {
+        "path": "/en/comparing-employee-transport-quotes/",
+        "actual_inner_width": 389,
+        "client_width": 367,
+        "scroll_width": 367,
+        "observation": "English title, introduction and cards rendered without overlap."
+      },
+      {
+        "path": "/en/comparing-employee-transport-quotes/",
+        "actual_inner_width": 1910,
+        "client_width": 1888,
+        "scroll_width": 1888,
+        "observation": "Desktop navigation, title, introduction and card grid rendered without overlap."
+      }
+    ],
+    "limits": [
+      "Browser viewport API scaled requested widths; exact390 not certified. Actual measured widths reported. Temporary override reset.",
+      "Visual checks are representative, not a full-site audit."
+    ]
+  },
+  "productionGetComparisonPerformedThisTask": false,
+  "localEvidenceHashes": {
+    "local-preservation-evidence.json": "6c85b605f8a96572bf4896803edc5c754773134fc99e5f1cc506115e9eb67575",
+    "hosted-verification.json": "ab71441c06ef7bfec3fc3ff53557eb28d06565f79ae33e15b8af0f9cb6d419be",
+    "open-items-before.md": "2499680bc6ff565760fd4981fed955c77279c7a0124d92bd7d4f838b906545af"
+  }
+}
