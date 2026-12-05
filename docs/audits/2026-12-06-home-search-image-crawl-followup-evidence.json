@@ -1,0 +1,360 @@
+{
+  "reportDateRiyadh": "2026-12-06",
+  "generatedAtUtc": "2026-12-05T21:26:15.567019+00:00",
+  "status": "google_bing_and_four_serp_observations_complete_new_image_not_in_observed_bing_snapshot_or_serp",
+  "referenceBaseline": {
+    "capturedAtUtc": "2026-12-05T21:13:56.406361+00:00",
+    "repository": "wusulsa/wosol-website",
+    "branch": "preview/rabigh-bisha-lastmod-20261201",
+    "commit": "c4404432292213db9db5aae3d30f42db165ffa3a",
+    "gitBlobSha": "39b3afc172cba660ad42f013b04fcb69f9c6d389",
+    "sha256": "02756ebf5572766bad8ad3de05df50310e2ac1b9253e8cd4210328ce68a36522",
+    "bytes": 63511,
+    "priorHistoryPreserved": true,
+    "externalWrites": false,
+    "scope": "Read-only follow-up of Google/Bing homepage crawling and search-result image observations"
+  },
+  "priorOpenItemsBytesPreserved": 63511,
+  "googleInspectionReadAtUtc": "2026-12-05T21:15:20.183Z",
+  "googleConnection": {
+    "connected": true,
+    "property": "https://www.wosol.net/",
+    "settingsChanged": false
+  },
+  "google": {
+    "generatedAtUtc": "2026-12-05T21:15:58.300001+00:00",
+    "readOnly": true,
+    "siteUrl": "https://www.wosol.net/",
+    "publicationTimestampSource": "search-thumbnail-production-20261206/independent-after/postpublish-public.json, HTTP Last-Modified AR/EN after cPanel upload",
+    "google": [
+      {
+        "url": "https://www.wosol.net/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlUtc": "2026-12-04T01:36:35Z",
+        "lastCrawlRiyadh": "2026-12-04T04:36:35+03:00",
+        "releaseUtc": "2026-12-05T21:05:08Z",
+        "crawlAfterImageRelease": false,
+        "googleCanonical": "https://www.wosol.net/",
+        "declaredCanonical": "https://www.wosol.net/",
+        "canonicalMatches": true,
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "crawledAs": "MOBILE",
+        "sitemap": [
+          "https://www.wosol.net/sitemap.xml"
+        ],
+        "specificImageReadProven": false
+      },
+      {
+        "url": "https://www.wosol.net/en/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "lastCrawlUtc": "2026-12-01T19:07:12Z",
+        "lastCrawlRiyadh": "2026-12-01T22:07:12+03:00",
+        "releaseUtc": "2026-12-05T21:05:16Z",
+        "crawlAfterImageRelease": false,
+        "googleCanonical": "https://www.wosol.net/en/",
+        "declaredCanonical": "https://www.wosol.net/en/",
+        "canonicalMatches": true,
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "crawledAs": "MOBILE",
+        "sitemap": [
+          "https://www.wosol.net/sitemap.xml"
+        ],
+        "specificImageReadProven": false
+      }
+    ],
+    "publicGetAllPassed": true,
+    "limits": [
+      "URL Inspection reports existing Google index state, not a live test.",
+      "Both recorded crawls predate image metadata publication; there is no evidence of Google reading that update.",
+      "A later crawl alone would not prove which image Google read or will display.",
+      "Sitemap references here do not establish a fresh sitemap read."
+    ],
+    "changesMade": false,
+    "indexingRequestsSent": false,
+    "formsSent": false
+  },
+  "bing": {
+    "dateRiyadh": "2026-12-06",
+    "method": "Bing Webmaster Tools UI in in-app browser, existing Bing Index only",
+    "property": "https://www.wosol.net/",
+    "ar": {
+      "url": "https://www.wosol.net/",
+      "status": "Indexed successfully; URL can appear on Bing",
+      "lastCrawlAttemptDisplayed": "02 Dec 2026 at 00:02",
+      "displayTimezone": "not disclosed by UI; not converted",
+      "crawlAllowed": true,
+      "pageFetch": "Successful",
+      "indexingAllowed": true,
+      "canonicalDisplayed": "- -",
+      "indexedHtml": {
+        "ogImage": "https://www.wosol.net/assets/social/home-ar.jpg",
+        "twitterImage": "https://www.wosol.net/assets/social/home-ar.jpg",
+        "robots": "index,follow",
+        "primaryImageOfPagePresent": false,
+        "maxImagePreviewLargePresent": false,
+        "kingLongInHead": false,
+        "httpStatus": 200,
+        "responseDate": "Sat, 05 Dec 2026 00:47:28 GMT",
+        "lastModified": "Thu, 03 Dec 2026 05:22:00 GMT"
+      },
+      "notice": "Alt attribute for images is missing, 1 instance (indexed snapshot)",
+      "interpretation": "Indexed snapshot does not contain the three new image improvements; crawl field and snapshot response date differ, neither is substituted for the other. Both predate deployment."
+    },
+    "en": {
+      "url": "https://www.wosol.net/en/",
+      "status": "Indexed successfully; URL can appear on Bing",
+      "initialAttempts": "Initial inspection and one Retry failed; reopening URL Inspection for this exact canonical URL succeeded",
+      "lastCrawlAttemptDisplayed": "08 Nov 2026 at 04:01",
+      "displayTimezone": "not disclosed by UI; not converted",
+      "discoveredDateDisplayed": "17 Oct 2026",
+      "crawlAllowed": true,
+      "pageFetch": "Successful",
+      "indexingAllowed": true,
+      "canonicalDisplayed": "- -",
+      "indexedHtml": {
+        "ogImage": "https://www.wosol.net/assets/social/home-en.jpg",
+        "twitterImage": "https://www.wosol.net/assets/social/home-en.jpg",
+        "robots": "index,follow",
+        "primaryImageOfPagePresent": false,
+        "maxImagePreviewLargePresent": false,
+        "kingLongInHead": false,
+        "httpStatus": 200,
+        "responseDate": "Fri, 04 Dec 2026 12:36:19 GMT",
+        "lastModified": "Thu, 03 Dec 2026 05:22:02 GMT",
+        "contentLengthDisplayed": 33774,
+        "cacheStatus": "BYPASS"
+      },
+      "interpretation": "Successful URL Inspection of exact https://www.wosol.net/en/; the crawl date is not taken from an alternative Site Explorer URL. Indexed HTML retains old image metadata. UI crawl field and snapshot response date differ and are recorded separately."
+    },
+    "liveUrlTestsRun": false,
+    "indexingRequestsSent": false,
+    "formsSent": false,
+    "websiteModified": false,
+    "accessBlockResolved": true,
+    "finalObservationSource": "Primary agent directly inspected Bing Index and indexed HTML in the in-app browser under the verified WOSOL account",
+    "wosolAccountVerified": true
+  },
+  "serpObservations": {
+    "dateRiyadh": "2026-12-06",
+    "method": "Four public search-results pages visually reviewed by primary agent using only the in-app browser",
+    "observations": [
+      {
+        "engine": "Google",
+        "query": "وسل للنقل",
+        "queryLanguage": "ar",
+        "resultUrl": "https://www.wosol.net/",
+        "organicFaviconObserved": true,
+        "organicBusThumbnailObserved": false,
+        "separateBusinessPanelVehicleImageObserved": true,
+        "separatePanelImageIsOrganicThumbnail": false,
+        "uiLanguage": "Arabic",
+        "countryParameter": "gl=sa",
+        "signedInPersonalizationPossible": true
+      },
+      {
+        "engine": "Google",
+        "query": "WOSOL Transportation",
+        "queryLanguage": "en",
+        "resultUrl": "https://www.wosol.net/en/",
+        "organicFaviconObserved": true,
+        "organicBusThumbnailObserved": false,
+        "uiLanguage": "Arabic",
+        "signedInPersonalizationPossible": true
+      },
+      {
+        "engine": "Bing",
+        "query": "وسل للنقل",
+        "queryLanguage": "ar",
+        "resultUrl": "https://www.wosol.net/",
+        "organicFaviconObserved": true,
+        "organicBusThumbnailObserved": false,
+        "uiLanguage": "ar-SA",
+        "locationDisplayed": "Jeddah, Saudi Arabia",
+        "publicSearchSignedIn": false
+      },
+      {
+        "engine": "Bing",
+        "query": "WOSOL Transportation",
+        "queryLanguage": "en",
+        "resultUrl": "https://www.wosol.net/en/",
+        "resultTitle": "WOSOL Transport in Saudi Arabia | Staff, Groups & Students",
+        "organicFaviconObserved": true,
+        "organicBusThumbnailObserved": false,
+        "uiLanguage": "ar-SA",
+        "locationDisplayed": "Jeddah, Saudi Arabia",
+        "publicSearchSignedIn": false
+      }
+    ],
+    "counts": {
+      "searches": 4,
+      "homepageResultsObserved": 4,
+      "faviconOnlyOrganicResults": 4,
+      "organicBusThumbnailsObserved": 0
+    },
+    "limits": [
+      "Query language differs; all four search interfaces were Arabic, not an English-interface test.",
+      "Google results were observed in a signed-in session and may be personalized; no personal account identity is retained.",
+      "The four observations do not establish image visibility for all queries, devices, locations or times.",
+      "Bing Webmaster Tools authenticated WOSOL access is distinct from signed-out public Bing search."
+    ],
+    "websiteModified": false,
+    "campaignsChanged": false,
+    "formsSent": false,
+    "indexingRequestsSent": false
+  },
+  "publicCurrentCheck": {
+    "generatedAtUtc": "2026-12-05T21:15:58.297525+00:00",
+    "readOnly": true,
+    "methods": [
+      "GET"
+    ],
+    "cacheBypassRequested": false,
+    "allPassed": true,
+    "checks": [
+      {
+        "url": "https://www.wosol.net/",
+        "checkedAtUtc": "2026-12-05T21:15:54.946089+00:00",
+        "status": 200,
+        "sha256": "cc1e364c5497fe6da602401b3aaf7a6bd25cb867a3b185bd996605255dea05d2",
+        "matchesPublishedPayload": true,
+        "metadata": {
+          "robots": "index,follow,max-image-preview:large",
+          "og:image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "og:image:width": "1280",
+          "og:image:height": "960",
+          "og:image:alt": "حافلة كينج لونج من أسطول وسل للنقل",
+          "twitter:image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "twitter:image:alt": "حافلة كينج لونج من أسطول وسل للنقل"
+        },
+        "canonical": [
+          "https://www.wosol.net/"
+        ],
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "contentUrl": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "width": 1280,
+          "height": 960,
+          "caption": "حافلة كينج لونج من أسطول وسل للنقل"
+        },
+        "localBusinessImage": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+        "noBlockingXRobotsTag": true,
+        "passed": true
+      },
+      {
+        "url": "https://www.wosol.net/en/",
+        "checkedAtUtc": "2026-12-05T21:15:56.811779+00:00",
+        "status": 200,
+        "sha256": "5192aa2c6a94b3ca8b313cc187d612125002bae14393462bce1d38285705c6d7",
+        "matchesPublishedPayload": true,
+        "metadata": {
+          "robots": "index,follow,max-image-preview:large",
+          "og:image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "og:image:width": "1280",
+          "og:image:height": "960",
+          "og:image:alt": "King Long coach from the WOSOL Transportation fleet",
+          "twitter:image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "twitter:image:alt": "King Long coach from the WOSOL Transportation fleet"
+        },
+        "canonical": [
+          "https://www.wosol.net/en/"
+        ],
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "contentUrl": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+          "width": 1280,
+          "height": 960,
+          "caption": "King Long coach from the WOSOL Transportation fleet"
+        },
+        "localBusinessImage": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+        "noBlockingXRobotsTag": true,
+        "passed": true
+      }
+    ]
+  },
+  "currentImageAltCheck": {
+    "checkedAtUtc": "2026-12-05T21:21:20.132Z",
+    "source": "Saved ordinary HTTPS GET snapshots public-current/index.html and public-current/en/index.html from 2026-12-05T21:15:54Z–21:15:58Z",
+    "networkRepeated": false,
+    "files": [
+      "public-current/index.html",
+      "public-current/en/index.html"
+    ],
+    "perLanguage": {
+      "totalImg": 20,
+      "missingAltAttribute": 0,
+      "nonemptyAlt": 19,
+      "emptyAlt": 1
+    },
+    "emptyAltImage": {
+      "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+      "class": "brand-mini-bus",
+      "alt": "",
+      "parentTag": "span",
+      "parentClass": "brand-bus-track",
+      "parentAriaHidden": "true",
+      "purpose": "Decorative animated bus in header; empty alt is intentional."
+    },
+    "selectedImage": {
+      "src": "/assets/fleet/actual/king-long-exterior.jpg",
+      "arAlt": "كينج لونج — الصورة الخارجية",
+      "enAlt": "King Long — Exterior"
+    },
+    "conclusion": "No current substantive homepage image lacks alt. Do not change decorative empty alt just to satisfy a generic Bing warning.",
+    "limits": [
+      "Bing reports a previous indexed snapshot; this local current-source check does not identify the exact old warning node unless Bing exposes it.",
+      "No new page fetch, form submission, indexing request or source change was performed."
+    ]
+  },
+  "conclusions": {
+    "bothHomepagesIndexedInGoogle": true,
+    "bothHomepagesIndexedInBing": true,
+    "googleCrawlsAfterImagePublication": 0,
+    "googleReadOfNewImageMetadataProven": false,
+    "observedBingIndexedHtmlContainsNewImageMetadata": false,
+    "serpQueriesObserved": 4,
+    "busThumbnailObservedForOrganicResultCount": 0,
+    "currentSubstantiveMissingAltIssueProven": false,
+    "newTechnicalRepairJustifiedByThisCheck": false
+  },
+  "supersededDraftLimit": "Earlier inability to access WOSOL Bing and observe SERPs was resolved using the in-app browser; no longer a current blocker.",
+  "boundaries": {
+    "websiteChanged": false,
+    "campaignsChanged": false,
+    "formsSent": false,
+    "indexingRequestsSent": false,
+    "sitemapsSubmitted": false,
+    "openseoReportsWritten": false,
+    "newSitemapReadChecked": false,
+    "githubWritePerformedByThisReferenceTask": false
+  },
+  "officialReferences": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/google-images",
+      "section": "Specify a preferred image with metadata",
+      "supports": "Image preview selection is automated; metadata can indicate a preferred image.",
+      "verifiedBy": "Primary agent in this task"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag#max-image-preview",
+      "section": "max-image-preview",
+      "supports": "large permits large image previews; it does not guarantee a particular search-result image.",
+      "verifiedBy": "Primary agent in this task"
+    }
+  ],
+  "sourceEvidenceSha256": {
+    "google-home-inspection-raw.json": "6a0bff81a78036728df39127864a25df64adbc373970a5de162bb89e5b0c017a",
+    "google-home-summary.json": "946c5276e7d3dea59f6e5d39d9b74ecba337012d2501ae82e10ba54ed9f9f9e6",
+    "public-current-check.json": "edd17e1c919e84b0f2f06f0a8ac20553579ff9e15a7038cb8c41aaeefc89f61d",
+    "current-image-alt-check.json": "20ce27f3b32578e96f666aa9f46f318e992686ff5c5f31ad592c2c179352c3b0",
+    "bing-home-evidence.json": "9c90bd9f934a26117473e2f18830a446f2ff02118b48d73ba1fecaf2fc251d88",
+    "serp-observations.json": "b693dbb21f02f26ed68b562a2aa2a6f29fa7701f7887d80fca5897d0355faef0"
+  }
+}
