@@ -1,0 +1,4830 @@
+{
+  "date": "2026-12-05",
+  "source": "Authenticated Bing Webmaster Tools stored Bing Index results; no Live URL tests",
+  "property": "https://www.wosol.net/",
+  "scope": {
+    "urls": 40,
+    "cities": 34,
+    "guides": 4,
+    "school": 2,
+    "indexed": 40,
+    "notWholeSitemap": true
+  },
+  "bingAccessResolved": true,
+  "bingRaw": {
+    "common": {
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing"
+    },
+    "columns": [
+      "path",
+      "discovered",
+      "lastCrawl",
+      "otherIssues",
+      "observedAt"
+    ],
+    "records": [
+      [
+        "/employee-transport-king-abdullah-economic-city",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:46",
+        [
+          "Meta Description too long or too short"
+        ],
+        "2026-12-05T19:44:43.550Z"
+      ],
+      [
+        "/en/employee-transport-king-abdullah-economic-city/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:47",
+        [
+          "Meta Description too long or too short"
+        ],
+        "2026-12-05T19:45:32.543Z"
+      ],
+      [
+        "/choosing-employee-transport-bus",
+        "03 Dec 2026",
+        "03 Dec 2026 at 07:46",
+        [],
+        "2026-12-05T19:45:57.771Z"
+      ],
+      [
+        "/en/choosing-employee-transport-bus/",
+        "03 Dec 2026",
+        "03 Dec 2026 at 07:46",
+        [
+          "Title too long"
+        ],
+        "2026-12-05T19:46:23.603Z"
+      ],
+      [
+        "/comparing-employee-transport-quotes",
+        "03 Dec 2026",
+        "03 Dec 2026 at 07:49",
+        [],
+        "2026-12-05T19:47:12.172Z"
+      ],
+      [
+        "/en/comparing-employee-transport-quotes/",
+        "03 Dec 2026",
+        "03 Dec 2026 at 07:50",
+        [
+          "Title too long"
+        ],
+        "2026-12-05T19:47:31.063Z"
+      ],
+      [
+        "/employee-transport-rabigh",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:49",
+        [],
+        "2026-12-05T19:47:45.784Z"
+      ],
+      [
+        "/en/employee-transport-rabigh/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:47:59.361Z"
+      ],
+      [
+        "/employee-transport-bisha",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:48:00.692Z"
+      ],
+      [
+        "/en/employee-transport-bisha/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:48:38.931Z"
+      ],
+      [
+        "/employee-transport-makkah",
+        "20 Oct 2026",
+        "30 Nov 2026 at 16:27",
+        [],
+        "2026-12-05T19:48:39.739Z"
+      ],
+      [
+        "/en/employee-transport-makkah/",
+        "21 Oct 2026",
+        "08 Nov 2026 at 03:48",
+        [],
+        "2026-12-05T19:48:40.545Z"
+      ],
+      [
+        "/en/employee-transport-madinah/",
+        "21 Oct 2026",
+        "21 Nov 2026 at 16:44",
+        [],
+        "2026-12-05T19:48:58.466Z"
+      ],
+      [
+        "/school-transport",
+        "05 Dec 2026",
+        "Today at 21:36",
+        [],
+        "2026-12-05T19:48:58.837Z"
+      ],
+      [
+        "/en/employee-transport-dammam/",
+        "21 Oct 2026",
+        "06 Nov 2026 at 04:05",
+        [],
+        "2026-12-05T19:49:22.095Z"
+      ],
+      [
+        "/en/school-transport/",
+        "05 Dec 2026",
+        "Today at 21:36",
+        [
+          "Meta Description too long or too short"
+        ],
+        "2026-12-05T19:49:22.535Z"
+      ],
+      [
+        "/employee-transport-dammam",
+        "20 Oct 2026",
+        "23 Nov 2026 at 19:49",
+        [],
+        "2026-12-05T19:49:22.944Z"
+      ],
+      [
+        "/employee-transport-madinah",
+        "20 Oct 2026",
+        "30 Nov 2026 at 06:52",
+        [
+          "Meta Description too long or too short"
+        ],
+        "2026-12-05T19:49:48.282Z"
+      ],
+      [
+        "/employee-transport-jeddah",
+        "17 Oct 2026",
+        "05 Nov 2026 at 11:48",
+        [],
+        "2026-12-05T19:49:48.706Z"
+      ],
+      [
+        "/en/employee-transport-jeddah/",
+        "19 Oct 2026",
+        "24 Nov 2026 at 09:25",
+        [],
+        "2026-12-05T19:49:49.126Z"
+      ],
+      [
+        "/employee-transport-riyadh",
+        "17 Oct 2026",
+        "09 Nov 2026 at 04:21",
+        [],
+        "2026-12-05T19:50:19.602Z"
+      ],
+      [
+        "/en/employee-transport-riyadh/",
+        "19 Oct 2026",
+        "01 Nov 2026 at 02:49",
+        [
+          "Meta Description too long or too short"
+        ],
+        "2026-12-05T19:50:19.997Z"
+      ],
+      [
+        "/employee-transport-alula",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:49",
+        [],
+        "2026-12-05T19:50:20.394Z"
+      ],
+      [
+        "/en/employee-transport-alula/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:50:39.445Z"
+      ],
+      [
+        "/employee-transport-al-baha",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:50:39.841Z"
+      ],
+      [
+        "/en/employee-transport-al-baha/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:47",
+        [],
+        "2026-12-05T19:50:40.220Z"
+      ],
+      [
+        "/en/employee-transport-al-khobar/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:51:09.988Z"
+      ],
+      [
+        "/employee-transport-al-qassim",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:51:10.408Z"
+      ],
+      [
+        "/employee-transport-al-khobar",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:47",
+        [],
+        "2026-12-05T19:51:34.164Z"
+      ],
+      [
+        "/en/employee-transport-al-qassim/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:51:34.528Z"
+      ],
+      [
+        "/employee-transport-amaala",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:46",
+        [],
+        "2026-12-05T19:52:09.497Z"
+      ],
+      [
+        "/employee-transport-buraydah",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:52:09.875Z"
+      ],
+      [
+        "/en/employee-transport-amaala/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:46",
+        [],
+        "2026-12-05T19:52:33.136Z"
+      ],
+      [
+        "/employee-transport-neom",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:47",
+        [],
+        "2026-12-05T19:52:33.503Z"
+      ],
+      [
+        "/employee-transport-tabuk",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:49",
+        [],
+        "2026-12-05T19:53:27.125Z"
+      ],
+      [
+        "/en/employee-transport-neom/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:53:27.495Z"
+      ],
+      [
+        "/en/employee-transport-buraydah/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:49",
+        [],
+        "2026-12-05T19:53:27.867Z"
+      ],
+      [
+        "/en/employee-transport-tabuk/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:54:06.755Z"
+      ],
+      [
+        "/en/employee-transport-umluj/",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:47",
+        [],
+        "2026-12-05T19:54:07.194Z"
+      ],
+      [
+        "/employee-transport-umluj",
+        "28 Nov 2026",
+        "28 Nov 2026 at 17:48",
+        [],
+        "2026-12-05T19:55:00.848Z"
+      ]
+    ],
+    "complete": true,
+    "date": "2026-12-05",
+    "source": "Authenticated Bing Webmaster Tools, Bing Index tab, DOM-derived observations",
+    "timezoneNote": "Bing displayed crawl times without an explicit timezone; raw strings preserved. Today means 2026-12-05. Observation timestamps are UTC.",
+    "siteProperty": "https://www.wosol.net/",
+    "noWebsiteChanges": true,
+    "noCampaignChanges": true,
+    "noFormsSent": true,
+    "noIndexingRequests": true,
+    "noLiveURLTests": true,
+    "sitemap": {
+      "primary": {
+        "url": "https://www.wosol.net/sitemap.xml",
+        "lastSubmitted": "11/28/2026",
+        "lastCrawl": "12/4/2026",
+        "status": "Success",
+        "discovered": 70
+      },
+      "legacy": {
+        "url": "https://wosol.net/sitemap_index.xml",
+        "lastSubmitted": "1/11/2018",
+        "lastCrawl": "12/7/2018",
+        "status": "Success",
+        "discovered": 9
+      },
+      "total": 79,
+      "errors": 0,
+      "warnings": 0,
+      "livePublishedCount": 72
+    },
+    "indexedHtmlRead": {
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "result": "Indexed-page HTML dialog remained empty; exact indexed description not retrieved."
+    },
+    "transientInspectionErrors": [
+      {
+        "path": "comparing-employee-transport-quotes",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "en/employee-transport-bisha/",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "en/employee-transport-dammam/",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "employee-transport-al-khobar",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "employee-transport-buraydah",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "en/employee-transport-buraydah/ (two failures)",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      },
+      {
+        "path": "employee-transport-umluj (two failures)",
+        "result": "Resolved by repeating read-only inspection; not indexing submission"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "path": "/employee-transport-king-abdullah-economic-city",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:46",
+      "otherIssues": [
+        "Meta Description too long or too short"
+      ],
+      "observedAt": "2026-12-05T19:44:43.550Z",
+      "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+      "language": "ar",
+      "slug": "employee-transport-king-abdullah-economic-city",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:46",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-king-abdullah-economic-city/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:47",
+      "otherIssues": [
+        "Meta Description too long or too short"
+      ],
+      "observedAt": "2026-12-05T19:45:32.543Z",
+      "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+      "language": "en",
+      "slug": "employee-transport-king-abdullah-economic-city",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:47",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/choosing-employee-transport-bus",
+      "discovered": "03 Dec 2026",
+      "lastCrawl": "03 Dec 2026 at 07:46",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:45:57.771Z",
+      "url": "https://www.wosol.net/choosing-employee-transport-bus",
+      "language": "ar",
+      "slug": "choosing-employee-transport-bus",
+      "family": "guides",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/en/choosing-employee-transport-bus/",
+      "discovered": "03 Dec 2026",
+      "lastCrawl": "03 Dec 2026 at 07:46",
+      "otherIssues": [
+        "Title too long"
+      ],
+      "observedAt": "2026-12-05T19:46:23.603Z",
+      "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+      "language": "en",
+      "slug": "choosing-employee-transport-bus",
+      "family": "guides",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/comparing-employee-transport-quotes",
+      "discovered": "03 Dec 2026",
+      "lastCrawl": "03 Dec 2026 at 07:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:47:12.172Z",
+      "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+      "language": "ar",
+      "slug": "comparing-employee-transport-quotes",
+      "family": "guides",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/en/comparing-employee-transport-quotes/",
+      "discovered": "03 Dec 2026",
+      "lastCrawl": "03 Dec 2026 at 07:50",
+      "otherIssues": [
+        "Title too long"
+      ],
+      "observedAt": "2026-12-05T19:47:31.063Z",
+      "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+      "language": "en",
+      "slug": "comparing-employee-transport-quotes",
+      "family": "guides",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/employee-transport-rabigh",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:47:45.784Z",
+      "url": "https://www.wosol.net/employee-transport-rabigh",
+      "language": "ar",
+      "slug": "employee-transport-rabigh",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-rabigh/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:47:59.361Z",
+      "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+      "language": "en",
+      "slug": "employee-transport-rabigh",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-bisha",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:00.692Z",
+      "url": "https://www.wosol.net/employee-transport-bisha",
+      "language": "ar",
+      "slug": "employee-transport-bisha",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-bisha/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:38.931Z",
+      "url": "https://www.wosol.net/en/employee-transport-bisha/",
+      "language": "en",
+      "slug": "employee-transport-bisha",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-makkah",
+      "discovered": "20 Oct 2026",
+      "lastCrawl": "30 Nov 2026 at 16:27",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:39.739Z",
+      "url": "https://www.wosol.net/employee-transport-makkah",
+      "language": "ar",
+      "slug": "employee-transport-makkah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "10 Nov 2026 11:38",
+      "crawlChangedSinceDec2": true
+    },
+    {
+      "path": "/en/employee-transport-makkah/",
+      "discovered": "21 Oct 2026",
+      "lastCrawl": "08 Nov 2026 at 03:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:40.545Z",
+      "url": "https://www.wosol.net/en/employee-transport-makkah/",
+      "language": "en",
+      "slug": "employee-transport-makkah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "08 Nov 2026 03:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-madinah/",
+      "discovered": "21 Oct 2026",
+      "lastCrawl": "21 Nov 2026 at 16:44",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:58.466Z",
+      "url": "https://www.wosol.net/en/employee-transport-madinah/",
+      "language": "en",
+      "slug": "employee-transport-madinah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "21 Nov 2026 16:44",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/school-transport",
+      "discovered": "05 Dec 2026",
+      "lastCrawl": "Today at 21:36",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:48:58.837Z",
+      "url": "https://www.wosol.net/school-transport",
+      "language": "ar",
+      "slug": "school-transport",
+      "family": "school",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/en/employee-transport-dammam/",
+      "discovered": "21 Oct 2026",
+      "lastCrawl": "06 Nov 2026 at 04:05",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:49:22.095Z",
+      "url": "https://www.wosol.net/en/employee-transport-dammam/",
+      "language": "en",
+      "slug": "employee-transport-dammam",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "06 Nov 2026 04:05",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/school-transport/",
+      "discovered": "05 Dec 2026",
+      "lastCrawl": "Today at 21:36",
+      "otherIssues": [
+        "Meta Description too long or too short"
+      ],
+      "observedAt": "2026-12-05T19:49:22.535Z",
+      "url": "https://www.wosol.net/en/school-transport/",
+      "language": "en",
+      "slug": "school-transport",
+      "family": "school",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": null,
+      "crawlChangedSinceDec2": null
+    },
+    {
+      "path": "/employee-transport-dammam",
+      "discovered": "20 Oct 2026",
+      "lastCrawl": "23 Nov 2026 at 19:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:49:22.944Z",
+      "url": "https://www.wosol.net/employee-transport-dammam",
+      "language": "ar",
+      "slug": "employee-transport-dammam",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "23 Nov 2026 19:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-madinah",
+      "discovered": "20 Oct 2026",
+      "lastCrawl": "30 Nov 2026 at 06:52",
+      "otherIssues": [
+        "Meta Description too long or too short"
+      ],
+      "observedAt": "2026-12-05T19:49:48.282Z",
+      "url": "https://www.wosol.net/employee-transport-madinah",
+      "language": "ar",
+      "slug": "employee-transport-madinah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "30 Nov 2026 06:52",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-jeddah",
+      "discovered": "17 Oct 2026",
+      "lastCrawl": "05 Nov 2026 at 11:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:49:48.706Z",
+      "url": "https://www.wosol.net/employee-transport-jeddah",
+      "language": "ar",
+      "slug": "employee-transport-jeddah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "05 Nov 2026 11:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-jeddah/",
+      "discovered": "19 Oct 2026",
+      "lastCrawl": "24 Nov 2026 at 09:25",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:49:49.126Z",
+      "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+      "language": "en",
+      "slug": "employee-transport-jeddah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "24 Nov 2026 09:25",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-riyadh",
+      "discovered": "17 Oct 2026",
+      "lastCrawl": "09 Nov 2026 at 04:21",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:50:19.602Z",
+      "url": "https://www.wosol.net/employee-transport-riyadh",
+      "language": "ar",
+      "slug": "employee-transport-riyadh",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "09 Nov 2026 04:21",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-riyadh/",
+      "discovered": "19 Oct 2026",
+      "lastCrawl": "01 Nov 2026 at 02:49",
+      "otherIssues": [
+        "Meta Description too long or too short"
+      ],
+      "observedAt": "2026-12-05T19:50:19.997Z",
+      "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "language": "en",
+      "slug": "employee-transport-riyadh",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "01 Nov 2026 02:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-alula",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:50:20.394Z",
+      "url": "https://www.wosol.net/employee-transport-alula",
+      "language": "ar",
+      "slug": "employee-transport-alula",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-alula/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:50:39.445Z",
+      "url": "https://www.wosol.net/en/employee-transport-alula/",
+      "language": "en",
+      "slug": "employee-transport-alula",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-al-baha",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:50:39.841Z",
+      "url": "https://www.wosol.net/employee-transport-al-baha",
+      "language": "ar",
+      "slug": "employee-transport-al-baha",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-al-baha/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:47",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:50:40.220Z",
+      "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+      "language": "en",
+      "slug": "employee-transport-al-baha",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:47",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-al-khobar/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:51:09.988Z",
+      "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+      "language": "en",
+      "slug": "employee-transport-al-khobar",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-al-qassim",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:51:10.408Z",
+      "url": "https://www.wosol.net/employee-transport-al-qassim",
+      "language": "ar",
+      "slug": "employee-transport-al-qassim",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-al-khobar",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:47",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:51:34.164Z",
+      "url": "https://www.wosol.net/employee-transport-al-khobar",
+      "language": "ar",
+      "slug": "employee-transport-al-khobar",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:47",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-al-qassim/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:51:34.528Z",
+      "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+      "language": "en",
+      "slug": "employee-transport-al-qassim",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-amaala",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:46",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:52:09.497Z",
+      "url": "https://www.wosol.net/employee-transport-amaala",
+      "language": "ar",
+      "slug": "employee-transport-amaala",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:46",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-buraydah",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:52:09.875Z",
+      "url": "https://www.wosol.net/employee-transport-buraydah",
+      "language": "ar",
+      "slug": "employee-transport-buraydah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-amaala/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:46",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:52:33.136Z",
+      "url": "https://www.wosol.net/en/employee-transport-amaala/",
+      "language": "en",
+      "slug": "employee-transport-amaala",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:46",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-neom",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:47",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:52:33.503Z",
+      "url": "https://www.wosol.net/employee-transport-neom",
+      "language": "ar",
+      "slug": "employee-transport-neom",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:47",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-tabuk",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:53:27.125Z",
+      "url": "https://www.wosol.net/employee-transport-tabuk",
+      "language": "ar",
+      "slug": "employee-transport-tabuk",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-neom/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:53:27.495Z",
+      "url": "https://www.wosol.net/en/employee-transport-neom/",
+      "language": "en",
+      "slug": "employee-transport-neom",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-buraydah/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:49",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:53:27.867Z",
+      "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+      "language": "en",
+      "slug": "employee-transport-buraydah",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:49",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-tabuk/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:54:06.755Z",
+      "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+      "language": "en",
+      "slug": "employee-transport-tabuk",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/en/employee-transport-umluj/",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:47",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:54:07.194Z",
+      "url": "https://www.wosol.net/en/employee-transport-umluj/",
+      "language": "en",
+      "slug": "employee-transport-umluj",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:47",
+      "crawlChangedSinceDec2": false
+    },
+    {
+      "path": "/employee-transport-umluj",
+      "discovered": "28 Nov 2026",
+      "lastCrawl": "28 Nov 2026 at 17:48",
+      "otherIssues": [],
+      "observedAt": "2026-12-05T19:55:00.848Z",
+      "url": "https://www.wosol.net/employee-transport-umluj",
+      "language": "ar",
+      "slug": "employee-transport-umluj",
+      "family": "cities",
+      "status": "Indexed successfully",
+      "crawlAllowed": "Yes",
+      "fetch": "Successful",
+      "indexAllowed": "Yes",
+      "canonical": "- -",
+      "commonIssue": "Alt attribute for images is missing",
+      "crawlTimezone": "Not stated by Bing; not converted",
+      "previousCrawlDisplayed": "28 Nov 2026 17:48",
+      "crawlChangedSinceDec2": false
+    }
+  ],
+  "cityComparisonBaseline": {
+    "date": "2026-12-02",
+    "source": "docs/audits/2026-12-02-city-rental-indexing-evidence.json",
+    "rows": [
+      {
+        "url": "https://www.wosol.net/employee-transport-al-baha",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:47",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-al-khobar",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:47",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-al-qassim",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-alula",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-alula/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-amaala",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:46",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-amaala/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:46",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-bisha",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-bisha/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-buraydah",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-dammam",
+        "indexed": true,
+        "lastCrawlDisplayed": "23 Nov 2026 19:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-dammam/",
+        "indexed": true,
+        "lastCrawlDisplayed": "06 Nov 2026 04:05",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-jeddah",
+        "indexed": true,
+        "lastCrawlDisplayed": "05 Nov 2026 11:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+        "indexed": true,
+        "lastCrawlDisplayed": "24 Nov 2026 09:25",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:46",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": true
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:47",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": true
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "indexed": true,
+        "lastCrawlDisplayed": "30 Nov 2026 06:52",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": true
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-madinah/",
+        "indexed": true,
+        "lastCrawlDisplayed": "21 Nov 2026 16:44",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-makkah",
+        "indexed": true,
+        "lastCrawlDisplayed": "10 Nov 2026 11:38",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-makkah/",
+        "indexed": true,
+        "lastCrawlDisplayed": "08 Nov 2026 03:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-neom",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:47",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-neom/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-riyadh",
+        "indexed": true,
+        "lastCrawlDisplayed": "09 Nov 2026 04:21",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "indexed": true,
+        "lastCrawlDisplayed": "01 Nov 2026 02:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": true
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-tabuk",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:49",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/employee-transport-umluj",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:48",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      },
+      {
+        "url": "https://www.wosol.net/en/employee-transport-umluj/",
+        "indexed": true,
+        "lastCrawlDisplayed": "28 Nov 2026 17:47",
+        "timezone": "not stated in UI; not converted",
+        "crawlAllowed": true,
+        "fetchSuccessful": true,
+        "indexingAllowed": true,
+        "altWarning": true,
+        "descriptionWarning": false
+      }
+    ]
+  },
+  "cityComparison": {
+    "compared": 34,
+    "changed": 1,
+    "unchanged": 33,
+    "changedURLs": [
+      "https://www.wosol.net/employee-transport-makkah"
+    ]
+  },
+  "publicCurrentChecks": {
+    "generatedAtUtc": "2026-12-05T19:54:01.067266+00:00",
+    "readOnly": true,
+    "networkMethods": [
+      "GET"
+    ],
+    "formsSent": false,
+    "indexingRequestsSent": false,
+    "sourceFilesModified": false,
+    "requestCacheBypassUsed": false,
+    "checks": [
+      {
+        "key": "kaec_ar",
+        "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+        "checkedAtUtc": "2026-12-05T19:49:28.787043+00:00",
+        "candidateFile": "employee-transport-king-abdullah-economic-city.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:30 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "25659",
+          "last-modified": "Sat, 05 Dec 2026 17:49:43 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.592",
+          "accept-ranges": "bytes",
+          "x-trace-id": "6e6448927e19ce4183482e5ca3cfc9fa",
+          "x-span-id": "52dee38dcec1cd89",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "f566b271ae5d384dfcabb2125b2462bcd99eeaa2d264ed482343e949653d4e2c",
+        "candidateSha256": "f566b271ae5d384dfcabb2125b2462bcd99eeaa2d264ed482343e949653d4e2c",
+        "matchesCandidate": true,
+        "title": "باصات نقل موظفين في مدينة الملك عبدالله الاقتصادية للشركات | وسل",
+        "titleCharacters": 64,
+        "description": "باصات نقل موظفين في مدينة الملك عبدالله الاقتصادية بين السكن والعمل، بعقود شهرية وسنوية ومسارات تناسب الورديات. اطلب عرض سعر حسب احتياج منشأتك.",
+        "descriptionCharacters": 143,
+        "canonical": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "kaec_en",
+        "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+        "checkedAtUtc": "2026-12-05T19:49:30.013570+00:00",
+        "candidateFile": "en/employee-transport-king-abdullah-economic-city/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:30 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "23243",
+          "last-modified": "Sat, 05 Dec 2026 17:48:31 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.628",
+          "accept-ranges": "bytes",
+          "x-trace-id": "92b319bf783ea886dd4d98ba8507167a",
+          "x-span-id": "8d1cd146258e57c3",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "7434984ad2f56e170152979318c5bdda77674ef3257153d09de62b0aae06b04c",
+        "candidateSha256": "7434984ad2f56e170152979318c5bdda77674ef3257153d09de62b0aae06b04c",
+        "matchesCandidate": true,
+        "title": "Employee Shuttle & Bus Transport in King Abdullah Economic City (KAEC) | WOSOL",
+        "titleCharacters": 78,
+        "description": "Employee buses in King Abdullah Economic City (KAEC), from accommodation to work. Monthly or annual contracts and shift-based routes. Request a tailored quote.",
+        "descriptionCharacters": 159,
+        "canonical": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "choosing_ar",
+        "url": "https://www.wosol.net/choosing-employee-transport-bus",
+        "checkedAtUtc": "2026-12-05T19:49:30.751511+00:00",
+        "candidateFile": "choosing-employee-transport-bus.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/choosing-employee-transport-bus",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:31 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "28871",
+          "last-modified": "Sat, 05 Dec 2026 17:49:36 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.562",
+          "accept-ranges": "bytes",
+          "x-trace-id": "72f6f5219ea4e784f94010ef17b4fa77",
+          "x-span-id": "bfd1a9d8d144d708",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "6c03d186edb5eea85a6fc3ceddbe733a1772ef6ddfb2e820d1e2916233b05a5a",
+        "candidateSha256": "6c03d186edb5eea85a6fc3ceddbe733a1772ef6ddfb2e820d1e2916233b05a5a",
+        "matchesCandidate": true,
+        "title": "كيف تختار حافلة نقل الموظفين حسب العدد والمسار والورديات؟ | وسل",
+        "titleCharacters": 63,
+        "description": "دليل اختيار حافلة نقل الموظفين بحسب عدد الركاب والورديات ومواقع السكن والعمل والأمتعة، مع توضيح فئات حافلات وسل.",
+        "descriptionCharacters": 112,
+        "canonical": "https://www.wosol.net/choosing-employee-transport-bus",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "choosing_en",
+        "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "checkedAtUtc": "2026-12-05T19:49:31.443881+00:00",
+        "candidateFile": "en/choosing-employee-transport-bus/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:32 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26898",
+          "last-modified": "Sat, 05 Dec 2026 17:48:01 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.556",
+          "accept-ranges": "bytes",
+          "x-trace-id": "87d3a375ee60bff42af1e12a7d6aea0a",
+          "x-span-id": "c208fc529e8c0d69",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "bf03c2768b7d3a4c6487de0bf8f58361736ca7733f00176a8372dbb01b5904f7",
+        "candidateSha256": "bf03c2768b7d3a4c6487de0bf8f58361736ca7733f00176a8372dbb01b5904f7",
+        "matchesCandidate": true,
+        "title": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts | WOSOL",
+        "titleCharacters": 72,
+        "description": "Choose employee transport vehicles by passenger numbers, shift times, routes and luggage requirements. Explore WOSOL’s bus categories.",
+        "descriptionCharacters": 134,
+        "canonical": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "comparing_ar",
+        "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+        "checkedAtUtc": "2026-12-05T19:49:32.122763+00:00",
+        "candidateFile": "comparing-employee-transport-quotes.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:32 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "28200",
+          "last-modified": "Sat, 05 Dec 2026 17:49:37 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.555",
+          "accept-ranges": "bytes",
+          "x-trace-id": "8adfce2ffb864897dbaa62e87efc8ca0",
+          "x-span-id": "ddf737c4645f46ea",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "459969eade3f0f455c1260d68817dc60f0060bc4b1ebcd9818098a1afb4428ad",
+        "candidateSha256": "459969eade3f0f455c1260d68817dc60f0060bc4b1ebcd9818098a1afb4428ad",
+        "matchesCandidate": true,
+        "title": "كيف تقارن عروض أسعار نقل الموظفين وما يشمله العقد؟ | وسل",
+        "titleCharacters": 56,
+        "description": "قارن عروض نقل الموظفين على أساس المسارات وساعات التشغيل والمركبات والخدمات المشمولة والانتظار والتقارير وشروط التعاقد.",
+        "descriptionCharacters": 118,
+        "canonical": "https://www.wosol.net/comparing-employee-transport-quotes",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "comparing_en",
+        "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "checkedAtUtc": "2026-12-05T19:49:32.910907+00:00",
+        "candidateFile": "en/comparing-employee-transport-quotes/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:33 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26425",
+          "last-modified": "Sat, 05 Dec 2026 17:48:03 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.562",
+          "accept-ranges": "bytes",
+          "x-trace-id": "f1d1999ecc6d7291e05aaf355dc25211",
+          "x-span-id": "c6331fb7866b87bf",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "a9bfe39660f22844cbaf3a805b942e11acf8b904e988628fcf3eb80513e5e561",
+        "candidateSha256": "a9bfe39660f22844cbaf3a805b942e11acf8b904e988628fcf3eb80513e5e561",
+        "matchesCandidate": true,
+        "title": "How to Compare Employee Transport Quotes and Contract Inclusions | WOSOL",
+        "titleCharacters": 72,
+        "description": "Compare employee transport quotes by routes, operating hours, vehicles, included services, waiting time, reporting and contract terms.",
+        "descriptionCharacters": 134,
+        "canonical": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "home_ar",
+        "url": "https://www.wosol.net/",
+        "checkedAtUtc": "2026-12-05T19:49:33.636135+00:00",
+        "candidateFile": "index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:34 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "204366",
+          "last-modified": "Sat, 05 Dec 2026 17:50:04 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.835",
+          "accept-ranges": "bytes",
+          "x-trace-id": "ad15f48a98d246ea7087654268e26165",
+          "x-span-id": "d5a4a87feb6a1c29",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "4aed9fb889e8796523764b5304338076c587dcdbf3d6da5a7d208f6387b7d762",
+        "candidateSha256": "4aed9fb889e8796523764b5304338076c587dcdbf3d6da5a7d208f6387b7d762",
+        "matchesCandidate": true,
+        "title": "وسل للنقل | نقل الموظفين والطالبات وتأجير الحافلات",
+        "titleCharacters": 50,
+        "description": "حلول نقل للموظفين والجهات، ونقل طالبات جامعة الملك عبدالعزيز بجدة، وتأجير حافلات مع سائق. خطط تشغيل وتغطية تُراجع حسب احتياجك.",
+        "descriptionCharacters": 126,
+        "canonical": "https://www.wosol.net/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/hero-approved-20261125.webp",
+            "altPresent": true,
+            "alt": "وٌسُل للنقل — مركبات النقل أمام أفق الرياض",
+            "class": "signature-hero__art",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1179",
+            "height": "1334",
+            "ancestors": [
+              {
+                "tag": "html"
+              },
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "signature-hero",
+                "id": "home"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/yaris-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "تويوتا يارس — اللون الأبيض",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1200",
+            "height": "631",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-cars",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/rav4-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "تويوتا راف فور — اللون الأبيض",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "731",
+            "height": "411",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-cars",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-1-1040.webp",
+            "altPresent": true,
+            "alt": "تويوتا هايس من وٌسُل للنقل",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-1",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars fleet-small-buses"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/staria-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "هيونداي ستاريا بيضاء بشعار وٌسُل",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1000",
+            "height": "507",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-1",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars fleet-small-buses"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-4-1040.webp",
+            "altPresent": true,
+            "alt": "الحافلات المتوسطة من وٌسُل للنقل",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "premium-section fleet-explorer",
+                "id": "fleet"
+              },
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-4",
+                "role": "tabpanel"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-7-1040.webp",
+            "altPresent": true,
+            "alt": "الحافلات الكبيرة من وٌسُل للنقل",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1537",
+            "height": "1023",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "premium-section fleet-explorer",
+                "id": "fleet"
+              },
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-7",
+                "role": "tabpanel"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/staria-exterior.jpg",
+            "altPresent": true,
+            "alt": "هيونداي ستاريا — الصورة الخارجية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1448",
+            "height": "1086",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/staria-exterior.jpg",
+                "aria-label": "الصورة الخارجية — هيونداي ستاريا"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/staria-interior.jpg",
+            "altPresent": true,
+            "alt": "هيونداي ستاريا — الصورة الداخلية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1448",
+            "height": "1086",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/staria-interior.jpg",
+                "aria-label": "الصورة الداخلية — هيونداي ستاريا"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/hiace-exterior.jpg",
+            "altPresent": true,
+            "alt": "تويوتا هايس وما يعادلها — الصورة الخارجية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/hiace-exterior.jpg",
+                "aria-label": "الصورة الخارجية — تويوتا هايس وما يعادلها"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/hiace-interior.jpg",
+            "altPresent": true,
+            "alt": "تويوتا هايس وما يعادلها — الصورة الداخلية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/hiace-interior.jpg",
+                "aria-label": "الصورة الداخلية — تويوتا هايس وما يعادلها"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/coaster-exterior.jpg",
+            "altPresent": true,
+            "alt": "تويوتا كوستر وما يعادلها — الصورة الخارجية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/coaster-exterior.jpg",
+                "aria-label": "الصورة الخارجية — تويوتا كوستر وما يعادلها"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/coaster-interior.jpg",
+            "altPresent": true,
+            "alt": "تويوتا كوستر وما يعادلها — الصورة الداخلية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/coaster-interior.jpg",
+                "aria-label": "الصورة الداخلية — تويوتا كوستر وما يعادلها"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/king-long-exterior.jpg",
+            "altPresent": true,
+            "alt": "كينج لونج — الصورة الخارجية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "960",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/king-long-exterior.jpg",
+                "aria-label": "الصورة الخارجية — كينج لونج"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/king-long-interior.jpg",
+            "altPresent": true,
+            "alt": "كينج لونج — الصورة الداخلية",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "960",
+            "height": "1280",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/king-long-interior.jpg",
+                "aria-label": "الصورة الداخلية — كينج لونج"
+              }
+            ]
+          },
+          {
+            "src": "/assets/news/rehlat-agreement-20261205.jpg",
+            "altPresent": true,
+            "alt": "ممثلو وسل وشركة رحلات ومنافع للسياحة يحملون اتفاقية التعاون.",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "854",
+            "ancestors": [
+              {
+                "tag": "section",
+                "class": "news-teaser wosol-news-cards",
+                "id": "wosol-news"
+              },
+              {
+                "tag": "div",
+                "class": "wosol-news-cards__grid"
+              },
+              {
+                "tag": "article",
+                "class": "wosol-news-card"
+              },
+              {
+                "tag": "a",
+                "class": "wosol-news-photo",
+                "href": "/assets/news/rehlat-agreement-20261205.jpg",
+                "aria-label": "عرض الصورة بحجم أكبر — تفتح في علامة تبويب جديدة"
+              }
+            ]
+          },
+          {
+            "src": "/assets/news/hadiyah-agreement-20261205.jpg",
+            "altPresent": true,
+            "alt": "لقاء ممثلي وسل وشركة هدية الخير الاستثمارية بمناسبة توقيع اتفاقية التعاون.",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1600",
+            "height": "900",
+            "ancestors": [
+              {
+                "tag": "section",
+                "class": "news-teaser wosol-news-cards",
+                "id": "wosol-news"
+              },
+              {
+                "tag": "div",
+                "class": "wosol-news-cards__grid"
+              },
+              {
+                "tag": "article",
+                "class": "wosol-news-card"
+              },
+              {
+                "tag": "a",
+                "class": "wosol-news-photo",
+                "href": "/assets/news/hadiyah-agreement-20261205.jpg",
+                "aria-label": "عرض الصورة بحجم أكبر — تفتح في علامة تبويب جديدة"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 20,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 19
+      },
+      {
+        "key": "home_en",
+        "url": "https://www.wosol.net/en/",
+        "checkedAtUtc": "2026-12-05T19:49:34.916527+00:00",
+        "candidateFile": "en/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:35 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "195396",
+          "last-modified": "Sat, 05 Dec 2026 17:49:20 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.874",
+          "accept-ranges": "bytes",
+          "x-trace-id": "5d809f9f20dbc0f5a6d3dd8e46e921d1",
+          "x-span-id": "705426b509537c26",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "c77326522db9aad4622122fbc0e9807cb446cedf07dd0023cd3b1ce16b8d9e70",
+        "candidateSha256": "c77326522db9aad4622122fbc0e9807cb446cedf07dd0023cd3b1ce16b8d9e70",
+        "matchesCandidate": true,
+        "title": "WOSOL | Employee Transport, Student Transport & Bus Hire",
+        "titleCharacters": 56,
+        "description": "Employee and corporate transport, female student transport to King Abdulaziz University in Jeddah, and buses with drivers. Request a plan tailored to your needs.",
+        "descriptionCharacters": 161,
+        "canonical": "https://www.wosol.net/en/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/hero-approved-20261125.webp",
+            "altPresent": true,
+            "alt": "WOSOL transport vehicles against the Riyadh skyline",
+            "class": "signature-hero__art",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1179",
+            "height": "1334",
+            "ancestors": [
+              {
+                "tag": "html"
+              },
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "signature-hero",
+                "id": "home"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/yaris-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "Toyota Yaris — white",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1200",
+            "height": "631",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-cars",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/rav4-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "Toyota RAV4 — white",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "731",
+            "height": "411",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-cars",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-1-1040.webp",
+            "altPresent": true,
+            "alt": "WOSOL Toyota Hiace",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-1",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars fleet-small-buses"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/cars/staria-branded.webp?v=2",
+            "altPresent": true,
+            "alt": "White Hyundai Staria with WOSOL branding",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1000",
+            "height": "507",
+            "ancestors": [
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-1",
+                "role": "tabpanel"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-cars fleet-small-buses"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-4-1040.webp",
+            "altPresent": true,
+            "alt": "Mid-size buses from WOSOL",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "premium-section fleet-explorer",
+                "id": "fleet"
+              },
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-4",
+                "role": "tabpanel"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-7-1040.webp",
+            "altPresent": true,
+            "alt": "Large buses from WOSOL",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1537",
+            "height": "1023",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "premium-section fleet-explorer",
+                "id": "fleet"
+              },
+              {
+                "tag": "div",
+                "class": "container"
+              },
+              {
+                "tag": "div",
+                "class": "fleet-panel",
+                "id": "fleet-panel-7",
+                "role": "tabpanel"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/staria-exterior.jpg",
+            "altPresent": true,
+            "alt": "Hyundai Staria — Exterior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1448",
+            "height": "1086",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/staria-exterior.jpg",
+                "aria-label": "Exterior — Hyundai Staria"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/staria-interior.jpg",
+            "altPresent": true,
+            "alt": "Hyundai Staria — Interior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1448",
+            "height": "1086",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/staria-interior.jpg",
+                "aria-label": "Interior — Hyundai Staria"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/hiace-exterior.jpg",
+            "altPresent": true,
+            "alt": "Toyota Hiace or equivalent — Exterior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/hiace-exterior.jpg",
+                "aria-label": "Exterior — Toyota Hiace or equivalent"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/hiace-interior.jpg",
+            "altPresent": true,
+            "alt": "Toyota Hiace or equivalent — Interior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/hiace-interior.jpg",
+                "aria-label": "Interior — Toyota Hiace or equivalent"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/coaster-exterior.jpg",
+            "altPresent": true,
+            "alt": "Toyota Coaster or equivalent — Exterior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/coaster-exterior.jpg",
+                "aria-label": "Exterior — Toyota Coaster or equivalent"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/coaster-interior.jpg",
+            "altPresent": true,
+            "alt": "Toyota Coaster or equivalent — Interior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "852",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/coaster-interior.jpg",
+                "aria-label": "Interior — Toyota Coaster or equivalent"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/king-long-exterior.jpg",
+            "altPresent": true,
+            "alt": "King Long — Exterior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "960",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/king-long-exterior.jpg",
+                "aria-label": "Exterior — King Long"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/actual/king-long-interior.jpg",
+            "altPresent": true,
+            "alt": "King Long — Interior",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "960",
+            "height": "1280",
+            "ancestors": [
+              {
+                "tag": "article",
+                "class": "real-fleet-card"
+              },
+              {
+                "tag": "div",
+                "class": "real-fleet-images"
+              },
+              {
+                "tag": "figure"
+              },
+              {
+                "tag": "a",
+                "href": "/assets/fleet/actual/king-long-interior.jpg",
+                "aria-label": "Interior — King Long"
+              }
+            ]
+          },
+          {
+            "src": "/assets/news/rehlat-agreement-20261205.jpg",
+            "altPresent": true,
+            "alt": "Representatives of WOSOL and Rehlat W Manafe Tourism holding the cooperation agreement.",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1280",
+            "height": "854",
+            "ancestors": [
+              {
+                "tag": "section",
+                "class": "news-teaser wosol-news-cards",
+                "id": "wosol-news"
+              },
+              {
+                "tag": "div",
+                "class": "wosol-news-cards__grid"
+              },
+              {
+                "tag": "article",
+                "class": "wosol-news-card"
+              },
+              {
+                "tag": "a",
+                "class": "wosol-news-photo",
+                "href": "/assets/news/rehlat-agreement-20261205.jpg",
+                "aria-label": "View full-size photo — Opens in a new tab"
+              }
+            ]
+          },
+          {
+            "src": "/assets/news/hadiyah-agreement-20261205.jpg",
+            "altPresent": true,
+            "alt": "Representatives of WOSOL and Hadiyah Alkhair Investment Company at the cooperation agreement event.",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "1600",
+            "height": "900",
+            "ancestors": [
+              {
+                "tag": "section",
+                "class": "news-teaser wosol-news-cards",
+                "id": "wosol-news"
+              },
+              {
+                "tag": "div",
+                "class": "wosol-news-cards__grid"
+              },
+              {
+                "tag": "article",
+                "class": "wosol-news-card"
+              },
+              {
+                "tag": "a",
+                "class": "wosol-news-photo",
+                "href": "/assets/news/hadiyah-agreement-20261205.jpg",
+                "aria-label": "View full-size photo — Opens in a new tab"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 20,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 19
+      },
+      {
+        "key": "sitemap",
+        "url": "https://www.wosol.net/sitemap.xml",
+        "checkedAtUtc": "2026-12-05T19:49:36.048899+00:00",
+        "candidateFile": "sitemap.xml",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/sitemap.xml",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:36 GMT",
+          "content-type": "application/xml",
+          "content-length": "8718",
+          "last-modified": "Sat, 05 Dec 2026 17:50:05 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.427",
+          "accept-ranges": "bytes",
+          "x-trace-id": "448383b363612ae951bd60a58ad02e3e",
+          "x-span-id": "b07ee09817f1d7f8",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "candidateSha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "matchesCandidate": true,
+        "urlCount": 72,
+        "uniqueUrlCount": 72,
+        "entries": [
+          {
+            "url": "https://www.wosol.net/register",
+            "lastmod": "2026-12-04"
+          },
+          {
+            "url": "https://www.wosol.net/en/register/",
+            "lastmod": "2026-12-04"
+          },
+          {
+            "url": "https://www.wosol.net/airport-hotel-transfers",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/corporate-transport-saudi-arabia",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/driver-only-services",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-dammam",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-jeddah",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-madinah",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-makkah",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-riyadh",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/event-conference-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/executive-vip-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/intercity-group-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/king-abdulaziz-university-transport",
+            "lastmod": "2026-12-04"
+          },
+          {
+            "url": "https://www.wosol.net/private-day-trips",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/tourism-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/umrah-visitor-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/vehicle-rental-without-driver",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/workforce-project-transport",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/airport-hotel-transfers/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/corporate-transport-saudi-arabia/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/driver-only-services/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-dammam/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-jeddah/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-madinah/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-makkah/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/event-conference-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/executive-vip-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/intercity-group-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/king-abdulaziz-university-transport/",
+            "lastmod": "2026-12-04"
+          },
+          {
+            "url": "https://www.wosol.net/en/private-day-trips/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/tourism-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/umrah-visitor-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/vehicle-rental-without-driver/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/workforce-project-transport/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-neom",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-neom/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-al-baha",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-al-baha/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-alula",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-alula/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-al-khobar",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-al-khobar/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-buraydah",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-buraydah/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-rabigh",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-rabigh/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-al-qassim",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-al-qassim/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-bisha",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-bisha/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-umluj",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-umluj/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-tabuk",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-tabuk/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-king-abdullah-economic-city",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-king-abdullah-economic-city/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-amaala",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/employee-transport-amaala/",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/news-rehlat-manafe.html",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/news-rehlat-manafe.html",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/news-hadiyah-alkhair.html",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/en/news-hadiyah-alkhair.html",
+            "lastmod": "2026-12-05"
+          },
+          {
+            "url": "https://www.wosol.net/choosing-employee-transport-bus",
+            "lastmod": "2026-12-03"
+          },
+          {
+            "url": "https://www.wosol.net/comparing-employee-transport-quotes",
+            "lastmod": "2026-12-03"
+          },
+          {
+            "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+            "lastmod": "2026-12-03"
+          },
+          {
+            "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+            "lastmod": "2026-12-03"
+          },
+          {
+            "url": "https://www.wosol.net/en/school-transport/",
+            "lastmod": "2026-12-04"
+          },
+          {
+            "url": "https://www.wosol.net/school-transport",
+            "lastmod": "2026-12-04"
+          }
+        ]
+      },
+      {
+        "key": "robots",
+        "url": "https://www.wosol.net/robots.txt",
+        "checkedAtUtc": "2026-12-05T19:49:36.569365+00:00",
+        "candidateFile": "robots.txt",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/robots.txt",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:37 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "content-length": "71",
+          "last-modified": "Wed, 14 Oct 2026 02:38:48 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "MISS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.435",
+          "accept-ranges": "bytes",
+          "x-trace-id": "a3bce9089c9128e14600e5ee05a61702",
+          "x-span-id": "04bb473f651b4f85",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "candidateSha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "matchesCandidate": true,
+        "text": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n"
+      },
+      {
+        "key": "school_ar",
+        "url": "https://www.wosol.net/school-transport",
+        "checkedAtUtc": "2026-12-05T19:49:54.985231+00:00",
+        "candidateFile": "school-transport.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/school-transport",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:56 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "30257",
+          "last-modified": "Sat, 05 Dec 2026 17:50:00 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.560",
+          "accept-ranges": "bytes",
+          "x-trace-id": "4fda1e6a7fc04c7edde32449bbdd8514",
+          "x-span-id": "809885e0b16a30fc",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "f5824154f8a1b56c86f50a8c56d6a8cc24604f1262bd1278387e1e44f109b8ab",
+        "candidateSha256": "f5824154f8a1b56c86f50a8c56d6a8cc24604f1262bd1278387e1e44f109b8ab",
+        "matchesCandidate": true,
+        "title": "النقل المدرسي للمدارس والجهات في السعودية | وسل",
+        "titleCharacters": 47,
+        "description": "نقل مدرسي بالتعاقد مع المدارس والجهات لجميع المراحل في مدن المملكة. تأكيد المسارات والمركبات وترتيبات الإشراف والتسليم وفق احتياج الجهة والعقد.",
+        "descriptionCharacters": 143,
+        "canonical": "https://www.wosol.net/school-transport",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "school_en",
+        "url": "https://www.wosol.net/en/school-transport/",
+        "checkedAtUtc": "2026-12-05T19:49:56.083513+00:00",
+        "candidateFile": "en/school-transport/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/school-transport/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:49:56 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "27918",
+          "last-modified": "Sat, 05 Dec 2026 17:49:18 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.558",
+          "accept-ranges": "bytes",
+          "x-trace-id": "26d6cf0e3eff4e613d146d9be7b6db6b",
+          "x-span-id": "0b1023ef3e7380e8",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "fcae140da61554a81b2dde162d24a80cf2ce9509271659dfdfdbcb249555e4f9",
+        "candidateSha256": "fcae140da61554a81b2dde162d24a80cf2ce9509271659dfdfdbcb249555e4f9",
+        "matchesCandidate": true,
+        "title": "School Transport for Schools & Organisations in Saudi Arabia | WOSOL",
+        "titleCharacters": 68,
+        "description": "School transport contracts for all school levels across Saudi Arabia. Routes, vehicles, supervision and student handover arrangements are agreed with your organisation.",
+        "descriptionCharacters": 168,
+        "canonical": "https://www.wosol.net/en/school-transport/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 3,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 2
+      },
+      {
+        "key": "madinah_ar",
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "checkedAtUtc": "2026-12-05T19:53:59.240430+00:00",
+        "candidateFile": "employee-transport-madinah.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/employee-transport-madinah",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:54:00 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "34791",
+          "last-modified": "Sat, 05 Dec 2026 17:49:43 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.596",
+          "accept-ranges": "bytes",
+          "x-trace-id": "371918d6244286527dcb3f7cbceb9007",
+          "x-span-id": "50dc48016e184f4f",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "1c254ffddbf27c3d40df529cba944a3421d17a5e1a9f5f0c3225cefd004618f9",
+        "candidateSha256": "1c254ffddbf27c3d40df529cba944a3421d17a5e1a9f5f0c3225cefd004618f9",
+        "matchesCandidate": true,
+        "title": "باصات نقل موظفين في المدينة المنورة للشركات | وسل",
+        "titleCharacters": 49,
+        "description": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+        "descriptionCharacters": 166,
+        "canonical": "https://www.wosol.net/employee-transport-madinah",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-2-1040.webp",
+            "altPresent": true,
+            "alt": "صورة محسّنة بصريًا لمركبة وٌسُل",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "service-hero"
+              },
+              {
+                "tag": "div",
+                "class": "container service-hero__grid"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "الهيئة العامة للنقل والمركز السعودي للأعمال",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "التراخيص والتوثيق"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 4,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 3
+      },
+      {
+        "key": "riyadh_en",
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "checkedAtUtc": "2026-12-05T19:54:00.314360+00:00",
+        "candidateFile": "en/employee-transport-riyadh/index.html",
+        "status": 200,
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "headers": {
+          "date": "Sat, 05 Dec 2026 19:54:01 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "31629",
+          "last-modified": "Sat, 05 Dec 2026 17:48:48 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.621",
+          "accept-ranges": "bytes",
+          "x-trace-id": "5567350fab3a6368b3280c2f63da24a6",
+          "x-span-id": "33c54137e36c2f9c",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "bodySha256": "8551673913c4ee46a50e923bc607197a0dab08e76181da1b7be22fe8a55db89f",
+        "candidateSha256": "8551673913c4ee46a50e923bc607197a0dab08e76181da1b7be22fe8a55db89f",
+        "matchesCandidate": true,
+        "title": "Employee Shuttle & Bus Transport in Riyadh | WOSOL",
+        "titleCharacters": 50,
+        "description": "Employee shuttle and bus transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included.",
+        "descriptionCharacters": 171,
+        "canonical": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "robots": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/profile-2026/approved-cartoon-bus.webp",
+            "altPresent": true,
+            "alt": "",
+            "class": "brand-mini-bus",
+            "role": null,
+            "ariaHidden": null,
+            "width": "384",
+            "height": "135",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "header",
+                "class": "navbar scrolled",
+                "id": "navbar"
+              },
+              {
+                "tag": "div",
+                "class": "header-route"
+              },
+              {
+                "tag": "span",
+                "class": "brand-bus-track",
+                "aria-hidden": "true"
+              }
+            ]
+          },
+          {
+            "src": "/assets/fleet/showcase/fleet-2-1040.webp",
+            "altPresent": true,
+            "alt": "Visually enhanced WOSOL vehicle image",
+            "class": "fleet-photo ",
+            "role": null,
+            "ariaHidden": null,
+            "width": "1536",
+            "height": "1024",
+            "ancestors": [
+              {
+                "tag": "main",
+                "id": "main-content"
+              },
+              {
+                "tag": "section",
+                "class": "service-hero"
+              },
+              {
+                "tag": "div",
+                "class": "container service-hero__grid"
+              },
+              {
+                "tag": "figure"
+              }
+            ]
+          },
+          {
+            "src": "/assets/profile-2026/logo-brand.svg",
+            "altPresent": true,
+            "alt": "WOSOL",
+            "class": "navbar__logo-mark",
+            "role": null,
+            "ariaHidden": null,
+            "width": "442",
+            "height": "321",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "div",
+                "class": "container footer__inner"
+              },
+              {
+                "tag": "div",
+                "class": "footer__brand"
+              }
+            ]
+          },
+          {
+            "src": "/assets/footer-authorities.png",
+            "altPresent": true,
+            "alt": "Transport General Authority and Saudi Business Center",
+            "class": null,
+            "role": null,
+            "ariaHidden": null,
+            "width": "788",
+            "height": "253",
+            "ancestors": [
+              {
+                "tag": "body",
+                "class": "editorial-site premium-site"
+              },
+              {
+                "tag": "footer",
+                "class": "footer wosol-footer"
+              },
+              {
+                "tag": "section",
+                "class": "container footer-authorities",
+                "aria-label": "Licensing & Verification"
+              },
+              {
+                "tag": "div",
+                "class": "footer-authorities__art"
+              }
+            ]
+          }
+        ],
+        "imageCount": 4,
+        "missingAltCount": 0,
+        "explicitEmptyAltCount": 1,
+        "nonEmptyAltCount": 3
+      }
+    ],
+    "limits": [
+      "Current HTML and local candidate comparison, not a new Bing crawl or indexed-HTML reading.",
+      "Title and description character counts are observations, not universal ranking limits.",
+      "An explicit empty alt is distinct from an absent alt attribute; decorative intent requires context."
+    ],
+    "summary": {
+      "requests": 14,
+      "http200": 14,
+      "candidateMatches": 14,
+      "htmlPages": 12,
+      "images": 72,
+      "imagesMissingAltAttribute": 0,
+      "imagesWithExplicitEmptyAlt": 12,
+      "emptyAltImagesAllUnderAriaHiddenTrue": true
+    },
+    "bingUiContextProvidedByParent": {
+      "kaec_ar_en": {
+        "status": "indexed",
+        "lastCrawlDisplayed": [
+          "28 Nov 2026 17:46",
+          "28 Nov 2026 17:47"
+        ],
+        "warnings": [
+          "Meta description too long or too short",
+          "Alt missing"
+        ],
+        "timezone": "unspecified"
+      },
+      "choosing_en_comparing_en": {
+        "warnings": [
+          "Title too long"
+        ]
+      },
+      "school_en": {
+        "status": "indexed",
+        "lastCrawlDisplayed": "5 Dec 2026 21:36",
+        "timezone": "unspecified",
+        "warnings": [
+          "Meta description too long or too short",
+          "Alt missing"
+        ]
+      },
+      "school_ar": {
+        "status": "indexed",
+        "lastCrawlDisplayed": "5 Dec 2026 21:36",
+        "timezone": "unspecified",
+        "warnings": [
+          "Alt missing"
+        ]
+      },
+      "madinah_ar": {
+        "status": "indexed",
+        "lastCrawlDisplayed": "30 Nov 2026 06:52",
+        "timezone": "unspecified",
+        "warnings": [
+          "Meta description too long or too short"
+        ]
+      },
+      "riyadh_en": {
+        "status": "indexed",
+        "lastCrawlDisplayed": "1 Nov 2026 02:49",
+        "timezone": "unspecified",
+        "warnings": [
+          "Meta description too long or too short"
+        ]
+      }
+    },
+    "assessmentAr": [
+      "لا عائق جلب أو اختلاف نسخة مرصود: الطلبات 14/14 بحالة 200 ومطابقة للحزمة المعتمدة؛ الخريطة 72 رابطًا وrobots.txt يسمح بالزحف.",
+      "تنبيه وصف المدينة الاقتصادية مرتبط بزحف 28 نوفمبر. الوصف الحالي AR:143 حرفًا وEN:159 حرفًا؛ لا سمة وصف مفقودة. يُنتظر تجدد الزحف ومقارنة النص الذي قرأه Bing قبل اقتراح تعديل جديد.",
+      "عنوانا الدليلين بالإنجليزية 72 حرفًا لكل منهما. يوجد تنبيه من Bing، والعنوانان الحاليان طويلان نسبيًا. اختصار تحريري اختياري يستحق العرض للاعتماد، دون حذف محتوى المقال.",
+      "وصف النقل المدرسي الإنجليزي 168 حرفًا. مع زحف Bing بتاريخ 5 ديسمبر والتنبيه المبلغ عنه، يستحق اقتراح صياغة أقصر، دون اعتبار الطول مانع فهرسة أو ضمان اختفاء التنبيه.",
+      "لا صورة تفتقد سمة alt في الصفحات المفحوصة. في كل صفحة صورة زخرفية واحدة للحافلة الصغيرة، بسمة alt فارغة صراحة، داخل عنصر aria-hidden=true. لا حاجة لحشو وصف لهذه الصورة لإزالة تنبيه آلي؛ الصور الأخرى ذات alt نصي.",
+      "لم تُقرأ نسخة HTML المفهرسة نفسها في هذه المهمة؛ المقارنة تعتمد GET عامًا حاليًا وأدلة UI التي قدمها الوكيل الرئيسي. لا تعديل موقع أو قالب، ولا إرسال طلبات فهرسة.",
+      "التحقق الإضافي: وصف المدينة العربية 166 حرفًا والرياض الإنجليزية 171 حرفًا، وكلاهما موجود ومطابق للحزمة الحالية. الطول يتيح تحسينًا تحريريًا اختياريًا، لكنه لا يثبت ضرورة إصلاح تقني أو عائق فهرسة. زحف Bing المبلغ عنه يسبق نشر 5 ديسمبر؛ يُنتظر تجدد القراءة، مع إبقاء التنبيه مفتوحًا وعدم توسيع نطاق التعديلات الآن."
+    ]
+  },
+  "downloadProvenance": [
+    {
+      "filename": "www.wosol.net_sitemaps_12_5_2026.csv",
+      "sha256": "6f58d9f21eed5858169531f23ab4789618b0a5db219d8d19645c1c6c7922669a",
+      "bytes": 298,
+      "csvDataRows": 2
+    },
+    {
+      "filename": "www.wosol.net_SiteExplorerUrls_12_5_2026.csv",
+      "sha256": "41f64f28a0799fa40a9875a9b4a4f4d40bd9da07f5ffc9e4c1919c6a11761805",
+      "bytes": 2187,
+      "csvDataRows": 22
+    },
+    {
+      "filename": "www.wosol.net_SiteExplorerUrls_12_5_2026 (1).csv",
+      "sha256": "357faae8ea670f3c25f5a1cef6342af8797822dde89b297fb3a116a035a943d5",
+      "bytes": 4838,
+      "csvDataRows": 52
+    }
+  ],
+  "localEvidenceSha256": {
+    "bing-dom-records-40.json": "c92805f20ebf284063923857b289775986c5dd555a76a572a1ffc9590af93dd7",
+    "public-page-check.json": "6ab98a48c5f790720051357e4bc59bf68ae16f3f5f9ab61b8722c9ae4e8a59b4",
+    "bing-city-baseline-20261202.json": "10021811f0febda2c8053753ee13e828d940c0915877f6e943aec9687534d7fe"
+  },
+  "siteExplorerScopeLimit": {
+    "nonWwwExportRows": 52,
+    "nonWwwExportIndexed": 22,
+    "notCanonicalSitemapPopulation": true,
+    "rootUiCountsNotUsedAsIndexingRates": [
+      65,
+      1,
+      18,
+      22,
+      106
+    ]
+  },
+  "editorialProposalsNotApplied": [
+    {
+      "page": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+      "key": "choosing_en",
+      "field": "title",
+      "before": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts | WOSOL",
+      "beforeCharacters": 72,
+      "proposed": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+      "proposedCharacters": 58,
+      "applied": false,
+      "approvalRequired": true
+    },
+    {
+      "page": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+      "key": "comparing_en",
+      "field": "title",
+      "before": "How to Compare Employee Transport Quotes and Contract Inclusions | WOSOL",
+      "beforeCharacters": 72,
+      "proposed": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+      "proposedCharacters": 59,
+      "applied": false,
+      "approvalRequired": true
+    },
+    {
+      "page": "https://www.wosol.net/en/school-transport/",
+      "key": "school_en",
+      "field": "description",
+      "before": "School transport contracts for all school levels across Saudi Arabia. Routes, vehicles, supervision and student handover arrangements are agreed with your organisation.",
+      "beforeCharacters": 168,
+      "proposed": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school.",
+      "proposedCharacters": 145,
+      "applied": false,
+      "approvalRequired": true
+    },
+    {
+      "page": "https://www.wosol.net/employee-transport-madinah",
+      "key": "madinah_ar",
+      "field": "description",
+      "before": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+      "beforeCharacters": 166,
+      "proposed": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية.",
+      "proposedCharacters": 137,
+      "applied": false,
+      "approvalRequired": true
+    },
+    {
+      "page": "https://www.wosol.net/en/employee-transport-riyadh/",
+      "key": "riyadh_en",
+      "field": "description",
+      "before": "Employee shuttle and bus transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included.",
+      "beforeCharacters": 171,
+      "proposed": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports.",
+      "proposedCharacters": 140,
+      "applied": false,
+      "approvalRequired": true
+    }
+  ],
+  "googleStatusNotRechecked": {
+    "observedAtUtc": "2026-12-05T19:31:32.720Z",
+    "indexed": 71,
+    "total": 72,
+    "schoolEnglish": "URL is unknown to Google"
+  },
+  "siteChanged": false,
+  "campaignsChanged": false,
+  "formsSent": false,
+  "indexingRequestsSent": false,
+  "openseoChanged": false
+}
