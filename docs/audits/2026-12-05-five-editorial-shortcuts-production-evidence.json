@@ -1,0 +1,1091 @@
+{
+  "date": "2026-12-05",
+  "status": "PRODUCTION_PUBLISHED_AND_VERIFIED",
+  "scope": "Five approved editorial metadata changes on wosol.net only",
+  "referenceBaselineCommit": "a662a7cd505b69955f017b6d6b5cb7e140a498bd",
+  "approvedPreviewVersion": 96,
+  "approvedPreviewSourceCommit": "bbac67276ff4e9f3208c5fef50fa07e604d3666f",
+  "verifiedAtUtc": "2026-12-05T20:26:26.5897903Z",
+  "productionFiles": 5,
+  "headReplacements": 10,
+  "allBodyBytesPreserved": true,
+  "preflight": {
+    "checked_at_utc": "2026-12-05T20:16:02.200419+00:00",
+    "read_only_http": true,
+    "normal_cache_requests": true,
+    "files": [
+      {
+        "file": "en/choosing-employee-transport-bus/index.html",
+        "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:15:57 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26898",
+          "last-modified": "Sat, 05 Dec 2026 17:48:01 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.808",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;",
+          "connection": "close"
+        },
+        "before_sha256": "bf03c2768b7d3a4c6487de0bf8f58361736ca7733f00176a8372dbb01b5904f7",
+        "after_sha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+        "bytes_before": 26898,
+        "bytes_after": 26884,
+        "matches_last_production_payload": true,
+        "body_unchanged": true,
+        "all_bytes_after_head_preserved": true,
+        "replacements": 1,
+        "field": "title",
+        "old": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts | WOSOL",
+        "new": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL"
+      },
+      {
+        "file": "en/comparing-employee-transport-quotes/index.html",
+        "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:15:58 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26425",
+          "last-modified": "Sat, 05 Dec 2026 17:48:03 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.809",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;",
+          "connection": "close"
+        },
+        "before_sha256": "a9bfe39660f22844cbaf3a805b942e11acf8b904e988628fcf3eb80513e5e561",
+        "after_sha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+        "bytes_before": 26425,
+        "bytes_after": 26412,
+        "matches_last_production_payload": true,
+        "body_unchanged": true,
+        "all_bytes_after_head_preserved": true,
+        "replacements": 1,
+        "field": "title",
+        "old": "How to Compare Employee Transport Quotes and Contract Inclusions | WOSOL",
+        "new": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL"
+      },
+      {
+        "file": "en/school-transport/index.html",
+        "url": "https://www.wosol.net/en/school-transport/",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/school-transport/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:16:00 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "27918",
+          "last-modified": "Sat, 05 Dec 2026 17:49:18 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.796",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;",
+          "connection": "close"
+        },
+        "before_sha256": "fcae140da61554a81b2dde162d24a80cf2ce9509271659dfdfdbcb249555e4f9",
+        "after_sha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+        "bytes_before": 27918,
+        "bytes_after": 27826,
+        "matches_last_production_payload": true,
+        "body_unchanged": true,
+        "all_bytes_after_head_preserved": true,
+        "replacements": 4,
+        "field": "description",
+        "old": "School transport contracts for all school levels across Saudi Arabia. Routes, vehicles, supervision and student handover arrangements are agreed with your organisation.",
+        "new": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school."
+      },
+      {
+        "file": "employee-transport-madinah.html",
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "status": 200,
+        "final_url": "https://www.wosol.net/employee-transport-madinah",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:16:01 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "34791",
+          "last-modified": "Sat, 05 Dec 2026 17:49:43 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.800",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;",
+          "connection": "close"
+        },
+        "before_sha256": "1c254ffddbf27c3d40df529cba944a3421d17a5e1a9f5f0c3225cefd004618f9",
+        "after_sha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+        "bytes_before": 34791,
+        "bytes_after": 34681,
+        "matches_last_production_payload": true,
+        "body_unchanged": true,
+        "all_bytes_after_head_preserved": true,
+        "replacements": 2,
+        "field": "description",
+        "old": "باصات وحافلات لنقل موظفين ومنسوبي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد مواقع السكن والعمل والورديات لمراجعة المسارات والتغطية وعرض السعر.",
+        "new": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية."
+      },
+      {
+        "file": "en/employee-transport-riyadh/index.html",
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:16:02 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "31629",
+          "last-modified": "Sat, 05 Dec 2026 17:48:48 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.579",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;",
+          "connection": "close"
+        },
+        "before_sha256": "8551673913c4ee46a50e923bc607197a0dab08e76181da1b7be22fe8a55db89f",
+        "after_sha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+        "bytes_before": 31629,
+        "bytes_after": 31567,
+        "matches_last_production_payload": true,
+        "body_unchanged": true,
+        "all_bytes_after_head_preserved": true,
+        "replacements": 2,
+        "field": "description",
+        "old": "Employee shuttle and bus transport in Riyadh with monthly and annual contracts, accommodation-to-work routes and shift planning. Tracking and operational reports included.",
+        "new": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports."
+      }
+    ],
+    "total_files": 5,
+    "all_match_previous": true,
+    "only_metadata_changes": true,
+    "forms_sent": false,
+    "indexing_requests_sent": false
+  },
+  "originBeforeOverwrite": {
+    "checked_at_utc": "2026-12-05T20:22:20.8449858Z",
+    "all_match": true,
+    "files": [
+      {
+        "file": "en/choosing-employee-transport-bus/index.html",
+        "sha256": "bf03c2768b7d3a4c6487de0bf8f58361736ca7733f00176a8372dbb01b5904f7",
+        "matches_preflight": true,
+        "permissions": "0644",
+        "origin": "cPanel File Manager download"
+      },
+      {
+        "file": "en/comparing-employee-transport-quotes/index.html",
+        "sha256": "a9bfe39660f22844cbaf3a805b942e11acf8b904e988628fcf3eb80513e5e561",
+        "matches_preflight": true,
+        "permissions": "0644",
+        "origin": "cPanel File Manager download"
+      },
+      {
+        "file": "en/school-transport/index.html",
+        "sha256": "fcae140da61554a81b2dde162d24a80cf2ce9509271659dfdfdbcb249555e4f9",
+        "matches_preflight": true,
+        "permissions": "0644",
+        "origin": "cPanel File Manager download"
+      },
+      {
+        "file": "employee-transport-madinah.html",
+        "sha256": "1c254ffddbf27c3d40df529cba944a3421d17a5e1a9f5f0c3225cefd004618f9",
+        "matches_preflight": true,
+        "permissions": "0644",
+        "origin": "cPanel File Manager download"
+      },
+      {
+        "file": "en/employee-transport-riyadh/index.html",
+        "sha256": "8551673913c4ee46a50e923bc607197a0dab08e76181da1b7be22fe8a55db89f",
+        "matches_preflight": true,
+        "permissions": "0644",
+        "origin": "cPanel File Manager download"
+      }
+    ]
+  },
+  "publicPostpublish": {
+    "generated_at_utc": "2026-12-05T20:25:46.029294+00:00",
+    "read_only": true,
+    "http_methods": [
+      "GET"
+    ],
+    "passes": 2,
+    "request_cache_bypass": false,
+    "query_cachebuster_used": false,
+    "forms_sent": false,
+    "indexing_requests_sent": false,
+    "website_mutated_by_this_script": false,
+    "htaccess_http_checked": false,
+    "limits": [
+      "Checks current public responses, not Google/Bing recrawl or indexing.",
+      ".htaccess and server permissions are not checked over HTTP.",
+      "Controls compare against the independently verified previous release baseline."
+    ],
+    "checks": [
+      {
+        "file": "en/choosing-employee-transport-bus/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:36.453827+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:37 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26884",
+          "last-modified": "Sat, 05 Dec 2026 20:23:26 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.561",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+        "expected_sha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+          "title_characters": 58,
+          "descriptions": [
+            "Choose employee transport vehicles by passenger numbers, shift times, routes and luggage requirements. Explore WOSOL’s bus categories."
+          ],
+          "description_characters": [
+            134
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/choosing-employee-transport-bus/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 0,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/comparing-employee-transport-quotes/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:37.602785+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:38 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26412",
+          "last-modified": "Sat, 05 Dec 2026 20:23:53 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.591",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+        "expected_sha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+          "title_characters": 59,
+          "descriptions": [
+            "Compare employee transport quotes by routes, operating hours, vehicles, included services, waiting time, reporting and contract terms."
+          ],
+          "description_characters": [
+            134
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/comparing-employee-transport-quotes/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 0,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/school-transport/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/school-transport/",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:38.358023+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/school-transport/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:39 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "27826",
+          "last-modified": "Sat, 05 Dec 2026 20:24:19 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.556",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/school-transport/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+        "expected_sha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "School Transport for Schools & Organisations in Saudi Arabia | WOSOL",
+          "title_characters": 68,
+          "descriptions": [
+            "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school."
+          ],
+          "description_characters": [
+            145
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/school-transport/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "employee-transport-madinah.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:39.094942+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/employee-transport-madinah",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:39 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "34681",
+          "last-modified": "Sat, 05 Dec 2026 20:22:50 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.556",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/employee-transport-madinah",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+        "expected_sha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "باصات نقل موظفين في المدينة المنورة للشركات | وسل",
+          "title_characters": 49,
+          "descriptions": [
+            "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية."
+          ],
+          "description_characters": [
+            137
+          ],
+          "canonical": [
+            "https://www.wosol.net/employee-transport-madinah"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/employee-transport-riyadh/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:39.815150+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:40 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "31567",
+          "last-modified": "Sat, 05 Dec 2026 20:24:47 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.553",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+        "expected_sha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Employee Shuttle & Bus Transport in Riyadh | WOSOL",
+          "title_characters": 50,
+          "descriptions": [
+            "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports."
+          ],
+          "description_characters": [
+            140
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/employee-transport-riyadh/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "sitemap.xml",
+        "kind": "control",
+        "url": "https://www.wosol.net/sitemap.xml",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:40.531167+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/sitemap.xml",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:41 GMT",
+          "content-type": "application/xml",
+          "content-length": "8718",
+          "last-modified": "Sat, 05 Dec 2026 17:50:05 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.430",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/sitemap.xml",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "expected_sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "matches_expected": true,
+        "url_count": 72,
+        "unique_url_count": 72,
+        "xml_valid": true,
+        "passed": true
+      },
+      {
+        "file": "robots.txt",
+        "kind": "control",
+        "url": "https://www.wosol.net/robots.txt",
+        "iteration": 1,
+        "checked_at_utc": "2026-12-05T20:25:41.107511+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/robots.txt",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:41 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "content-length": "71",
+          "last-modified": "Wed, 14 Oct 2026 02:38:48 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "HIT",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/robots.txt",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "expected_sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "matches_expected": true,
+        "robots_text": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n",
+        "passed": true
+      },
+      {
+        "file": "en/choosing-employee-transport-bus/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:41.250145+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:41 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26884",
+          "last-modified": "Sat, 05 Dec 2026 20:23:26 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.585",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+        "expected_sha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+          "title_characters": 58,
+          "descriptions": [
+            "Choose employee transport vehicles by passenger numbers, shift times, routes and luggage requirements. Explore WOSOL’s bus categories."
+          ],
+          "description_characters": [
+            134
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/choosing-employee-transport-bus/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 0,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/comparing-employee-transport-quotes/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:41.980574+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:42 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "26412",
+          "last-modified": "Sat, 05 Dec 2026 20:23:53 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.568",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+        "expected_sha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+          "title_characters": 59,
+          "descriptions": [
+            "Compare employee transport quotes by routes, operating hours, vehicles, included services, waiting time, reporting and contract terms."
+          ],
+          "description_characters": [
+            134
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/comparing-employee-transport-quotes/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 0,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/school-transport/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/school-transport/",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:42.705310+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/school-transport/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:43 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "27826",
+          "last-modified": "Sat, 05 Dec 2026 20:24:19 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.564",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/school-transport/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+        "expected_sha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "School Transport for Schools & Organisations in Saudi Arabia | WOSOL",
+          "title_characters": 68,
+          "descriptions": [
+            "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school."
+          ],
+          "description_characters": [
+            145
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/school-transport/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "employee-transport-madinah.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:43.433614+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/employee-transport-madinah",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:44 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "34681",
+          "last-modified": "Sat, 05 Dec 2026 20:22:50 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.583",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/employee-transport-madinah",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+        "expected_sha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "باصات نقل موظفين في المدينة المنورة للشركات | وسل",
+          "title_characters": 49,
+          "descriptions": [
+            "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية."
+          ],
+          "description_characters": [
+            137
+          ],
+          "canonical": [
+            "https://www.wosol.net/employee-transport-madinah"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "en/employee-transport-riyadh/index.html",
+        "kind": "changed",
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:44.188670+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:44 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "31567",
+          "last-modified": "Sat, 05 Dec 2026 20:24:47 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.557",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+        "expected_sha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+        "matches_expected": true,
+        "html_checks": {
+          "title": "Employee Shuttle & Bus Transport in Riyadh | WOSOL",
+          "title_characters": 50,
+          "descriptions": [
+            "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports."
+          ],
+          "description_characters": [
+            140
+          ],
+          "canonical": [
+            "https://www.wosol.net/en/employee-transport-riyadh/"
+          ],
+          "robots": [
+            "index,follow"
+          ],
+          "approved_field_matches": true,
+          "all_metadata_matches_payload": true,
+          "body_bytes_preserved_from_before": true,
+          "all_bytes_after_head_preserved": true,
+          "scripts_and_styles_preserved": true,
+          "production_i18n_preserved": true,
+          "no_preview_guard": true,
+          "no_noindex": true,
+          "json_ld_valid": true,
+          "json_ld_blocks": 1,
+          "json_ld_matches_payload": true
+        },
+        "passed": true
+      },
+      {
+        "file": "sitemap.xml",
+        "kind": "control",
+        "url": "https://www.wosol.net/sitemap.xml",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:44.908638+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/sitemap.xml",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:45 GMT",
+          "content-type": "application/xml",
+          "content-length": "8718",
+          "last-modified": "Sat, 05 Dec 2026 17:50:05 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.415",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/sitemap.xml",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "expected_sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+        "matches_expected": true,
+        "url_count": 72,
+        "unique_url_count": 72,
+        "xml_valid": true,
+        "passed": true
+      },
+      {
+        "file": "robots.txt",
+        "kind": "control",
+        "url": "https://www.wosol.net/robots.txt",
+        "iteration": 2,
+        "checked_at_utc": "2026-12-05T20:25:45.444450+00:00",
+        "status": 200,
+        "final_url": "https://www.wosol.net/robots.txt",
+        "response_headers": {
+          "date": "Sat, 05 Dec 2026 20:25:46 GMT",
+          "content-type": "text/plain; charset=UTF-8",
+          "content-length": "71",
+          "last-modified": "Wed, 14 Oct 2026 02:38:48 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "LHR",
+          "supersonic-cache-status": "MISS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.450",
+          "accept-ranges": "bytes",
+          "x-supersonic-cdn": "16415171475644929177",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "chain": [
+          {
+            "url": "https://www.wosol.net/robots.txt",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "expected_sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+        "matches_expected": true,
+        "robots_text": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://www.wosol.net/sitemap.xml\r\n",
+        "passed": true
+      }
+    ],
+    "total": 14,
+    "passed": 14,
+    "all_passed": true
+  },
+  "browserAndUpload": {
+    "verified_at_utc": "2026-12-05T20:26:26.5897903Z",
+    "source": "Direct cPanel UI upload completion, refreshed File Manager rows, live browser DOM after page scripts",
+    "files": [
+      {
+        "file": "en/choosing-employee-transport-bus/index.html",
+        "url": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "upload_completed": true,
+        "cpanel_row_after": "index.html 26.25 KB Today, 11:23 PM text/html 0644",
+        "permissions_before": "0644",
+        "permissions_after": "0644",
+        "browser_changed_field": "title",
+        "browser_changed_value": "Choosing an Employee Transport Bus in Saudi Arabia | WOSOL",
+        "browser_canonical": "https://www.wosol.net/en/choosing-employee-transport-bus/",
+        "browser_robots": "index,follow",
+        "browser_h1": "How to Choose a Staff Transport Bus: Capacity, Routes and Shifts"
+      },
+      {
+        "file": "en/comparing-employee-transport-quotes/index.html",
+        "url": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "upload_completed": true,
+        "cpanel_row_after": "index.html 25.79 KB Today, 11:23 PM text/html 0644",
+        "permissions_before": "0644",
+        "permissions_after": "0644",
+        "browser_changed_field": "title",
+        "browser_changed_value": "Comparing Employee Transport Quotes in Saudi Arabia | WOSOL",
+        "browser_canonical": "https://www.wosol.net/en/comparing-employee-transport-quotes/",
+        "browser_robots": "index,follow",
+        "browser_h1": "How to Compare Employee Transport Quotes and Contract Inclusions"
+      },
+      {
+        "file": "en/school-transport/index.html",
+        "url": "https://www.wosol.net/en/school-transport/",
+        "upload_completed": true,
+        "cpanel_row_after": "index.html 27.17 KB Today, 11:24 PM text/html 0644",
+        "permissions_before": "0644",
+        "permissions_after": "0644",
+        "browser_changed_field": "description",
+        "browser_changed_value": "School transport contracts across Saudi Arabia. Agree routes, vehicles, supervision and student handover arrangements with WOSOL for your school.",
+        "browser_canonical": "https://www.wosol.net/en/school-transport/",
+        "browser_robots": "index,follow",
+        "browser_h1": "School Transport for Schools and Organisations Across Saudi Arabia"
+      },
+      {
+        "file": "employee-transport-madinah.html",
+        "url": "https://www.wosol.net/employee-transport-madinah",
+        "upload_completed": true,
+        "cpanel_row_after": "employee-transport-madinah.html 33.87 KB Today, 11:22 PM text/html 0644",
+        "permissions_before": "0644",
+        "permissions_after": "0644",
+        "browser_changed_field": "description",
+        "browser_changed_value": "باصات لنقل موظفي الشركات وفرق المشاريع في المدينة المنورة بعقود شهرية وسنوية. حدّد السكن والعمل والورديات لعرض سعر حسب المسارات والتغطية.",
+        "browser_canonical": "https://www.wosol.net/employee-transport-madinah",
+        "browser_robots": "index,follow",
+        "browser_h1": "نقل وتوصيل الموظفين في المدينة المنورة"
+      },
+      {
+        "file": "en/employee-transport-riyadh/index.html",
+        "url": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "upload_completed": true,
+        "cpanel_row_after": "index.html 30.83 KB Today, 11:24 PM text/html 0644",
+        "permissions_before": "0644",
+        "permissions_after": "0644",
+        "browser_changed_field": "description",
+        "browser_changed_value": "Employee bus transport in Riyadh with monthly or annual contracts, housing-to-work routes, shift planning, tracking and operational reports.",
+        "browser_canonical": "https://www.wosol.net/en/employee-transport-riyadh/",
+        "browser_robots": "index,follow",
+        "browser_h1": "Employee transport and staff shuttles in Riyadh"
+      }
+    ],
+    "production_uploads": 5,
+    "other_site_files_uploaded": 0,
+    "permissions_mutated": false,
+    "forms_sent": false,
+    "indexing_requests_sent": false,
+    "campaigns_changed": false,
+    "preview_files_copied_to_production": false
+  },
+  "sourceEvidenceSha256": {
+    "preflight.json": "f93aeecf9dd14dc54566b5a4731c2fb5bc8678fdf8b41b21ab549f66341417f6",
+    "origin-verification.json": "d4001d7db7d972d5243498be9f28e8f61399bf9dcdd9a0e5d3a5f012c3e3b2cd",
+    "postpublish-verification.json": "95571b8111613f429edfee3557f9e2c14a0e1f1247ff19ae46e5f7be70a18f46",
+    "browser-publication-verification.json": "d27609a882c042bf33d7ffeee1afc93c012c3f48e18df6b9b7e74f5d3ec38484",
+    "open-items-before.md": "6a43874abaf63274aa09a3ec01aa6e30d2c72e16d594bed8973ac53d72284799"
+  },
+  "indexingVerifiedAfterThisPublication": false,
+  "newFullSiteVisualAuditPerformed": false,
+  "campaignsChanged": false,
+  "formsSent": false,
+  "indexingRequestsSent": false
+}
