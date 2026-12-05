@@ -1,0 +1,474 @@
+{
+  "generatedAtUtc": "2026-12-05T20:59:41.091668+00:00",
+  "status": "private_preview_verified_awaiting_production_approval",
+  "scope": "Private preview only: Arabic and English homepage image metadata; no production publication authorized in this task",
+  "referenceBaseline": {
+    "repository": "wusulsa/wosol-website",
+    "branch": "preview/rabigh-bisha-lastmod-20261201",
+    "commit": "29d141fddcb901453d367880624b74479bfa4dc5",
+    "openItemsBlobSha": "15a4dbb0f0cd65377e918b6d624a27c98596c4bc",
+    "openItemsSha256": "e8ca2c95648ae5f22053e3270e9c08be133d62d6cc03f8f92a1e3b3f174bd42b",
+    "priorHistoryBytesPreserved": true
+  },
+  "sitesSource": {
+    "baseCommit": "bbac67276ff4e9f3208c5fef50fa07e604d3666f",
+    "newCommit": "478836df732334642902a3331fd26007d8fc58c5",
+    "pushReportedByDeploymentOwner": true,
+    "deploymentStatus": "succeeded",
+    "previewUrl": "https://wosol-ui-review.a-m-alyamani.chatgpt.site",
+    "versionNumber": 97,
+    "versionId": "appgprj_6ad67faaa8148191a287e91c8d672716~appgver_93cb6b1850f88191bf72e9637ac97540",
+    "deploymentId": "appgdep_6b147a7285d88191bd74267be6eb09e4"
+  },
+  "changes": [
+    {
+      "name": "Consistent image reference",
+      "fields": [
+        "og:image",
+        "twitter:image",
+        "LocalBusiness.image"
+      ],
+      "before": {
+        "ogAndTwitterArabic": "https://www.wosol.net/assets/social/home-ar.jpg",
+        "ogAndTwitterEnglish": "https://www.wosol.net/assets/social/home-en.jpg",
+        "localBusinessImage": "https://www.wosol.net/assets/profile-2026/hero-native.webp"
+      },
+      "after": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+      "ogDimensionsBefore": [
+        1200,
+        630
+      ],
+      "ogDimensionsAfter": [
+        1280,
+        960
+      ],
+      "localizedAltAddedOrUpdated": true
+    },
+    {
+      "name": "Primary page image",
+      "field": "WebPage.primaryImageOfPage",
+      "before": "Absent",
+      "afterType": "ImageObject",
+      "image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "name": "Large image preview permission",
+      "field": "meta robots",
+      "before": "noindex,nofollow",
+      "after": "noindex,nofollow,max-image-preview:large",
+      "privatePreviewIndexingRemainsBlocked": true
+    }
+  ],
+  "localPreservation": {
+    "scope": "Private preview only; production unchanged",
+    "base_commit": "bbac67276ff4e9f3208c5fef50fa07e604d3666f",
+    "chosen_image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+    "image_dimensions": [
+      1280,
+      960
+    ],
+    "image_bytes": 75126,
+    "image_sha256": "09ab48bb66c88b378378e65a41452a159f7cde3c8c2a9298085913c9a8901221",
+    "image_unedited": true,
+    "dist_file_count": 374,
+    "changed_files": [
+      "en/index.html",
+      "index.html"
+    ],
+    "unchanged_files": 372,
+    "file_inventory_preserved": true,
+    "all_body_bytes_preserved": true,
+    "unrelated_head_metadata_preserved": true,
+    "non_image_structured_data_preserved": true,
+    "preview_noindex_nofollow_preserved": true,
+    "sitemap_unchanged": true,
+    "robots_txt_unchanged": true,
+    "files": [
+      {
+        "path": "index.html",
+        "before_sha256": "0cb0155723776c49702a75a30e7c143845bc1ff6599178756015057bce949c29",
+        "after_sha256": "52ca5f6642e69fef46fd1f73a2cb72e59dc18025f729a2f9646a12125bbc7dfa",
+        "body_sha256": "5f673db1b535a2676c6c8440fc31ecc8bd9759faeb5682ff02c29246e1263628",
+        "image_alt": "حافلة كينج لونج من أسطول وسل للنقل",
+        "body_preserved": true
+      },
+      {
+        "path": "en/index.html",
+        "before_sha256": "883bf0cf3ccdb4f3f28e25c0471bc4ef8f51addcd29287ae51f1ac785cc62055",
+        "after_sha256": "fed3df29099e7836ec9d31ffd913c5d293e94a4e40da94b6829572d1e1ad7394",
+        "body_sha256": "5c151fd07bd97265531d90c80ea39ec625471fea37ef5b19128fb095523c44e5",
+        "image_alt": "King Long coach from the WOSOL Transportation fleet",
+        "body_preserved": true
+      }
+    ],
+    "production_deployment_requires_separate_approval": true
+  },
+  "independentImageChoice": {
+    "generatedAtUtc": "2026-12-05T20:53:09.429029+00:00",
+    "candidates": [
+      {
+        "file": "assets/fleet/actual/king-long-exterior.jpg",
+        "bytes": 75126,
+        "sha256": "09ab48bb66c88b378378e65a41452a159f7cde3c8c2a9298085913c9a8901221",
+        "format": "JPEG",
+        "width": 1280,
+        "height": 960,
+        "visuallyInspected": true,
+        "reasonAr": "حافلة كبيرة فعلية تشغل معظم الإطار، وهوية وسل واضحة؛ الأنسب لتمثيل خدمة الحافلات دون قص أو تعديل.",
+        "recommended": true
+      },
+      {
+        "file": "assets/fleet/actual/coaster-exterior.jpg",
+        "bytes": 89274,
+        "sha256": "9d2506b6a02f5b403f99a81226b7f1391bbd0fa6e4520a9ad494d17f9d3087ac",
+        "format": "JPEG",
+        "width": 1280,
+        "height": 852,
+        "visuallyInspected": true,
+        "reasonAr": "حافلتان فعليتان مع فراغ أكبر حولهما؛ بديل ثانوي لتمثيل الأسطول.",
+        "recommended": false
+      },
+      {
+        "file": "assets/fleet/actual/hiace-exterior.jpg",
+        "bytes": 93681,
+        "sha256": "5c8702fa048642c0246c17dd0fa2cbb5f2024595c5ed6b44c095eb1cb7bfef02",
+        "format": "JPEG",
+        "width": 1280,
+        "height": 853,
+        "visuallyInspected": true,
+        "reasonAr": "صورة فعلية واضحة لكن المركبة أصغر داخل الإطار والفراغ أكبر.",
+        "recommended": false
+      },
+      {
+        "file": "assets/fleet/actual/staria-exterior.jpg",
+        "bytes": 257194,
+        "sha256": "94b3971407d1661c827e34b4a24edb8ca7ba54088b751edc2514992afe2746d8",
+        "format": "JPEG",
+        "width": 1448,
+        "height": 1086,
+        "visuallyInspected": true,
+        "reasonAr": "أوضح إضاءة وتفاصيل، لكنها تمثل مركبة صغيرة أكثر من حافلة كبيرة.",
+        "recommended": false
+      }
+    ],
+    "recommendedFile": "assets/fleet/actual/king-long-exterior.jpg",
+    "baselineChecks": [
+      {
+        "url": "https://www.wosol.net/",
+        "file": "index.html",
+        "kind": "html",
+        "checkedAtUtc": "2026-12-05T20:53:04.854759+00:00",
+        "status": 200,
+        "sha256": "4aed9fb889e8796523764b5304338076c587dcdbf3d6da5a7d208f6387b7d762",
+        "bytes": 204366,
+        "matchesKnownProductionBaseline": true,
+        "bodySha256": "1ea81f6218582e20b9322935007b1568dd1d543362fcd19d0ce39ca030895ce0",
+        "metadata": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          },
+          {
+            "property": "og:image",
+            "content": "https://www.wosol.net/assets/social/home-ar.jpg"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "وٌسُل | نقل طالبات جامعة الملك عبدالعزيز ونقل موظفين في جدة والرياض"
+          },
+          {
+            "name": "twitter:card",
+            "content": "summary_large_image"
+          },
+          {
+            "name": "twitter:image",
+            "content": "https://www.wosol.net/assets/social/home-ar.jpg"
+          }
+        ],
+        "canonical": [
+          "https://www.wosol.net/"
+        ],
+        "structuredImageFields": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://www.wosol.net/#organization",
+            "logo": "https://www.wosol.net/assets/profile-2026/logo-brand.svg",
+            "image": "https://www.wosol.net/assets/profile-2026/hero-native.webp"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.wosol.net/#website"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.wosol.net/#webpage"
+          }
+        ],
+        "imageCount": 20,
+        "selectedImageAlreadyInHtml": true,
+        "selectedImageHtml": [
+          {
+            "src": "/assets/fleet/actual/king-long-exterior.jpg",
+            "alt": "كينج لونج — الصورة الخارجية",
+            "width": "1280",
+            "height": "960",
+            "loading": "lazy",
+            "decoding": "async"
+          }
+        ]
+      },
+      {
+        "url": "https://www.wosol.net/en/",
+        "file": "en/index.html",
+        "kind": "html",
+        "checkedAtUtc": "2026-12-05T20:53:07.415708+00:00",
+        "status": 200,
+        "sha256": "c77326522db9aad4622122fbc0e9807cb446cedf07dd0023cd3b1ce16b8d9e70",
+        "bytes": 195396,
+        "matchesKnownProductionBaseline": true,
+        "bodySha256": "6807a5afc6db00d2d4bf95eac63f9512e70fa7c59dcfc0161a504ed40bc24f47",
+        "metadata": [
+          {
+            "name": "robots",
+            "content": "index,follow"
+          },
+          {
+            "property": "og:image",
+            "content": "https://www.wosol.net/assets/social/home-en.jpg"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "WOSOL | Staff & Student Transport in Jeddah and Riyadh"
+          },
+          {
+            "name": "twitter:card",
+            "content": "summary_large_image"
+          },
+          {
+            "name": "twitter:image",
+            "content": "https://www.wosol.net/assets/social/home-en.jpg"
+          }
+        ],
+        "canonical": [
+          "https://www.wosol.net/en/"
+        ],
+        "structuredImageFields": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://www.wosol.net/#organization",
+            "logo": "https://www.wosol.net/assets/profile-2026/logo-brand.svg",
+            "image": "https://www.wosol.net/assets/profile-2026/hero-native.webp"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.wosol.net/#website"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.wosol.net/en/#webpage"
+          }
+        ],
+        "imageCount": 20,
+        "selectedImageAlreadyInHtml": true,
+        "selectedImageHtml": [
+          {
+            "src": "/assets/fleet/actual/king-long-exterior.jpg",
+            "alt": "King Long — Exterior",
+            "width": "1280",
+            "height": "960",
+            "loading": "lazy",
+            "decoding": "async"
+          }
+        ]
+      },
+      {
+        "url": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+        "file": "assets/fleet/actual/king-long-exterior.jpg",
+        "kind": "image",
+        "checkedAtUtc": "2026-12-05T20:53:09.287472+00:00",
+        "status": 200,
+        "sha256": "09ab48bb66c88b378378e65a41452a159f7cde3c8c2a9298085913c9a8901221",
+        "bytes": 75126,
+        "matchesKnownProductionBaseline": true,
+        "format": "JPEG",
+        "width": 1280,
+        "height": 960
+      }
+    ]
+  },
+  "finalVerification": {
+    "hostedMetadata": "passed_both_languages",
+    "desktopAndNarrowView": "passed_at_actual_widths_1910_and_582",
+    "exact390PixelView": "not_verified_viewport_tool_returned_582",
+    "productionUnchangedAfterPreviewDeployment": "passed_read_only_comparison"
+  },
+  "boundaries": {
+    "productionWrites": false,
+    "campaignChanges": false,
+    "formsSent": false,
+    "indexingRequestsSent": false,
+    "imageFilesEdited": false,
+    "googleThumbnailGuaranteed": false,
+    "googleOrBingRecrawlCheckedThisTask": false
+  },
+  "sourceEvidenceSha256": {
+    "local-preservation-evidence.json": "3e63bdf29d32b22b81b08659a38e605fc31a92f54986d90458245e7dae22237f",
+    "independent-baseline-and-image-choice.json": "7d0cdac609af8ebf63f212d21e1b77dfe16e6ebeb7125449eb7386c849c5bef2",
+    "hosted-verification.json": "ad8ab8e5dc1042a2f490a81d4b8d780e4d8a5412b170d558e81686e2ec4aa8ca",
+    "production-after-check.json": "05704bb0e9e80606e3f8e7e307d11b1d26ed9dee2611e440882341fc432c51e5"
+  },
+  "hostedVerification": {
+    "checked_at_riyadh": "2026-12-05",
+    "preview_url": "https://wosol-ui-review.a-m-alyamani.chatgpt.site",
+    "source_commit": "478836df732334642902a3331fd26007d8fc58c5",
+    "deployment_id": "appgdep_6b147a7285d88191bd74267be6eb09e4",
+    "version_id": "appgprj_6ad67faaa8148191a287e91c8d672716~appgver_93cb6b1850f88191bf72e9637ac97540",
+    "deployment_status": "succeeded",
+    "home_ar": {
+      "robots": "noindex,nofollow,max-image-preview:large",
+      "og_image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+      "og_size": [
+        1280,
+        960
+      ],
+      "og_alt": "حافلة كينج لونج من أسطول وسل للنقل",
+      "twitter_same": true,
+      "local_business_same": true,
+      "webpage_primary_image_same": true,
+      "link_count": 120,
+      "linkedin_preserved": true
+    },
+    "home_en": {
+      "robots": "noindex,nofollow,max-image-preview:large",
+      "og_image": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+      "og_size": [
+        1280,
+        960
+      ],
+      "og_alt": "King Long coach from the WOSOL Transportation fleet",
+      "twitter_same": true,
+      "local_business_same": true,
+      "webpage_primary_image_same": true,
+      "link_count": 120,
+      "linkedin_preserved": true
+    },
+    "image_rendered": {
+      "complete": true,
+      "width": 1280,
+      "height": 960
+    },
+    "visual_review": {
+      "desktop_width": 1910,
+      "narrow_actual_width": 582,
+      "narrow_requested_width": 390,
+      "exact_390_verified": false,
+      "no_horizontal_overflow_observed": true,
+      "viewport_reset": true,
+      "body_and_design_unchanged": true
+    },
+    "forms_submitted": false,
+    "indexing_requests_sent": false,
+    "production_changed": false
+  },
+  "productionAfterVerification": {
+    "checkedAtUtc": "2026-12-05T20:58:33.003856+00:00",
+    "readOnly": true,
+    "methods": [
+      "GET"
+    ],
+    "requestCacheBypass": false,
+    "requests": 3,
+    "allProductionResourcesUnchanged": true,
+    "baseline": "independent-baseline-and-image-choice.json",
+    "checks": [
+      {
+        "url": "https://www.wosol.net/",
+        "checkedAtUtc": "2026-12-05T20:58:29.719101+00:00",
+        "beforeSha256": "4aed9fb889e8796523764b5304338076c587dcdbf3d6da5a7d208f6387b7d762",
+        "status": 200,
+        "bytes": 204366,
+        "sha256": "4aed9fb889e8796523764b5304338076c587dcdbf3d6da5a7d208f6387b7d762",
+        "headers": {
+          "date": "Sat, 05 Dec 2026 20:58:31 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "204366",
+          "last-modified": "Sat, 05 Dec 2026 17:50:04 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.938",
+          "accept-ranges": "bytes",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "unchanged": true
+      },
+      {
+        "url": "https://www.wosol.net/en/",
+        "checkedAtUtc": "2026-12-05T20:58:31.733366+00:00",
+        "beforeSha256": "c77326522db9aad4622122fbc0e9807cb446cedf07dd0023cd3b1ce16b8d9e70",
+        "status": 200,
+        "bytes": 195396,
+        "sha256": "c77326522db9aad4622122fbc0e9807cb446cedf07dd0023cd3b1ce16b8d9e70",
+        "headers": {
+          "date": "Sat, 05 Dec 2026 20:58:32 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "content-length": "195396",
+          "last-modified": "Sat, 05 Dec 2026 17:49:20 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "BYPASS",
+          "x-upstream-status": "200",
+          "x-upstream-time": "0.885",
+          "accept-ranges": "bytes",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "unchanged": true
+      },
+      {
+        "url": "https://www.wosol.net/assets/fleet/actual/king-long-exterior.jpg",
+        "checkedAtUtc": "2026-12-05T20:58:32.869405+00:00",
+        "beforeSha256": "09ab48bb66c88b378378e65a41452a159f7cde3c8c2a9298085913c9a8901221",
+        "status": 200,
+        "bytes": 75126,
+        "sha256": "09ab48bb66c88b378378e65a41452a159f7cde3c8c2a9298085913c9a8901221",
+        "headers": {
+          "date": "Sat, 05 Dec 2026 20:58:33 GMT",
+          "content-type": "image/jpeg",
+          "content-length": "75126",
+          "cache-control": "public, max-age=2592000",
+          "expires": "Mon, 04 Jan 2027 15:02:14 GMT",
+          "last-modified": "Thu, 03 Dec 2026 04:49:54 GMT",
+          "x-turbo-charged-by": "LiteSpeed",
+          "x-supersonic-pop": "FRA",
+          "supersonic-cache-status": "HIT",
+          "accept-ranges": "bytes",
+          "alt-svc": "h3=\":443\";ma=60;"
+        },
+        "unchanged": true
+      }
+    ],
+    "websiteModified": false,
+    "formsSent": false,
+    "indexingRequestsSent": false,
+    "checkedAtRiyadh": "2026-12-05T23:58:33.003856+03:00"
+  }
+}
