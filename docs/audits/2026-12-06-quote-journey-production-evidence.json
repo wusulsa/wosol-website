@@ -1,0 +1,1856 @@
+{
+  "status": "PRODUCTION_PUBLISHED_VERIFIED",
+  "reportDateRiyadh": "2026-12-06",
+  "lastVerificationUtc": "2026-12-05T22:33:41.536Z",
+  "lastVerificationRiyadh": "2026-12-06T01:33:41.536000+03:00",
+  "scope": "wosol.net only; category selection, informational quote scope and request journey in Arabic and English",
+  "referenceBaseline": {
+    "capturedAtUtc": "2026-12-05T22:15:54.061867+00:00",
+    "repository": "wusulsa/wosol-website",
+    "branch": "preview/rabigh-bisha-lastmod-20261201",
+    "commit": "2be0ae152594a023466c73d7470e181193b9bd89",
+    "openItemsBlobSha": "ee7e5b4231c7a1bd2a1ba2736f46f7d971b53e29",
+    "openItemsBytes": 66394,
+    "openItemsSha256": "ed4f6ccfdbd6b65041c91a02a36d5246fd9c8c4fa8dcc62507b48fb1496b14a4",
+    "websiteHandoff": {
+      "path": "docs/audits/2026-11-26-wosol-net-handoff-ar.md",
+      "blobSha": "557c0bbbd1356d2c6410018b2f7245307f65fcf0",
+      "latestDatedEntry": "2026-12-02",
+      "newerOpenItemsTakesPrecedence": true
+    },
+    "workflowInspection": {
+      "githubActionsWorkflowPathsAtThisCommit": [],
+      "cpanelYamlBlobSha": "e0dceb908670abafd2609f461a6971859aec064e",
+      "cpanelDeployWouldCopyBroadSiteFiles": true,
+      "cpanelDeployAlsoWritesSecondaryDomainRedirect": true,
+      "cpanelDeploySuitableForThisLimitedWosolNetOnlyTask": false,
+      "serverSidePushHooksInspected": false,
+      "automaticDeployOnAnyPushNotProven": true,
+      "workflowChanged": false
+    },
+    "externalWrites": false
+  },
+  "priorOpenItemsBytesPreserved": 66394,
+  "approvedPreviewSourceCommit": "5fe124d628511ea97ca12d81d4d44253b57c8a9b",
+  "productionScope": {
+    "htmlFiles": 74,
+    "sitemapPages": 72,
+    "additionalExistingPages": [
+      "renewal.html",
+      "subscriber-support.html"
+    ],
+    "newActiveAssets": 5,
+    "totalPublishedFiles": 79,
+    "source": "Fresh production responses patched only by the approved preview delta",
+    "productionI18nReferencePreserved": true,
+    "unexplainedProductionDivergence": 0,
+    "cpanelYamlExecuted": false
+  },
+  "productionContentPreservation": {
+    "pass": true,
+    "files": 74,
+    "allProductionHeadPreservedExceptNewStylesheet": true,
+    "allStaticFormsPreserved": true,
+    "allInlineScriptsAndStylesPreserved": true,
+    "allPublishedPredecessorsMatchBaseline": true,
+    "allResultsMatchApprovedPreviewWithOnlyProductionGuardRobotsI18nDistinctions": true
+  },
+  "independentValidation": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-05T22:21:09.480Z",
+    "pagesPassed": 74,
+    "blockers": [],
+    "assets": [
+      {
+        "file": "css/quote-journey.20261206b.css",
+        "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+        "bytes": 5548,
+        "approvedBytesEqual": true
+      },
+      {
+        "file": "js/main.zoho.journey.20261206.js",
+        "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+        "bytes": 24851,
+        "approvedBytesEqual": true
+      },
+      {
+        "file": "js/quote-service-fields.journey.20261206.js",
+        "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+        "bytes": 27533,
+        "approvedBytesEqual": true
+      },
+      {
+        "file": "js/quote-journey.20261206.js",
+        "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+        "bytes": 12100,
+        "approvedBytesEqual": true
+      },
+      {
+        "file": "js/whatsapp-quote-templates.journey.20261206.js",
+        "sha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+        "bytes": 32647,
+        "approvedBytesEqual": true
+      }
+    ],
+    "preservedProductionNoindexPages": [
+      {
+        "file": "renewal.html",
+        "robots": [
+          "noindex,follow"
+        ],
+        "reason": "Existing production subscriber page; preserved exactly, not a preview leak."
+      },
+      {
+        "file": "subscriber-support.html",
+        "robots": [
+          "noindex,follow"
+        ],
+        "reason": "Existing production subscriber page; preserved exactly, not a preview leak."
+      }
+    ],
+    "archiveEntries": 79,
+    "allRegular0644": true,
+    "directoryEntries": 0
+  },
+  "runtimeIntegration": {
+    "translation": {
+      "bytesEqual": true,
+      "previewSha256": "ae6d1e22052085661b7a2db33a0b814ce81ac120be4c6096e654843b6f60f380",
+      "productionSha256": "ae6d1e22052085661b7a2db33a0b814ce81ac120be4c6096e654843b6f60f380",
+      "previewBytes": 51268,
+      "productionBytes": 51268,
+      "firstDifference": null
+    },
+    "zoho": {
+      "offlinePayloadTest": "PASS",
+      "summaryInExistingMultiLine": true,
+      "existingNotesPreserved": true,
+      "newDedicatedZohoField": false,
+      "existingSubmitScriptByteIdentical": true,
+      "submitted": false,
+      "newAssetNetworkTokens": []
+    },
+    "checkedAtUtc": "2026-12-05T22:20:53.519Z"
+  },
+  "browserProductionQa": {
+    "review_date_riyadh": "2026-12-06",
+    "site": "https://www.wosol.net/",
+    "status": "PASS_PUBLIC_BROWSER_QA",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "actual_css_viewports": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 1440,
+        "height": 1000
+      }
+    ],
+    "viewport_override_reset_after_checks": true,
+    "visual_review": {
+      "categories_both_languages_mobile_desktop": true,
+      "quotation_scope_both_languages_mobile_desktop": true,
+      "form_mobile_and_desktop": true,
+      "no_horizontal_overflow": true,
+      "all_four_real_fleet_images_loaded": true,
+      "desktop_images_aligned": true,
+      "desktop_image_dimensions_css": [
+        267,
+        200.25
+      ],
+      "no_observed_text_overlap": true,
+      "direct_form_access": {
+        "form_top_css": 89.8203125,
+        "navbar_bottom_css": 72,
+        "quote_tab_selected": true
+      },
+      "screenshot_note": "One oversized document clip timed out; viewport screenshots then succeeded and were visually inspected."
+    },
+    "functional_checks": {
+      "coaster_selection_23_including_driver_22_passengers": true,
+      "category_selection_does_not_set_passenger_count": true,
+      "passenger_count_30_advisory_preserves_count_and_category": true,
+      "ar_en_ar_retains_category_capacity_passenger_count_notes": true,
+      "known_city_translates_jeddah_between_languages": true,
+      "driver_only_scope_excludes_vehicle_and_insurance_claims": true,
+      "students_keeps_selector_and_registration_guidance_visible": true,
+      "riyadh_quote_link_opens_employees_and_riyadh": true,
+      "subscriber_footer_links_use_existing_html_paths": true,
+      "whatsapp_local_drafts_both_languages_include_selection_and_form_fields": true,
+      "whatsapp_external_open_or_send": false,
+      "test_notes_and_passenger_count_cleared_after_checks": true
+    },
+    "forms_submitted": false,
+    "crm_receipt_tested": false,
+    "campaigns_changed": false,
+    "indexing_requested": false,
+    "content_preservation_evidence": "report/independent-validation.json",
+    "end_to_end_delivery_limit": "Submission and receipt were intentionally not tested; user prohibited sending forms."
+  },
+  "preferredRollback": {
+    "file": "wosol-quote-journey-20261206-rollback-utc-timestamps.zip",
+    "sha256": "073aed702dca889b597030ed14ea68d0f48cf1ad630da0ada589298c6052a665",
+    "bytes": 637353,
+    "prepublishHtmlFiles": 74,
+    "sourceTimestamps": "Actual prepublish HTTP Last-Modified",
+    "localExtractionPayloadsPassed": 74,
+    "localExtractionTimestampsPassed": 74,
+    "previousRollbackArchiveRetained": true,
+    "appliedToProduction": false
+  },
+  "publishedFileHashes": [
+    {
+      "path": "register.html",
+      "type": "html",
+      "beforeSha256": "8a8d10ae9ef31f30ad24f19254beeaefa7960f56c57d2dc73df3073afe9c2516",
+      "afterSha256": "7ef6cfa8ba0fa80ab9bc509aa1210f4eb212c8e6303aade1a0ff4f57acfb3eb3",
+      "permission": "0644"
+    },
+    {
+      "path": "en/register/index.html",
+      "type": "html",
+      "beforeSha256": "33a22b3fddbe99d73cbfd591fc4fc135a01b2bb5b71224735050df5f85f8f458",
+      "afterSha256": "be66ccf1d22ab73684d4db7d8ca132bae8d67cb04a8b71662b94023176241fdd",
+      "permission": "0644"
+    },
+    {
+      "path": "airport-hotel-transfers.html",
+      "type": "html",
+      "beforeSha256": "679e81cb0065781ebee30dbb0a260363501d73b92e2566e1a0b769b038c7cf7c",
+      "afterSha256": "f16dd112f7633710d33f2060ea2ed45c00c7e6fe666a01ab22603932d599e38c",
+      "permission": "0644"
+    },
+    {
+      "path": "corporate-transport-saudi-arabia.html",
+      "type": "html",
+      "beforeSha256": "47316355fd3ff05a5ac131c963e3290a8a3e657e6dc9abc9d8d778436006d00c",
+      "afterSha256": "66a9c895c654489d0e5e57d67670861078e71e890855bff5198bbb56318a7c6b",
+      "permission": "0644"
+    },
+    {
+      "path": "driver-only-services.html",
+      "type": "html",
+      "beforeSha256": "0511cca6193df92275d88e1772abab12af4472509d3485c300f3438de62ca35b",
+      "afterSha256": "990ae20884912df492d7ac32e28e67d0ac71855ff5670d89b7f33ef36c30ee19",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-dammam.html",
+      "type": "html",
+      "beforeSha256": "577fb8f6b5e5ce3c44e7869a96e7db25234abd118b14f1b2b96738af5c10622e",
+      "afterSha256": "44f4b702b2efbda2f75323da97e83c0b8d615d69378d5f734d89c3706bb8cd07",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-jeddah.html",
+      "type": "html",
+      "beforeSha256": "941330ed787f116082a1b169cec3eb092fdd2729b25b7771521a16d5cf84c283",
+      "afterSha256": "48afe340ce5056a024f7de50f29f2e0c319a9a8a85e0eef39f0f9eb678fc7530",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-madinah.html",
+      "type": "html",
+      "beforeSha256": "9f3e1d196b4f982970484b825570d178e0513a9595b191785333189e1dff7bb5",
+      "afterSha256": "05156f1d5973568b8b1bc0fae5e21eb27dcbc6ecc8675845157bfa6a02dd8a43",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-makkah.html",
+      "type": "html",
+      "beforeSha256": "ade25db97e6c7a39a2f48c2c8c6bf16d3a9db0618a549d089c0060b037688488",
+      "afterSha256": "815610d189578428163436ce0968a17eeed4bb25b355dedafa7cfd79bcdb3af9",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-riyadh.html",
+      "type": "html",
+      "beforeSha256": "0da5c6dd5339836d042529a7609ae9531a2a59fa90acb098c54822f8d536ac5f",
+      "afterSha256": "df13027e5cbe8142630b8c265e71113827293713c03cac112e86e54c939b5fec",
+      "permission": "0644"
+    },
+    {
+      "path": "event-conference-transport.html",
+      "type": "html",
+      "beforeSha256": "fe8419f28d32939d9ecd9f31476a4e6b7952e4ae24e677aba9e26c35745d48c7",
+      "afterSha256": "44a90a4f46274a0d73782e987ad1ce89319a3bcd4b57872db641cec2c18c677f",
+      "permission": "0644"
+    },
+    {
+      "path": "executive-vip-transport.html",
+      "type": "html",
+      "beforeSha256": "df84b68df822632bb8900d95fff8a9b76892fde5f6a103de5adc5f5cdcc4a1ea",
+      "afterSha256": "03c157c56f48f5e6a18b40e7b14cc7a5f181c43a40e0d6f023fc1645f5ad459b",
+      "permission": "0644"
+    },
+    {
+      "path": "index.html",
+      "type": "html",
+      "beforeSha256": "cc1e364c5497fe6da602401b3aaf7a6bd25cb867a3b185bd996605255dea05d2",
+      "afterSha256": "facd2ba4ef0723a03b4859555aeef9ea3a606c3a27e0b476a85645fd39821833",
+      "permission": "0644"
+    },
+    {
+      "path": "intercity-group-transport.html",
+      "type": "html",
+      "beforeSha256": "1676476b59cf64defc67947cdc6f47bdf2092da605f5b2ed8d6919a292a13d2e",
+      "afterSha256": "a504c35d252be13ff7541dc49c7a4e9942b4ba7d56ed27f1ad6742effaf4d50f",
+      "permission": "0644"
+    },
+    {
+      "path": "king-abdulaziz-university-transport.html",
+      "type": "html",
+      "beforeSha256": "e6451a4e930e32da5fbcdb9e28d5f03c41ababee2485622259f3b5135ed01122",
+      "afterSha256": "30a4cb8dfb271f3d2296175ebba918790e87f7a77d8d1fce02df162c87311650",
+      "permission": "0644"
+    },
+    {
+      "path": "private-day-trips.html",
+      "type": "html",
+      "beforeSha256": "955ab5f19de8b140cfdc25475d312867498f0e027d77bb2a65e9b87129421f6a",
+      "afterSha256": "81b7ce5e21b691f38a73994a490b5f64e851fd76e3575bc1eeb624c175a5d54a",
+      "permission": "0644"
+    },
+    {
+      "path": "tourism-transport.html",
+      "type": "html",
+      "beforeSha256": "cb96218e7e0c13915f26c2f8a63fba9a0e27ff03a3eaf15a74d93370ecfe0014",
+      "afterSha256": "3aec0c4c1227304ff71d6b6bc03529496632f18050faa16d7e507028ac98f4e6",
+      "permission": "0644"
+    },
+    {
+      "path": "umrah-visitor-transport.html",
+      "type": "html",
+      "beforeSha256": "f8a00fe25325ed13f7cd01bb67e677d1bc53311704aca2f25922cb900ec59257",
+      "afterSha256": "247cf0cbf79733838085c8560870a977ec043d357aca994235a29ebd89c96ae7",
+      "permission": "0644"
+    },
+    {
+      "path": "vehicle-rental-without-driver.html",
+      "type": "html",
+      "beforeSha256": "2a37842ded5d8fcc130394b80621cf82fe28037936cc21f6cbf695a99d4289a2",
+      "afterSha256": "9decc389050c791a31b31b38d99e678d2ff61fb0d0b80d064eaacef428837497",
+      "permission": "0644"
+    },
+    {
+      "path": "workforce-project-transport.html",
+      "type": "html",
+      "beforeSha256": "a4b7647ecb68190f2afb5497c6c33fa9c368429a7534ff351df62f88869ad4f8",
+      "afterSha256": "ca1051867f3ebc6e09f56cd39dfbe419e67ecc595c64c29c50a7e910eb3ebc20",
+      "permission": "0644"
+    },
+    {
+      "path": "en/index.html",
+      "type": "html",
+      "beforeSha256": "5192aa2c6a94b3ca8b313cc187d612125002bae14393462bce1d38285705c6d7",
+      "afterSha256": "ff9b7576fdd20d051694c261e65f379ac4df0c38ad5eb8583e3957b28f2d4030",
+      "permission": "0644"
+    },
+    {
+      "path": "en/airport-hotel-transfers/index.html",
+      "type": "html",
+      "beforeSha256": "5ee76e78472b1f73f7765aae0b869071f2bd527678046d47ce4bbfae4c550b94",
+      "afterSha256": "0a70460836d6d78d474e10cb66fe27ed8f9ccc57f224762f263670d1c6b6e5b7",
+      "permission": "0644"
+    },
+    {
+      "path": "en/corporate-transport-saudi-arabia/index.html",
+      "type": "html",
+      "beforeSha256": "b9aac83ee71f4d2ff633d7709044a79d077c360d2c152d5447e6f97984454b1d",
+      "afterSha256": "0aae040bc5abe81883c4682e85ee7bf0915641c8a38f09b4fc7da1857eeefa55",
+      "permission": "0644"
+    },
+    {
+      "path": "en/driver-only-services/index.html",
+      "type": "html",
+      "beforeSha256": "bd61fcf799daa294f400526a1f684a4ea8806626162a30a15f6e01558ea340f6",
+      "afterSha256": "7dd2c49238d4cd906d4a2b703b51a4f02c5201aafdd1b26fe698b19d3c8c6686",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-dammam/index.html",
+      "type": "html",
+      "beforeSha256": "4b0ccbcd04b7cd8fbffb5618484fcc217285e39ffa7eef9b3a3bf2b578018bd3",
+      "afterSha256": "76b6e722a2598b898841cc7f7f698408c81cf92f767cea1191fa596b62b766fb",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-jeddah/index.html",
+      "type": "html",
+      "beforeSha256": "bb12fa737ac2950c6164718e4dd1f84fad96b12b9410ed6c160589b09412f9dc",
+      "afterSha256": "7ab646c9962eb67ddb81f431b125e1ff86c55a662593c60c0fa8e9ec5b94b0de",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-madinah/index.html",
+      "type": "html",
+      "beforeSha256": "0e023185df175efd6fb722718c222f1b3d594466f60bc0ba8ad3b9a07eeed6d8",
+      "afterSha256": "d2db7176264491e20389c763723e3841d050cc9eeb17efc636a660347b7f3a12",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-makkah/index.html",
+      "type": "html",
+      "beforeSha256": "2324511ec1d3b0799d4c4a931f54db2235c9e7e343a2962b9702814b553f450f",
+      "afterSha256": "b440c1cd6f803d0a90bc920aa4d7ac17a255bef7db9e54b1a254ea58e66868eb",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-riyadh/index.html",
+      "type": "html",
+      "beforeSha256": "17fabdd2014784cab836d40bab77826e4290738530224d21572463173bdcfb1a",
+      "afterSha256": "566367c7ca86baab1892c7196cc8f0142bc6b2531cc5b831df9266eb3796c35e",
+      "permission": "0644"
+    },
+    {
+      "path": "en/event-conference-transport/index.html",
+      "type": "html",
+      "beforeSha256": "2e8f3f0612af3bfe9e96ab30e3de1ba86afec2463eb078161ea10dc5b3aec178",
+      "afterSha256": "12ea604842faa95377f4921ae8ee9e7813fca72e8c26676ca98a15a5f50f8bbc",
+      "permission": "0644"
+    },
+    {
+      "path": "en/executive-vip-transport/index.html",
+      "type": "html",
+      "beforeSha256": "35f3b9c727972024d4dd8db1230baa1a461d69ec26af1a7aef76d6865a419cf8",
+      "afterSha256": "b5eb7d46411b1498bf586d15c5d72231aa88d74582f614465e80eae268dd13cb",
+      "permission": "0644"
+    },
+    {
+      "path": "en/intercity-group-transport/index.html",
+      "type": "html",
+      "beforeSha256": "8d01a45ad98fd313251e697b4261d3481b10365a1384b2c060fd806d173c5168",
+      "afterSha256": "8cff220f55d83aa54db902b91f5537f2cd0541f9678b6ba89d3de1b384d4ab6d",
+      "permission": "0644"
+    },
+    {
+      "path": "en/king-abdulaziz-university-transport/index.html",
+      "type": "html",
+      "beforeSha256": "c43a51a1ffacccc14240d7f1585ebc899da1d902e0749f92669cd02caa888de6",
+      "afterSha256": "f36f867a979369be096a7c3e216d99c1a5be83ba914d017917896c13351859a4",
+      "permission": "0644"
+    },
+    {
+      "path": "en/private-day-trips/index.html",
+      "type": "html",
+      "beforeSha256": "d0d8f548d1a435e0291457a8d850d2dca45b3b6cb41fefcb6d4f57fa6ccec9d1",
+      "afterSha256": "aa12df5ce2cecb46baf296fd98f1f8b6875f9181e0cffb38886e4f0b71714e81",
+      "permission": "0644"
+    },
+    {
+      "path": "en/tourism-transport/index.html",
+      "type": "html",
+      "beforeSha256": "2feafa8169379768c96c3935afc98a066b556e2937e64fa3e61e473824ace45f",
+      "afterSha256": "42499fe6b5b034a7f754f6cf1958bf7a116fe12edd21d86a0b2a48f37098e05f",
+      "permission": "0644"
+    },
+    {
+      "path": "en/umrah-visitor-transport/index.html",
+      "type": "html",
+      "beforeSha256": "278ed155961e55c1a16efe04b4bccfbd5adcfa32e6e3811f72e445ea60bd0391",
+      "afterSha256": "78d6e7d3b60a2f9ef6c8c54ca688ec733cfc79c42d3429a92aeb4c57c6c65eb4",
+      "permission": "0644"
+    },
+    {
+      "path": "en/vehicle-rental-without-driver/index.html",
+      "type": "html",
+      "beforeSha256": "2cf228b95806c3b2e76f8dc670d53e8f2a61ee9c705020bdacc38e32828f536b",
+      "afterSha256": "8c4b7c2837d9e5e5bdecb15662df498913215c39d6ce4960cd994586c17acb88",
+      "permission": "0644"
+    },
+    {
+      "path": "en/workforce-project-transport/index.html",
+      "type": "html",
+      "beforeSha256": "7f29cd88bf69b4111f38add7ce1b4a8e2c7c521670c1aa6f4643ea633f2a8906",
+      "afterSha256": "8503090246b4a06988bf5f5066d1b9e1497b198c6b294ba5f8ff06ed58aa1f76",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-neom.html",
+      "type": "html",
+      "beforeSha256": "8f101e4b3318b9cae60f691764fd42e94acd849938dfb704a0414a151b9e5fb1",
+      "afterSha256": "92d9644ba4ee5149db67bdb764a20571dfcfda211a8f8a244bb809cc9e4b4c43",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-neom/index.html",
+      "type": "html",
+      "beforeSha256": "2945532fbc42ff42be730155be3c9d3c09d912bc1d4f99bae2b2f85fa430e0e0",
+      "afterSha256": "5ac97138e11936400f523768dfc02a2cac44baa248172a026ea8e3cf1bb21596",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-al-baha.html",
+      "type": "html",
+      "beforeSha256": "931614d77b019f813e6fb2183e651333a9c03d96be11b1e36c746e773770d5c4",
+      "afterSha256": "d77721cf37eba6d66b4879a23b169a41a0f84df58ddc151143e00455b20d2d35",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-al-baha/index.html",
+      "type": "html",
+      "beforeSha256": "09ebbcae4281865c8cc4ec65a47e20796d3a30745c41782e2cfc1ecc7bdc9a57",
+      "afterSha256": "16e60db7ac9345a6531fcdb235a0bea00a9f1340b2cdf38acfce314dbbf3911e",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-alula.html",
+      "type": "html",
+      "beforeSha256": "f7a954f93cd9943ab7e985f8f24c797e7f0bf8b8eded2cfe89f74e49052e7abc",
+      "afterSha256": "b1430739a4b140ec663bab78026d4348d6f642dccadded69cca4cafd4cf6acf0",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-alula/index.html",
+      "type": "html",
+      "beforeSha256": "97b59ce15e39a7a65861b2abf836eac473d506d41113d63adbb597673d5db19e",
+      "afterSha256": "b4a5ba19db88e4b8acdb251663224b8f1351301d09ce64960cf214fc8f951db6",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-al-khobar.html",
+      "type": "html",
+      "beforeSha256": "758ff19e53b881b3e9a9de242bd999674a4bcdbab5af7a1d161006dbc9812ca2",
+      "afterSha256": "8de66cc08b954ed3b1d4a89df014d218ae2da374e08c29ff9c4d8bc3af42c24d",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-al-khobar/index.html",
+      "type": "html",
+      "beforeSha256": "68fcf696e64f39570c03990ce7feb25f4604afc8149b1873509419cfaad6ba21",
+      "afterSha256": "7a3a3835d8011dc867781a120514aecf9fe71ea1146b3e70a23347c13a10410f",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-buraydah.html",
+      "type": "html",
+      "beforeSha256": "87a34cdf75d3231d128bac9dba5e22fbde022607e27ba9430969746bbbcc986f",
+      "afterSha256": "03d19a74b4ae4db3df349a8787e1831a59694a0350440da15e8504557195e594",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-buraydah/index.html",
+      "type": "html",
+      "beforeSha256": "18fe6164945faac920f895eaaba2f9c28852194b00cc4e8dd641e60106add7eb",
+      "afterSha256": "29714789e295bf0c35a83951e278eb7645eb4b7fa4da16d406bf5a7e6682a018",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-rabigh.html",
+      "type": "html",
+      "beforeSha256": "48e8ebe122ffad89a79197d34020c30e20322e7eeb3494d9fd66ff61fd3a1086",
+      "afterSha256": "126c86c3dcc35ed95a740aff81269f35a3aa19b08e3e9d01b49dd5ada8f53eed",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-rabigh/index.html",
+      "type": "html",
+      "beforeSha256": "2f2d47710a9a474a4306842f89c0e5f96a6b590166f807799a68bca671dae8f1",
+      "afterSha256": "f91ce5d7e85845a3f5218ec6c1e40338eca8ff6a4857badd17874edaba3709d6",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-al-qassim.html",
+      "type": "html",
+      "beforeSha256": "a0eee9484cb0f3ca8aa5ab1b5e943e984faab462eac6aefaa7223e891cc991ba",
+      "afterSha256": "5cff3c032670f22068b7cb0965d7a2b1a63964b6b85710a799473aa8c5d4830f",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-al-qassim/index.html",
+      "type": "html",
+      "beforeSha256": "d262d32f2369397c2fbe5be9d9b9a1b863f650948e525ee5527a5cd80e9aa0d5",
+      "afterSha256": "d9a760f32b79a4fca0191dc622a8dd79c52ca44246c465281f9ae6912dcdb4b1",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-bisha.html",
+      "type": "html",
+      "beforeSha256": "92f064c5df29ee6d0fef8c36e6967c2aecc201a23f006c0a249e3526f70441b1",
+      "afterSha256": "7691fef223af376d5a7f34f8ba915339908bc1b99efa0aa3530c3f09339e6451",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-bisha/index.html",
+      "type": "html",
+      "beforeSha256": "a6c657414c57687dd7b48d38d33744f068a4df8fbe709707f59f78a232928afc",
+      "afterSha256": "24072158741ccb05b510954995ccc8da8c0b965b604d45fe7170610cb2354a1c",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-umluj.html",
+      "type": "html",
+      "beforeSha256": "a28e2b108656cd07ba177642e8cc7d9138d04b1611e0979f0590856ff66cde83",
+      "afterSha256": "810c176d5e532a56cae42405e64ac608798a2b1fcb906c1ab0fa51e6eabc89d9",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-umluj/index.html",
+      "type": "html",
+      "beforeSha256": "13bf80816b449675988ac55a95f382b366ec2472c73dfe4f2cb111b4eab3ca14",
+      "afterSha256": "fa8af3ad72d794cba841ee59347d7a1a8a64e95c33cd61499828259cea8f17f3",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-tabuk.html",
+      "type": "html",
+      "beforeSha256": "c154cd40e2c7f84bdefbd1897770e775d4122705e789a534ce4d7ceed3371be2",
+      "afterSha256": "031bea6b0c0a232fd1be61599c8179c8ae392f44d7730db0e02021761fcca55f",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-tabuk/index.html",
+      "type": "html",
+      "beforeSha256": "dc83055bffec52fbc953d82599327a8022653ffea169c3e032b8f40dfc229723",
+      "afterSha256": "6b21d3bc3d156253c059a4870a46ed7bd032e959cdf27c8ff7192af1f4eb6230",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-king-abdullah-economic-city.html",
+      "type": "html",
+      "beforeSha256": "f566b271ae5d384dfcabb2125b2462bcd99eeaa2d264ed482343e949653d4e2c",
+      "afterSha256": "0d7b15a7b7d84fb018e05c5d40ad0916bb5176364a77bb3847b6cc34857b165f",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "type": "html",
+      "beforeSha256": "7434984ad2f56e170152979318c5bdda77674ef3257153d09de62b0aae06b04c",
+      "afterSha256": "00e12ecf369e94e1a8b372d6c3e19af8085df474db388145d38fedbb38352def",
+      "permission": "0644"
+    },
+    {
+      "path": "employee-transport-amaala.html",
+      "type": "html",
+      "beforeSha256": "114c36045fc6babf2439f5d5d744210a98eff8a636a85ab3822d891a712c34a1",
+      "afterSha256": "26da1c25716755d4e7c59e1dd1a52fdd00c30ad74aa96fa981166e5ae3d25708",
+      "permission": "0644"
+    },
+    {
+      "path": "en/employee-transport-amaala/index.html",
+      "type": "html",
+      "beforeSha256": "8a3497b68b33a7040d451b11ce3bbf0809e8a24603e7e3d5718a0538af2ccf66",
+      "afterSha256": "f1c4317de8f584d5871d9c50db7876b40859c1c9257c42f9b62aaf3f2d906d84",
+      "permission": "0644"
+    },
+    {
+      "path": "news-rehlat-manafe.html",
+      "type": "html",
+      "beforeSha256": "40e4fe8a31c54163ea6b91a145490792c39afd5b4bb1734afeb880ce4800b95e",
+      "afterSha256": "2452955159ee0f13b88d2e4d91572bf65eeeb14ec1ac27475fb640906974a5bf",
+      "permission": "0644"
+    },
+    {
+      "path": "en/news-rehlat-manafe.html",
+      "type": "html",
+      "beforeSha256": "49fdd930af6544e86919de1973a987e58dfe0510e8e4cd36b6afa7c1dedcbfe8",
+      "afterSha256": "1e2acaed46093605257f14911534de45a4dc213227cc04641fe08857f3e2bfeb",
+      "permission": "0644"
+    },
+    {
+      "path": "news-hadiyah-alkhair.html",
+      "type": "html",
+      "beforeSha256": "c116af6697e298936705b8c79aed49188cf6231d10ff1dd0c309a2f6d001e942",
+      "afterSha256": "49b4373717110fa42175462e65dddecc7379481bc6fca6396aacb2b8cef7d222",
+      "permission": "0644"
+    },
+    {
+      "path": "en/news-hadiyah-alkhair.html",
+      "type": "html",
+      "beforeSha256": "b4609d3e9a53611ed62340896476eb606294aca16fab39e96b73aea45a704146",
+      "afterSha256": "63a1f7a5e191439da17491883a5ad59f93821a7ba8ceeea4e480fcf46dd30ba3",
+      "permission": "0644"
+    },
+    {
+      "path": "choosing-employee-transport-bus.html",
+      "type": "html",
+      "beforeSha256": "6c03d186edb5eea85a6fc3ceddbe733a1772ef6ddfb2e820d1e2916233b05a5a",
+      "afterSha256": "36fb060d9cd88afe5c2ae4aadc9b809f600271ea944edfd126be10efa2667d48",
+      "permission": "0644"
+    },
+    {
+      "path": "comparing-employee-transport-quotes.html",
+      "type": "html",
+      "beforeSha256": "459969eade3f0f455c1260d68817dc60f0060bc4b1ebcd9818098a1afb4428ad",
+      "afterSha256": "70c9dcc1104355c0b6b64a8414d207fc8d82a6f06a0dae600d8c660429e370e9",
+      "permission": "0644"
+    },
+    {
+      "path": "en/choosing-employee-transport-bus/index.html",
+      "type": "html",
+      "beforeSha256": "29dbfb848930b5f5e6674129fd31ec0f3f0c8a41f5a8aa1df4d332fc2a0207fe",
+      "afterSha256": "5c27372680d9be1b271047e13466a786c658b8adb8b67d8dba16c509f49ec82b",
+      "permission": "0644"
+    },
+    {
+      "path": "en/comparing-employee-transport-quotes/index.html",
+      "type": "html",
+      "beforeSha256": "fe6de9693f4ef664b9aeb6b8bbc322fe4674f97fe2b44110f137e4268f61703b",
+      "afterSha256": "9dfe34835e8ac5a17e2a435b470f8c304251559ec3516da1c3ce086d349418d2",
+      "permission": "0644"
+    },
+    {
+      "path": "en/school-transport/index.html",
+      "type": "html",
+      "beforeSha256": "156398f8600d7b9c935049b2cfd08cb250ae25c4fec18279c3d51ed90697fa8d",
+      "afterSha256": "4a594af483089f11dd48ae87dfba3153cb4d6490a6026e6103514a1d49227a93",
+      "permission": "0644"
+    },
+    {
+      "path": "school-transport.html",
+      "type": "html",
+      "beforeSha256": "f5824154f8a1b56c86f50a8c56d6a8cc24604f1262bd1278387e1e44f109b8ab",
+      "afterSha256": "cde16828b109f218018840c0d995f81640b790180b36b8001317561011fdcc76",
+      "permission": "0644"
+    },
+    {
+      "path": "renewal.html",
+      "type": "html",
+      "beforeSha256": "01500b2bd64aadd2437f719c53068b9450661727322bc7ba1b43b191180a5679",
+      "afterSha256": "b433c59f73b0c51ea37c0aaa9704b207e002a4cdb2bd17e0e0b601144047b1bf",
+      "permission": "0644"
+    },
+    {
+      "path": "subscriber-support.html",
+      "type": "html",
+      "beforeSha256": "eb987d506b8de45cdb0be3df4d2acc2cad1896656955f51411e02a7488d57cb7",
+      "afterSha256": "e1321b9f85deeebcddbd2bcb7cebdfc8a52214fa88f5fdf23ede27ec232f5603",
+      "permission": "0644"
+    },
+    {
+      "path": "css/quote-journey.20261206b.css",
+      "type": "asset",
+      "afterSha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+      "permission": "0644"
+    },
+    {
+      "path": "js/main.zoho.journey.20261206.js",
+      "type": "asset",
+      "afterSha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+      "permission": "0644"
+    },
+    {
+      "path": "js/quote-journey.20261206.js",
+      "type": "asset",
+      "afterSha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+      "permission": "0644"
+    },
+    {
+      "path": "js/quote-service-fields.journey.20261206.js",
+      "type": "asset",
+      "afterSha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+      "permission": "0644"
+    },
+    {
+      "path": "js/whatsapp-quote-templates.journey.20261206.js",
+      "type": "asset",
+      "afterSha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+      "permission": "0644"
+    }
+  ],
+  "publicPostcorrectionVerification": {
+    "mode": "after",
+    "status": "PASS",
+    "generatedAtUtc": "2026-12-05T22:32:16.417Z",
+    "method": "GET",
+    "cacheBypassRequested": false,
+    "queryCacheBusterUsed": false,
+    "literalDeployedVersionQueriesChecked": 4,
+    "repeatNormalGetForHomepagesAndAssets": 7,
+    "htmlPages": 74,
+    "assets": 5,
+    "protectedPublicFiles": 2,
+    "total": 92,
+    "passed": 92
+  },
+  "publicCheckResults": [
+    {
+      "path": "register.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "7ef6cfa8ba0fa80ab9bc509aa1210f4eb212c8e6303aade1a0ff4f57acfb3eb3",
+      "pass": true
+    },
+    {
+      "path": "en/register/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "be66ccf1d22ab73684d4db7d8ca132bae8d67cb04a8b71662b94023176241fdd",
+      "pass": true
+    },
+    {
+      "path": "airport-hotel-transfers.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "f16dd112f7633710d33f2060ea2ed45c00c7e6fe666a01ab22603932d599e38c",
+      "pass": true
+    },
+    {
+      "path": "corporate-transport-saudi-arabia.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "66a9c895c654489d0e5e57d67670861078e71e890855bff5198bbb56318a7c6b",
+      "pass": true
+    },
+    {
+      "path": "driver-only-services.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "990ae20884912df492d7ac32e28e67d0ac71855ff5670d89b7f33ef36c30ee19",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-dammam.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "44f4b702b2efbda2f75323da97e83c0b8d615d69378d5f734d89c3706bb8cd07",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-jeddah.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "48afe340ce5056a024f7de50f29f2e0c319a9a8a85e0eef39f0f9eb678fc7530",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-madinah.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "05156f1d5973568b8b1bc0fae5e21eb27dcbc6ecc8675845157bfa6a02dd8a43",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-makkah.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "815610d189578428163436ce0968a17eeed4bb25b355dedafa7cfd79bcdb3af9",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-riyadh.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "df13027e5cbe8142630b8c265e71113827293713c03cac112e86e54c939b5fec",
+      "pass": true
+    },
+    {
+      "path": "event-conference-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "44a90a4f46274a0d73782e987ad1ce89319a3bcd4b57872db641cec2c18c677f",
+      "pass": true
+    },
+    {
+      "path": "executive-vip-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "03c157c56f48f5e6a18b40e7b14cc7a5f181c43a40e0d6f023fc1645f5ad459b",
+      "pass": true
+    },
+    {
+      "path": "index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "facd2ba4ef0723a03b4859555aeef9ea3a606c3a27e0b476a85645fd39821833",
+      "pass": true
+    },
+    {
+      "path": "intercity-group-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "a504c35d252be13ff7541dc49c7a4e9942b4ba7d56ed27f1ad6742effaf4d50f",
+      "pass": true
+    },
+    {
+      "path": "king-abdulaziz-university-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "30a4cb8dfb271f3d2296175ebba918790e87f7a77d8d1fce02df162c87311650",
+      "pass": true
+    },
+    {
+      "path": "private-day-trips.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "81b7ce5e21b691f38a73994a490b5f64e851fd76e3575bc1eeb624c175a5d54a",
+      "pass": true
+    },
+    {
+      "path": "tourism-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "3aec0c4c1227304ff71d6b6bc03529496632f18050faa16d7e507028ac98f4e6",
+      "pass": true
+    },
+    {
+      "path": "umrah-visitor-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "247cf0cbf79733838085c8560870a977ec043d357aca994235a29ebd89c96ae7",
+      "pass": true
+    },
+    {
+      "path": "vehicle-rental-without-driver.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "9decc389050c791a31b31b38d99e678d2ff61fb0d0b80d064eaacef428837497",
+      "pass": true
+    },
+    {
+      "path": "workforce-project-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "ca1051867f3ebc6e09f56cd39dfbe419e67ecc595c64c29c50a7e910eb3ebc20",
+      "pass": true
+    },
+    {
+      "path": "en/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "ff9b7576fdd20d051694c261e65f379ac4df0c38ad5eb8583e3957b28f2d4030",
+      "pass": true
+    },
+    {
+      "path": "en/airport-hotel-transfers/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "0a70460836d6d78d474e10cb66fe27ed8f9ccc57f224762f263670d1c6b6e5b7",
+      "pass": true
+    },
+    {
+      "path": "en/corporate-transport-saudi-arabia/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "0aae040bc5abe81883c4682e85ee7bf0915641c8a38f09b4fc7da1857eeefa55",
+      "pass": true
+    },
+    {
+      "path": "en/driver-only-services/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "7dd2c49238d4cd906d4a2b703b51a4f02c5201aafdd1b26fe698b19d3c8c6686",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-dammam/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "76b6e722a2598b898841cc7f7f698408c81cf92f767cea1191fa596b62b766fb",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-jeddah/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "7ab646c9962eb67ddb81f431b125e1ff86c55a662593c60c0fa8e9ec5b94b0de",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-madinah/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "d2db7176264491e20389c763723e3841d050cc9eeb17efc636a660347b7f3a12",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-makkah/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "b440c1cd6f803d0a90bc920aa4d7ac17a255bef7db9e54b1a254ea58e66868eb",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-riyadh/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "566367c7ca86baab1892c7196cc8f0142bc6b2531cc5b831df9266eb3796c35e",
+      "pass": true
+    },
+    {
+      "path": "en/event-conference-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "12ea604842faa95377f4921ae8ee9e7813fca72e8c26676ca98a15a5f50f8bbc",
+      "pass": true
+    },
+    {
+      "path": "en/executive-vip-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "b5eb7d46411b1498bf586d15c5d72231aa88d74582f614465e80eae268dd13cb",
+      "pass": true
+    },
+    {
+      "path": "en/intercity-group-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "8cff220f55d83aa54db902b91f5537f2cd0541f9678b6ba89d3de1b384d4ab6d",
+      "pass": true
+    },
+    {
+      "path": "en/king-abdulaziz-university-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "f36f867a979369be096a7c3e216d99c1a5be83ba914d017917896c13351859a4",
+      "pass": true
+    },
+    {
+      "path": "en/private-day-trips/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "aa12df5ce2cecb46baf296fd98f1f8b6875f9181e0cffb38886e4f0b71714e81",
+      "pass": true
+    },
+    {
+      "path": "en/tourism-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "42499fe6b5b034a7f754f6cf1958bf7a116fe12edd21d86a0b2a48f37098e05f",
+      "pass": true
+    },
+    {
+      "path": "en/umrah-visitor-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "78d6e7d3b60a2f9ef6c8c54ca688ec733cfc79c42d3429a92aeb4c57c6c65eb4",
+      "pass": true
+    },
+    {
+      "path": "en/vehicle-rental-without-driver/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "8c4b7c2837d9e5e5bdecb15662df498913215c39d6ce4960cd994586c17acb88",
+      "pass": true
+    },
+    {
+      "path": "en/workforce-project-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "8503090246b4a06988bf5f5066d1b9e1497b198c6b294ba5f8ff06ed58aa1f76",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-neom.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "92d9644ba4ee5149db67bdb764a20571dfcfda211a8f8a244bb809cc9e4b4c43",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-neom/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "5ac97138e11936400f523768dfc02a2cac44baa248172a026ea8e3cf1bb21596",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-al-baha.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "d77721cf37eba6d66b4879a23b169a41a0f84df58ddc151143e00455b20d2d35",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-al-baha/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "16e60db7ac9345a6531fcdb235a0bea00a9f1340b2cdf38acfce314dbbf3911e",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-alula.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "b1430739a4b140ec663bab78026d4348d6f642dccadded69cca4cafd4cf6acf0",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-alula/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "b4a5ba19db88e4b8acdb251663224b8f1351301d09ce64960cf214fc8f951db6",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-al-khobar.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "8de66cc08b954ed3b1d4a89df014d218ae2da374e08c29ff9c4d8bc3af42c24d",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-al-khobar/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "7a3a3835d8011dc867781a120514aecf9fe71ea1146b3e70a23347c13a10410f",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-buraydah.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "03d19a74b4ae4db3df349a8787e1831a59694a0350440da15e8504557195e594",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-buraydah/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "29714789e295bf0c35a83951e278eb7645eb4b7fa4da16d406bf5a7e6682a018",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-rabigh.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "126c86c3dcc35ed95a740aff81269f35a3aa19b08e3e9d01b49dd5ada8f53eed",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-rabigh/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "f91ce5d7e85845a3f5218ec6c1e40338eca8ff6a4857badd17874edaba3709d6",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-al-qassim.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "5cff3c032670f22068b7cb0965d7a2b1a63964b6b85710a799473aa8c5d4830f",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-al-qassim/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "d9a760f32b79a4fca0191dc622a8dd79c52ca44246c465281f9ae6912dcdb4b1",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-bisha.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "7691fef223af376d5a7f34f8ba915339908bc1b99efa0aa3530c3f09339e6451",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-bisha/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "24072158741ccb05b510954995ccc8da8c0b965b604d45fe7170610cb2354a1c",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-umluj.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "810c176d5e532a56cae42405e64ac608798a2b1fcb906c1ab0fa51e6eabc89d9",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-umluj/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "fa8af3ad72d794cba841ee59347d7a1a8a64e95c33cd61499828259cea8f17f3",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-tabuk.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "031bea6b0c0a232fd1be61599c8179c8ae392f44d7730db0e02021761fcca55f",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-tabuk/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "6b21d3bc3d156253c059a4870a46ed7bd032e959cdf27c8ff7192af1f4eb6230",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-king-abdullah-economic-city.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "0d7b15a7b7d84fb018e05c5d40ad0916bb5176364a77bb3847b6cc34857b165f",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-king-abdullah-economic-city/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "00e12ecf369e94e1a8b372d6c3e19af8085df474db388145d38fedbb38352def",
+      "pass": true
+    },
+    {
+      "path": "employee-transport-amaala.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "26da1c25716755d4e7c59e1dd1a52fdd00c30ad74aa96fa981166e5ae3d25708",
+      "pass": true
+    },
+    {
+      "path": "en/employee-transport-amaala/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "f1c4317de8f584d5871d9c50db7876b40859c1c9257c42f9b62aaf3f2d906d84",
+      "pass": true
+    },
+    {
+      "path": "news-rehlat-manafe.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "2452955159ee0f13b88d2e4d91572bf65eeeb14ec1ac27475fb640906974a5bf",
+      "pass": true
+    },
+    {
+      "path": "en/news-rehlat-manafe.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "1e2acaed46093605257f14911534de45a4dc213227cc04641fe08857f3e2bfeb",
+      "pass": true
+    },
+    {
+      "path": "news-hadiyah-alkhair.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "49b4373717110fa42175462e65dddecc7379481bc6fca6396aacb2b8cef7d222",
+      "pass": true
+    },
+    {
+      "path": "en/news-hadiyah-alkhair.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "63a1f7a5e191439da17491883a5ad59f93821a7ba8ceeea4e480fcf46dd30ba3",
+      "pass": true
+    },
+    {
+      "path": "choosing-employee-transport-bus.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "36fb060d9cd88afe5c2ae4aadc9b809f600271ea944edfd126be10efa2667d48",
+      "pass": true
+    },
+    {
+      "path": "comparing-employee-transport-quotes.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "70c9dcc1104355c0b6b64a8414d207fc8d82a6f06a0dae600d8c660429e370e9",
+      "pass": true
+    },
+    {
+      "path": "en/choosing-employee-transport-bus/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "5c27372680d9be1b271047e13466a786c658b8adb8b67d8dba16c509f49ec82b",
+      "pass": true
+    },
+    {
+      "path": "en/comparing-employee-transport-quotes/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "9dfe34835e8ac5a17e2a435b470f8c304251559ec3516da1c3ce086d349418d2",
+      "pass": true
+    },
+    {
+      "path": "en/school-transport/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "4a594af483089f11dd48ae87dfba3153cb4d6490a6026e6103514a1d49227a93",
+      "pass": true
+    },
+    {
+      "path": "school-transport.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "cde16828b109f218018840c0d995f81640b790180b36b8001317561011fdcc76",
+      "pass": true
+    },
+    {
+      "path": "renewal.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "b433c59f73b0c51ea37c0aaa9704b207e002a4cdb2bd17e0e0b601144047b1bf",
+      "pass": true
+    },
+    {
+      "path": "subscriber-support.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "e1321b9f85deeebcddbd2bcb7cebdfc8a52214fa88f5fdf23ede27ec232f5603",
+      "pass": true
+    },
+    {
+      "path": "css/quote-journey.20261206b.css",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+      "pass": true
+    },
+    {
+      "path": "js/main.zoho.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+      "pass": true
+    },
+    {
+      "path": "js/quote-journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+      "pass": true
+    },
+    {
+      "path": "js/quote-service-fields.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+      "pass": true
+    },
+    {
+      "path": "js/whatsapp-quote-templates.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+      "pass": true
+    },
+    {
+      "path": "sitemap.xml",
+      "kind": "protected",
+      "status": 200,
+      "sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+      "pass": true
+    },
+    {
+      "path": "robots.txt",
+      "kind": "protected",
+      "status": 200,
+      "sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+      "pass": true
+    },
+    {
+      "path": "css/quote-journey.20261206b.css?v=3",
+      "kind": "literal_deployed_version_reference",
+      "status": 200,
+      "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+      "pass": true
+    },
+    {
+      "path": "js/quote-journey.20261206.js?v=3",
+      "kind": "literal_deployed_version_reference",
+      "status": 200,
+      "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+      "pass": true
+    },
+    {
+      "path": "js/main.zoho.journey.20261206.js?v=form-review-20261203",
+      "kind": "literal_deployed_version_reference",
+      "status": 200,
+      "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+      "pass": true
+    },
+    {
+      "path": "js/quote-service-fields.journey.20261206.js?v=form-review-20261203",
+      "kind": "literal_deployed_version_reference",
+      "status": 200,
+      "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+      "pass": true
+    },
+    {
+      "path": "index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "facd2ba4ef0723a03b4859555aeef9ea3a606c3a27e0b476a85645fd39821833",
+      "pass": true
+    },
+    {
+      "path": "en/index.html",
+      "kind": "html",
+      "status": 200,
+      "sha256": "ff9b7576fdd20d051694c261e65f379ac4df0c38ad5eb8583e3957b28f2d4030",
+      "pass": true
+    },
+    {
+      "path": "css/quote-journey.20261206b.css",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+      "pass": true
+    },
+    {
+      "path": "js/main.zoho.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+      "pass": true
+    },
+    {
+      "path": "js/quote-journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+      "pass": true
+    },
+    {
+      "path": "js/quote-service-fields.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+      "pass": true
+    },
+    {
+      "path": "js/whatsapp-quote-templates.journey.20261206.js",
+      "kind": "asset",
+      "status": 200,
+      "sha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+      "pass": true
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "sitemap.xml",
+      "url": "https://www.wosol.net/sitemap.xml",
+      "sha256": "0827f6a484859c6b28496785ac2cbf1715b1b171017fe859cf85c457aad10e5a",
+      "status": 200,
+      "willPublish": false
+    },
+    {
+      "path": "robots.txt",
+      "url": "https://www.wosol.net/robots.txt",
+      "sha256": "79e5be69d7655e9871e7f50305eab04701d483354c6c78d2ed3bc54fe9288f8f",
+      "status": 200,
+      "willPublish": false
+    },
+    {
+      "path": ".htaccess",
+      "sha256": "cfa24155d580ef685ce1ba86da5e57b13bdc32f52cf228b258b4ff7f2822f512",
+      "bytes": 11253,
+      "readOnly": true,
+      "willPublish": false,
+      "source": "fresh authenticated cPanel download; no public GET"
+    }
+  ],
+  "hostingObservation": {
+    "review_date_riyadh": "2026-12-06",
+    "scope": "public_html (path omitted)",
+    "root_index_permissions": "0644",
+    "renewal_html_permissions": "0644",
+    "subscriber_support_html_permissions": "0644",
+    "existing_directories_css_js_en_permissions": "0755",
+    "htaccess_permissions": "0644",
+    "htaccess_before_and_after_sha256": "cfa24155d580ef685ce1ba86da5e57b13bdc32f52cf228b258b4ff7f2822f512",
+    "htaccess_byte_identical": true,
+    "timestamp_correction_after_extract": {
+      "root_index_modified_cpanel_display": "Dec 6, 2026, 1:19 AM",
+      "root_index_permissions": "0644",
+      "renewal_and_subscriber_support_modified_cpanel_display": "Dec 6, 2026, 1:19 AM",
+      "new_javascript_files_checked": 4,
+      "all_four_new_javascript_permissions": "0644",
+      "all_four_new_javascript_modified_cpanel_display": "Dec 6, 2026, 1:19 AM",
+      "existing_css_js_en_directories_still": "0755"
+    },
+    "observation_limit": "cPanel permissions sampled for root HTML and existing directories; archive validates all79 file entries0644 and contains no directory entries. No blanket claim of postpublish UI permission inspection for every file.",
+    "extraction_errors": [],
+    "archive_files_outside_document_root": true
+  },
+  "timestampCorrection": {
+    "same79PayloadBytes": true,
+    "namesAndPermissionsUnchanged": true,
+    "correctedArchiveSha256": "626d7abc705ce9e341c92fdd86c195398537678d92a4f9e985c51d17f8468ed2",
+    "contentNotRepublishedWithEdits": true,
+    "mechanism": "UT 0x5455 UTC modification time in local and central headers; DOS fallback adjusted for observed +5h extraction conversion",
+    "earlierHeadersBrieflyStale": true,
+    "finalNormalGetSample": {
+      "generatedAtUtc": "2026-12-05T22:33:41.536Z",
+      "singleFinalPass": true,
+      "method": "GET",
+      "cacheBypassRequested": false,
+      "queryCacheBusterUsed": false,
+      "purgePerformed": false,
+      "total": 11,
+      "contentPassed": 11,
+      "timestampsPassed": 11,
+      "contentStatus": "PASS",
+      "timestampStatus": "PASS",
+      "checks": [
+        {
+          "path": "index.html",
+          "url": "https://www.wosol.net/",
+          "checkedAtUtc": "2026-12-05T22:33:39.562Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:34.000Z",
+          "status": 200,
+          "sha256": "facd2ba4ef0723a03b4859555aeef9ea3a606c3a27e0b476a85645fd39821833",
+          "expectedSha256": "facd2ba4ef0723a03b4859555aeef9ea3a606c3a27e0b476a85645fd39821833",
+          "lastModified": "Sat, 05 Dec 2026 22:19:34 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:40 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:40.746Z",
+          "cacheStatus": "BYPASS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "en/index.html",
+          "url": "https://www.wosol.net/en/",
+          "checkedAtUtc": "2026-12-05T22:33:39.606Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:34.000Z",
+          "status": 200,
+          "sha256": "ff9b7576fdd20d051694c261e65f379ac4df0c38ad5eb8583e3957b28f2d4030",
+          "expectedSha256": "ff9b7576fdd20d051694c261e65f379ac4df0c38ad5eb8583e3957b28f2d4030",
+          "lastModified": "Sat, 05 Dec 2026 22:19:34 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:40 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:40.764Z",
+          "cacheStatus": "BYPASS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "css/quote-journey.20261206b.css",
+          "url": "https://www.wosol.net/css/quote-journey.20261206b.css",
+          "checkedAtUtc": "2026-12-05T22:33:39.609Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+          "expectedSha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:40 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:40.456Z",
+          "cacheStatus": "MISS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/main.zoho.journey.20261206.js",
+          "url": "https://www.wosol.net/js/main.zoho.journey.20261206.js",
+          "checkedAtUtc": "2026-12-05T22:33:40.457Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+          "expectedSha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.001Z",
+          "cacheStatus": "MISS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/quote-journey.20261206.js",
+          "url": "https://www.wosol.net/js/quote-journey.20261206.js",
+          "checkedAtUtc": "2026-12-05T22:33:40.746Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+          "expectedSha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.278Z",
+          "cacheStatus": "MISS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/quote-service-fields.journey.20261206.js",
+          "url": "https://www.wosol.net/js/quote-service-fields.journey.20261206.js",
+          "checkedAtUtc": "2026-12-05T22:33:40.764Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+          "expectedSha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.272Z",
+          "cacheStatus": "MISS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/whatsapp-quote-templates.journey.20261206.js",
+          "url": "https://www.wosol.net/js/whatsapp-quote-templates.journey.20261206.js",
+          "checkedAtUtc": "2026-12-05T22:33:41.002Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+          "expectedSha256": "76c02cd17cc487b562c569feb72ae02b3fc2a30364c504e40f3d85da45dae199",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.536Z",
+          "cacheStatus": "MISS",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "css/quote-journey.20261206b.css?v=3",
+          "url": "https://www.wosol.net/css/quote-journey.20261206b.css?v=3",
+          "checkedAtUtc": "2026-12-05T22:33:41.272Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+          "expectedSha256": "c1f4bc2fdcc5f14472d9ac8626bbc50b58e4ea2f554cb3bfa59e3abd2b82ea22",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.356Z",
+          "cacheStatus": "HIT",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/quote-journey.20261206.js?v=3",
+          "url": "https://www.wosol.net/js/quote-journey.20261206.js?v=3",
+          "checkedAtUtc": "2026-12-05T22:33:41.278Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+          "expectedSha256": "0b2165bd89733142ed893371032d6add0d00103490a6878edaa5f36e18b2ebd5",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.364Z",
+          "cacheStatus": "HIT",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/main.zoho.journey.20261206.js?v=form-review-20261203",
+          "url": "https://www.wosol.net/js/main.zoho.journey.20261206.js?v=form-review-20261203",
+          "checkedAtUtc": "2026-12-05T22:33:41.356Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+          "expectedSha256": "dfa3740d0977a1a969b5764cd36da60f4bb3d090736b040c75730f389ff34f3a",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.443Z",
+          "cacheStatus": "HIT",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        },
+        {
+          "path": "js/quote-service-fields.journey.20261206.js?v=form-review-20261203",
+          "url": "https://www.wosol.net/js/quote-service-fields.journey.20261206.js?v=form-review-20261203",
+          "checkedAtUtc": "2026-12-05T22:33:41.364Z",
+          "expectedLastModifiedUtc": "2026-12-05T22:19:35.000Z",
+          "status": 200,
+          "sha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+          "expectedSha256": "2b12f9c427af1f95a6564a2e8a566efa48fcb08f253f616128f5fdad6a7c02b5",
+          "lastModified": "Sat, 05 Dec 2026 22:19:35 GMT",
+          "responseDate": "Sat, 05 Dec 2026 22:33:41 GMT",
+          "receivedAtUtc": "2026-12-05T22:33:41.450Z",
+          "cacheStatus": "HIT",
+          "pop": "LHR",
+          "contentPass": true,
+          "timestampMatchesExpected": true,
+          "timestampNotFuture": true,
+          "timestampPass": true
+        }
+      ]
+    },
+    "allHtml74TimestampsCorrectAfterCorrection": true,
+    "allCdnsOrFutureTimesProven": false,
+    "purgePerformed": false
+  },
+  "redirectObservation": {
+    "initialCheckTimeUtc": "2026-12-05T22:22:40.971Z",
+    "initialPassed": 7,
+    "initialTotal": 9,
+    "initialFailures": [
+      {
+        "url": "https://www.wosol.net/employee-transport-rabigh.html",
+        "expectedCanonical": "https://www.wosol.net/employee-transport-rabigh",
+        "checkedAtUtc": "2026-12-05T22:22:38.224Z",
+        "chain": [
+          {
+            "url": "https://www.wosol.net/employee-transport-rabigh.html",
+            "status": 200,
+            "location": null,
+            "supersonicCacheStatus": "BYPASS"
+          }
+        ],
+        "finalUrl": "https://www.wosol.net/employee-transport-rabigh.html",
+        "status": 200,
+        "sha256": "126c86c3dcc35ed95a740aff81269f35a3aa19b08e3e9d01b49dd5ada8f53eed",
+        "pass": false
+      },
+      {
+        "url": "http://wosol.net/employee-transport-rabigh.html",
+        "expectedCanonical": "https://www.wosol.net/employee-transport-rabigh",
+        "checkedAtUtc": "2026-12-05T22:22:38.471Z",
+        "chain": [
+          {
+            "url": "http://wosol.net/employee-transport-rabigh.html",
+            "status": 302,
+            "location": "https://wosol.net:443/employee-transport-rabigh.html",
+            "supersonicCacheStatus": null
+          },
+          {
+            "url": "https://wosol.net/employee-transport-rabigh.html",
+            "status": 301,
+            "location": "https://www.wosol.net/employee-transport-rabigh.html",
+            "supersonicCacheStatus": "BYPASS"
+          },
+          {
+            "url": "https://www.wosol.net/employee-transport-rabigh.html",
+            "status": 200,
+            "location": null,
+            "supersonicCacheStatus": "BYPASS"
+          }
+        ],
+        "finalUrl": "https://www.wosol.net/employee-transport-rabigh.html",
+        "status": 200,
+        "sha256": "126c86c3dcc35ed95a740aff81269f35a3aa19b08e3e9d01b49dd5ada8f53eed",
+        "pass": false
+      }
+    ],
+    "repeat": {
+      "readOnly": true,
+      "method": "GET",
+      "cacheBypassRequested": false,
+      "queryCacheBusterUsed": false,
+      "generatedAtUtc": "2026-12-05T22:23:41.602Z",
+      "checks": [
+        {
+          "url": "https://www.wosol.net/employee-transport-rabigh.html",
+          "status": 301,
+          "location": "https://www.wosol.net/employee-transport-rabigh",
+          "sha256": "e8b101a7c7f64aad528cc734513cbeb02243c0af37930dc0f3239749cff184b6",
+          "canonical": null
+        },
+        {
+          "url": "https://www.wosol.net/employee-transport-rabigh/",
+          "status": 301,
+          "location": "https://www.wosol.net/employee-transport-rabigh",
+          "sha256": "e8b101a7c7f64aad528cc734513cbeb02243c0af37930dc0f3239749cff184b6",
+          "canonical": null
+        },
+        {
+          "url": "https://wosol.net/employee-transport-rabigh.html",
+          "status": 301,
+          "location": "https://www.wosol.net/employee-transport-rabigh.html",
+          "sha256": "e8b101a7c7f64aad528cc734513cbeb02243c0af37930dc0f3239749cff184b6",
+          "canonical": null
+        }
+      ]
+    },
+    "htaccessUnchanged": true,
+    "causeProven": false,
+    "followup": "Nonblocking monitoring if transient Rabigh .html HTTP200 recurs; no redirect change made"
+  },
+  "previewPreservationContextOnly": {
+    "notProductionFileCounts": true,
+    "status": "PASS",
+    "originalFiles": 374,
+    "currentFiles": 380,
+    "contentCounts": {
+      "content": {
+        "original": 8726,
+        "retained": 8726,
+        "added": 30
+      },
+      "textRuns": {
+        "original": 12503,
+        "retained": 12503,
+        "added": 114
+      },
+      "faq": {
+        "original": 341,
+        "retained": 341,
+        "added": 0
+      },
+      "images": {
+        "original": 437,
+        "retained": 437,
+        "added": 8
+      },
+      "fields": {
+        "original": 995,
+        "retained": 995,
+        "added": 34
+      },
+      "forms": {
+        "original": 6,
+        "retained": 6,
+        "added": 0
+      },
+      "styles": {
+        "original": 947,
+        "retained": 947,
+        "added": 2
+      },
+      "metadata": {
+        "original": 2988,
+        "retained": 2988,
+        "added": 2
+      }
+    },
+    "linksRetainedOrAuthorized": 6205,
+    "authorizedLinkExceptions": 10
+  },
+  "limits": [
+    "No form delivery or CRM receipt was tested; no WhatsApp external window or message was sent.",
+    "Attachments cannot be restored across navigation; reattachment notice remains.",
+    "Final cache/date sample covers 11 requests from the observed POP only, not every cache location.",
+    "No new search-engine indexing or crawl claim is made."
+  ],
+  "boundaries": {
+    "campaignsChanged": false,
+    "formsSubmitted": false,
+    "whatsappMessagesSent": false,
+    "indexingRequested": false,
+    "sitemapRobotsHtaccessChanged": false,
+    "workflowChanged": false,
+    "sourceFilesChangedByReferenceTask": false
+  },
+  "sourceEvidenceSha256": {
+    "manifest.json": "37d14f9f3ba715da89290850949bb7debd83f5f9e78fa6462b664d447d9bee35",
+    "content-diff-check.json": "67e5d5870120ca023d55d23e1a6321eb9df7eb73b2b65415d11babaae38f09df",
+    "prepublish-freshness.json": "aa6e18628b400e1d50ca219f0d989e84abd05a94ca57667a710853b6ef9c0b44",
+    "deployment-ui-record.json": "2be98c24de8d69adca35d89e13d16abdd5447b44cddf70878ab4c9bf644ba738",
+    "hosting-postpublish-observation.json": "37f6b21bec3fa5091cf8a0cc2bc3e39b87e4bb20bbb45581818f3d34c3242c88",
+    "postcorrection-verification.json": "9768148c8ec0b5250ca2c0bdaeac50abea48d5c0014b1ec2a3fa033376884fbd",
+    "browser-qa-final.json": "9f45f2818b09d82c65c0f5b6f5c21934fceaa140667ac95086e00c22758d4c06",
+    "timestamp-correction-evidence.json": "b546b311c7b32d940d7638ca5225b32c93acc3afce57bb217cc4c32f2447aaa4",
+    "timestamp-correction-ui-record.json": "03a13c9b5624a7d869573c85a317035d8d4e9e015ffc85ebd0c312d271f42aa3",
+    "timestamp-extraction-validation.json": "5d59a53658ac71f61e6847a31995bc031c76f5b775662176c8fa57fcd45093bb",
+    "postcorrection-timestamps.json": "69bbfe869302bc027fad4bcb93c2ae3acff6b21a163c2a598447fda5ef68adf0",
+    "final-cache-timestamp-check.json": "d75880a3600a8e5521b60def9cfec6dc632858047bc062441137814309514baa",
+    "postpublish-redirect-sanity.json": "5714aa1057209da635017d05b973c620eead930d41349d60d0f3cb491ff9a392",
+    "postpublish-redirect-repeat.json": "8fbf5db4d532aac816519521d5c1ae968b6fa1918c30ee99e5ff39f6be1edcd1",
+    "report/independent-validation.json": "9246e4ee10960a341d9269925b516c08c0b30c6db2515d96508f8066b7de8966",
+    "report/independent-runtime-integration.json": "a67bf7fbe1e8d59803787a448c37bdd23920dc3e5cd4ad1959b118587dd243ff"
+  }
+}
