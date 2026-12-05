@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-05",
+  "status": "PUBLISHED_AND_VERIFIED",
+  "domain": "wosol.net",
+  "source": {
+    "sites_version": 95,
+    "commit": "7940af3b0b8fe7a0790e336ec373093111ab48d7"
+  },
+  "package": {
+    "total": 272,
+    "uploaded": 113,
+    "existing_changed": 74,
+    "new_files": 39,
+    "unchanged_not_uploaded": 159,
+    "rollback_existing_files": 233,
+    "sha256": "f75d83bffcf0956476cafff10aa8577fab9e4594afe706f7fbc18cf624d0bd45",
+    "archive_uploaded_to_server": false
+  },
+  "before_overwrite": {
+    "all_existing_changed_files_matched": true,
+    "changed_https_matched": 42,
+    "changed_cpanel_english_matched": 31,
+    "changed_cpanel_htaccess_matched": 1
+  },
+  "uploaded_public_file_hashes": {
+    "matched": 112,
+    "expected": 112,
+    "htaccess": "Root verifies authenticated cPanel separately; public redirect behavior passed"
+  },
+  "canonical_browser_like_normal_get": {
+    "matched": 72,
+    "expected": 72,
+    "cache_control_request_header": false,
+    "cache_busting_query": false,
+    "encoding": "gzip/deflate",
+    "all_arabic_english_pages_exact_candidate_bytes": true
+  },
+  "ordinary_cache_samples": {
+    "passed": 16,
+    "expected": 16,
+    "repetitions": 2,
+    "news_urls": "Actual canonical .html paths used in final check"
+  },
+  "redirects": [
+    {
+      "start": "https://wosol.net/",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/"
+    },
+    {
+      "start": "https://wosol.net/employee-transport-rabigh",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "start": "https://www.wosol.net/employee-transport-rabigh.html",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "start": "https://www.wosol.net/employee-transport-rabigh/",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/employee-transport-rabigh"
+    },
+    {
+      "start": "https://www.wosol.net/school-transport.html",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/school-transport"
+    },
+    {
+      "start": "https://www.wosol.net/school-transport/",
+      "statuses": [
+        301,
+        200
+      ],
+      "final_url": "https://www.wosol.net/school-transport"
+    },
+    {
+      "start": "https://www.wosol.net/robots.txt",
+      "statuses": [
+        200
+      ],
+      "final_url": "https://www.wosol.net/robots.txt"
+    }
+  ],
+  "robots_matches_candidate": true,
+  "sitemap_matches_candidate": true,
+  "sitemap_urls": 72,
+  "htaccess": {
+    "match": true,
+    "bytes": 11253,
+    "sha256": "cfa24155d580ef685ce1ba86da5e57b13bdc32f52cf228b258b4ff7f2822f512",
+    "mode": "0644"
+  },
+  "permissions": {
+    "verified_files": 75,
+    "expected_mode": "0644",
+    "root_mode": "0750",
+    "existing_child_directory_modes": "0755 unchanged",
+    "files": [
+      {
+        "path": "airport-hotel-transfers.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "choosing-employee-transport-bus.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "comparing-employee-transport-quotes.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "driver-only-services.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "employee-transport-dammam.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "employee-transport-jeddah.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "employee-transport-madinah.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "employee-transport-makkah.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "employee-transport-riyadh.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "event-conference-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "executive-vip-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "intercity-group-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "king-abdulaziz-university-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "private-day-trips.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "register.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "tourism-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "umrah-visitor-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "vehicle-rental-without-driver.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "workforce-project-transport.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/coaster-exterior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/coaster-interior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/hiace-exterior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/hiace-interior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/king-long-exterior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/king-long-interior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/staria-exterior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/fleet/actual/staria-interior.jpg",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/footer-authorities.png",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "assets/profile-2026/hero-approved-20261125.webp",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/contact-live-20261126.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/coverage-destinations-20261126.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/experience.ra3f50468b716.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/fonts.r264b7c87b464.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/premium.r88e7349048e1.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/responsive.radbd2216b9d5.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/service-planning-20261124.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/services.v1.r230a94f48858.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/style.rd13d821b9141.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/ui-refinement.r31b8fcbcd2dc.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "css/ui-refinement.v1.css",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/airport-hotel-transfers/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/choosing-employee-transport-bus/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/comparing-employee-transport-quotes/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/driver-only-services/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/employee-transport-dammam/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/employee-transport-jeddah/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/employee-transport-madinah/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/employee-transport-makkah/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/employee-transport-riyadh/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/event-conference-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/executive-vip-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/intercity-group-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/king-abdulaziz-university-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/private-day-trips/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/register/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/tourism-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/umrah-visitor-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/vehicle-rental-without-driver/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "en/workforce-project-transport/index.html",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/brand-route.recfa46735ec0.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/email-submit.r27b534786025.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/experience.r6e701ed4a0ea.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/i18n.v14.rcdaf582f0ad3.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/i18n.zoho.r301ccc78085a.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/i18n.zoho.r776501fa49f3.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/main.v10.re1a4a5babb70.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/main.v11.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/main.zoho.r1e1564e789c5.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/quote-service-fields.r4d6ec31904b1.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/quote-service-fields.rfba8a2217083.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/ui-refinement.r91d65123ca8e.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/ui-refinement.v1.js",
+        "before": "0666",
+        "after": "0644"
+      },
+      {
+        "path": "js/zoho-submit.re1d05b031c4f.js",
+        "before": "0666",
+        "after": "0644"
+      }
+    ]
+  },
+  "local_technical_summary": {
+    "physical_html": 74,
+    "categories": {
+      "customer_content": 72,
+      "customer_utility": 2
+    },
+    "logical_customer_canonical_pages": 72,
+    "physical_customer_pages": 72,
+    "internal_html_references_checked": 5743,
+    "css_references_checked": 72,
+    "sitemap_urls": 72,
+    "structured_faq_questions": 0,
+    "visible_details_questions": 166,
+    "findings_by_severity": {
+      "INFO": 3
+    }
+  },
+  "visual": {
+    "date": "2026-12-05",
+    "scope": "Focused post-release visual and interaction checks, not a new screenshot audit of every URL",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "mobile_width": 390,
+    "desktop_width": 1280,
+    "mobile_pages": [
+      "home",
+      "corporate-transport-saudi-arabia",
+      "school-transport"
+    ],
+    "desktop_pages": [
+      "home",
+      "corporate-transport-saudi-arabia"
+    ],
+    "areas_checked": [
+      "navigation and education dropdown",
+      "news photo cards",
+      "guide cards",
+      "footer and LinkedIn",
+      "quote-service context employees",
+      "school WhatsApp templates opened locally, no send"
+    ],
+    "horizontal_overflow_observed": false,
+    "news_images": [
+      {
+        "natural_width": 1280,
+        "natural_height": 854
+      },
+      {
+        "natural_width": 1600,
+        "natural_height": 900
+      }
+    ],
+    "mobile_back_to_top": "display:none verified",
+    "small_capacity_wording": "4, 5, 7 including driver in AR/EN DOM",
+    "browser_old_corporate_page": "First visit retained older browser page; reload displayed current footer/script/title. All72 normal fresh HTTP hashes match independently. No CDN purge needed.",
+    "blocking_visual_issue_observed": false,
+    "forms_sent": false,
+    "whatsapp_messages_sent": false,
+    "viewport_test_tabs_closed": true
+  },
+  "resolved_issue": {
+    "file": "assets/news/rehlat-meeting-20261205.jpg",
+    "final_status": 200,
+    "final_sha256": "b03df9dbbd47ea050477e790898d52880cd4c99ed2e28247cf49e70d2ceaf57a",
+    "ordinary_get_verifications": 2
+  },
+  "constraints": {
+    "campaign_changes": false,
+    "other_website_changes": false,
+    "forms_sent": false,
+    "whatsapp_messages_sent": false,
+    "indexing_requests_sent": false,
+    "external_index_status_verified": false,
+    "github_application_source_synchronized": false
+  },
+  "limits": [
+    "Visual post-release check was focused, not a fresh screenshot audit of all 72 canonical URLs.",
+    "HTTP/indexability checks do not prove Google/Bing recrawl or index inclusion.",
+    "No actual form delivery was tested.",
+    "GitHub change is reference documentation only; no automatic deployment was invoked."
+  ]
+}
+
